@@ -11,6 +11,7 @@
    ========================================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 
 export const die = (msg) => { console.error('\n' + msg + '\n'); process.exit(1); };
 
@@ -20,10 +21,21 @@ export const escAttr = (s) => esc(s).replace(/"/g, '&quot;');
 export const stripTags = (s) => String(s ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 export const pad2 = (n) => String(n).padStart(2, '0');
 
-/** A title turned into a filename-safe slug: "The bloom" -> "the-bloom". */
-export const slugify = (s) => String(s ?? '')
-  .toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
-  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'untitled';
+/** A title turned into a filename-safe slug: "The bloom" -> "the-bloom".
+ *
+ *  A title written in a script with no ASCII in it — Bengali, Arabic, Chinese —
+ *  strips down to nothing, and every block in the book would land on the same
+ *  filename. Those fall back to a short hash of the title: still stable across
+ *  builds, still unique per block, still safe in a zip and a CSV. */
+export const slugify = (s) => {
+  const title = String(s ?? '');
+  const ascii = title
+    .toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  if (ascii) return ascii;
+  if (!title.trim()) return 'untitled';
+  return 'b-' + createHash('sha1').update(title.normalize('NFC')).digest('hex').slice(0, 10);
+};
 
 /** Read a flag's value: --edition free -> 'free'. Returns null when absent. */
 export const flagOf = (argv, name) => {
