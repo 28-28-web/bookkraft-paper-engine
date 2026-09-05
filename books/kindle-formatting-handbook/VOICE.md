@@ -27,6 +27,12 @@ explain it as though they have never heard it.
   real amount of time) reads as "I have actually done this".
 - **Never invent a number, a study, or a personal story.** If you did not do it, do not
   write it. A page that fakes authority is worse than a page that has none.
+- **Titles stay under about twenty characters.** At 50px a longer one wraps to a second
+  line and takes 52px off a page that has none to give, and every page it happens to has
+  to lose a line of the explainer to pay for it. Write the short name first and let the
+  subtitle carry the rest: `The NCX file` with "The contents menu, not the contents
+  page", not `The NCX table of contents`. The title is also the key `book.json` and both
+  edition lists match on, so renaming one later means editing four files.
 
 ## The opening
 

@@ -19,8 +19,8 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 2 | Phase 1 | HIGH | Choosing a book font | টাইপোগ্রাফির ব্যাকরণ: কোন ফন্ট কোন বইয়ের জন্য সেরা? | best fonts for kindle epub | "best fonts for kindle epub" | 0–10/মাস (US) — GKP |
 | 3 | Phase 1 | MEDIUM | Margins and bleed | মার্জিন ও ব্লিড সেটআপ: প্রিন্ট কাটিংয়ে লেখা কাটা পড়া রোধ করুন | kdp print margin and bleed specs | "kdp print margin and bleed specs" | 0–10/মাস (US) — GKP |
 | 4 | Phase 1 | HIGH | Page breaks, not Enter | পেইজ ব্রেক বনাম এন্টার কী: ডেক্সটপ রিডারে ফাঁকা পৃষ্ঠা সমস্যা সমাধান | page break formatting errors epub | "page break formatting errors epub" | 0–10/মাস (US) — GKP |
-| 5 | Phase 1 | HIGH | Line spacing and indents | লাইন স্পেসিং ও প্যারাগ্রাফ ইনডেন্টেশন: প্রফেশনাল লেআউটের রহস্য | book line spacing and indentation rules | "book line spacing and indentation rules" | 0–10/মাস (US) — GKP |
-| 6 | Phase 1 | HIGH | Headers, footers, page numbers | হেডার ও ফুটার ডিজাইন: পৃষ্ঠা নম্বরিংয়ের জটিলতা কাটান | how to add page numbers in word for kdp | "how to add page numbers in word for kdp" | 0–10/মাস (US) — GKP |
+| 5 | Phase 1 | HIGH | Spacing and indents | লাইন স্পেসিং ও প্যারাগ্রাফ ইনডেন্টেশন: প্রফেশনাল লেআউটের রহস্য | book line spacing and indentation rules | "book line spacing and indentation rules" | 0–10/মাস (US) — GKP |
+| 6 | Phase 1 | HIGH | Headers and footers | হেডার ও ফুটার ডিজাইন: পৃষ্ঠা নম্বরিংয়ের জটিলতা কাটান | how to add page numbers in word for kdp | "how to add page numbers in word for kdp" | 0–10/মাস (US) — GKP |
 | 7 | Phase 1 | MEDIUM | Image resolution for print | ইমেজ রেজোলিউশন গাইড: প্রিন্ট কপি ঝাপসা হওয়া এড়াবেন কীভাবে? | kdp print book image resolution 300 dpi | "kdp print book image resolution 300 dpi" | 0–10/মাস (US) — GKP |
 | 8 | Phase 1 | HIGH | Drop caps | ড্রপ ক্যাপ ও অর্নামেন্টাল সিএসএস: বইয়ের পাতায় শিল্পের ছোঁয়া | css drop caps epub standard | "css drop caps epub standard" | 0–10/মাস (US) — GKP |
 | 9 | Phase 1 | HIGH | Heading levels | এইচটিএমএল হেডিং ট্যাগস (H1-H6): ইপাব স্ট্রাকচার ঠিক রাখুন | html headings epub standards | "html headings epub standards" | 0–10/মাস (US) — GKP |
@@ -122,8 +122,8 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **2. Choosing a book font** — একই cluster — উপরের বই দুটোতে ফন্ট নির্বাচন মূল অংশ; Goodreads author blogs-এও বারবার আলোচিত।
 - **3. Margins and bleed** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **4. Page breaks, not Enter** — Goodreads author blogs (Susan Arnold ইত্যাদি) — page break vs Enter key নিয়ে বাস্তব লেখকদের ভুল ও সমাধান খোঁজার প্রমাণ।
-- **5. Line spacing and indents** — একাধিক ফরম্যাটিং গাইডে (Substack, Goodreads blogs) core topic হিসেবে বারবার এসেছে।
-- **6. Headers, footers, page numbers** — Goodreads "F is for Formatting" সিরিজ ও অন্যান্য গাইডে core pain point।
+- **5. Spacing and indents** — একাধিক ফরম্যাটিং গাইডে (Substack, Goodreads blogs) core topic হিসেবে বারবার এসেছে।
+- **6. Headers and footers** — Goodreads "F is for Formatting" সিরিজ ও অন্যান্য গাইডে core pain point।
 - **7. Image resolution for print** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **8. Drop caps** — Drop caps নিয়ে 2018-2025 জুড়ে (kdpcommunity, Adobe forum, Goodreads blogs) recurring, বহুল-আলোচিত সমস্যা — Kindle-এ ভেঙে যাওয়া থেকে multi-character reordering, নানা variation।
 - **9. Heading levels** — প্রকাশিত বই "HTML Fixes for Kindle" (Aaron Shepard, একাধিক এডিশন) ও "Creating a Kindle Book Using HTML Templates" — সরাসরি এই বিষয়ে।

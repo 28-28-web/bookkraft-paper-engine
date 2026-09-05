@@ -29,7 +29,12 @@
       "why": "The file you hand to KDP is only as clean as the one you wrote in.",
       "blocks": [
         "Manuscript hygiene",
-        "Page breaks, not Enter"
+        "Page breaks, not Enter",
+        "Choosing a book font",
+        "Spacing and indents",
+        "Headers and footers",
+        "Drop caps",
+        "Heading levels"
       ]
     },
     {
@@ -77,8 +82,8 @@
       "Choosing a book font",
       "Margins and bleed",
       "Page breaks, not Enter",
-      "Line spacing and indents",
-      "Headers, footers, page numbers",
+      "Spacing and indents",
+      "Headers and footers",
       "Image resolution for print",
       "Drop caps",
       "Heading levels",
@@ -178,8 +183,8 @@
       "Manuscript hygiene",
       "Choosing a book font",
       "Page breaks, not Enter",
-      "Line spacing and indents",
-      "Headers, footers, page numbers",
+      "Spacing and indents",
+      "Headers and footers",
       "Drop caps",
       "Heading levels",
       "Links that work",

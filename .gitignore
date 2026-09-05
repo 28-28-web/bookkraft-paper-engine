@@ -26,3 +26,7 @@ books/**/page*.png
 books/**/exports/**
 !books/**/exports/**/
 !books/**/exports/**/.gitkeep
+
+# The review folder: whatever PNGs are up for review right now, copied out of
+# shot.mjs's output so there is one path to remember. Regenerable, never source.
+review/

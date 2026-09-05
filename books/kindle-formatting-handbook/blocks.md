@@ -44,7 +44,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (serif against sans-serif, the same paragraph, readability compared)
-- **Social:** <one-line hook>
+- **Social:** One face for the body, one for headings. On a Kindle the reader can overrule you anyway.
 - **Keyword:** best fonts for kindle epub
 - **Audio:** BOOKKRAFTAI.COM/B2
 
@@ -68,23 +68,23 @@ Manuscript & typography · diagram
 - **Keyword:** page break formatting errors epub
 - **Audio:** BOOKKRAFTAI.COM/B4
 
-#### Line spacing and indents
+#### Spacing and indents
 Manuscript & typography · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (indentation against spacing, the eye's path down each)
-- **Social:** <one-line hook>
+- **Social:** An indent and a blank line say the same thing. Doing both is how a page looks homemade.
 - **Keyword:** book line spacing and indentation rules
 - **Audio:** BOOKKRAFTAI.COM/B5
 
-#### Headers, footers, page numbers
+#### Headers and footers
 Manuscript & typography · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (per-section page numbering flow)
-- **Social:** <one-line hook>
+- **Social:** Running heads and page numbers are a paper idea. A reflowing screen has no pages to number.
 - **Keyword:** how to add page numbers in word for kdp
 - **Audio:** BOOKKRAFTAI.COM/B6
 
@@ -104,7 +104,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a drop cap beside the CSS that makes it)
-- **Social:** <one-line hook>
+- **Social:** A drop cap is a CSS float, not a picture. Ship it as an image and it stops being text.
 - **Keyword:** css drop caps epub standard
 - **Audio:** BOOKKRAFTAI.COM/B8
 
@@ -114,7 +114,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (logical heading hierarchy map)
-- **Social:** <one-line hook>
+- **Social:** Big and bold is not a heading. The contents, the navigation and screen readers all read the style.
 - **Keyword:** html headings epub standards
 - **Audio:** BOOKKRAFTAI.COM/B9
 
