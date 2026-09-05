@@ -13,6 +13,13 @@ Keep the four lines. They map onto the page:
 - **Action** becomes the box at the bottom of the page.
 - **Band** tells the skill whether to draw a diagram or generate a photo.
 
+A fifth line, **Social**, is optional and is NOT printed. It is the one-line hook for a
+post about this page, written for someone scrolling rather than someone reading. Pair it
+with the page's diagram and you have the post:
+
+    node engine/tools/export-social.mjs books/<slug>     # captions.json + captions.csv
+    node engine/tools/export-diagrams.mjs books/<slug>   # the images to go with them
+
 ---
 
 ## Part 1 · Your first part
@@ -25,6 +32,7 @@ Security · diagram
 - **Action:** "I fetch user-supplied URLs. Add an SSRF guard that blocks private IPs and
   unsafe schemes, re-checked when the address resolves."
 - **Band:** diagram (attack: there and back across a trust boundary, red leak arrow)
+- **Social:** Your app can reach things an attacker cannot. That is exactly what they borrow it for.
 
 ---
 
@@ -36,4 +44,5 @@ Security · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:**
+- **Social:**   <- optional, never printed, one line for a post
 -->
