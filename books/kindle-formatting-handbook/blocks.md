@@ -36,7 +36,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (non-printing characters made visible: paragraph marks, tabs, spaces)
 - **Social:** Word hides what you actually typed. One shortcut shows every tab, double space and empty line.
 - **Keyword:** manuscript formatting checklist for kindle
-- **Audio:** bookkraftai.com/b1
+- **Audio:** BOOKKRAFTAI.COM/B1
 
 #### Choosing a book font
 Manuscript & typography · diagram
@@ -46,7 +46,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (serif against sans-serif, the same paragraph, readability compared)
 - **Social:** <one-line hook>
 - **Keyword:** best fonts for kindle epub
-- **Audio:** bookkraftai.com/b2
+- **Audio:** BOOKKRAFTAI.COM/B2
 
 #### Margins and bleed
 Manuscript & typography · diagram
@@ -56,7 +56,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (bleed against no-bleed margin guides, line art)
 - **Social:** <one-line hook>
 - **Keyword:** kdp print margin and bleed specs
-- **Audio:** bookkraftai.com/b3
+- **Audio:** BOOKKRAFTAI.COM/B3
 
 #### Page breaks, not Enter
 Manuscript & typography · diagram
@@ -66,7 +66,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (how an automatic page break flows, against a stack of empty returns)
 - **Social:** Tapping Enter to reach a new page is why blank screens turn up in the middle of a chapter.
 - **Keyword:** page break formatting errors epub
-- **Audio:** bookkraftai.com/b4
+- **Audio:** BOOKKRAFTAI.COM/B4
 
 #### Line spacing and indents
 Manuscript & typography · diagram
@@ -76,7 +76,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (indentation against spacing, the eye's path down each)
 - **Social:** <one-line hook>
 - **Keyword:** book line spacing and indentation rules
-- **Audio:** bookkraftai.com/b5
+- **Audio:** BOOKKRAFTAI.COM/B5
 
 #### Headers, footers, page numbers
 Manuscript & typography · diagram
@@ -86,7 +86,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (per-section page numbering flow)
 - **Social:** <one-line hook>
 - **Keyword:** how to add page numbers in word for kdp
-- **Audio:** bookkraftai.com/b6
+- **Audio:** BOOKKRAFTAI.COM/B6
 
 #### Image resolution for print
 Manuscript & typography · diagram
@@ -96,7 +96,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (72 DPI against 300 DPI, the same image printed)
 - **Social:** <one-line hook>
 - **Keyword:** kdp print book image resolution 300 dpi
-- **Audio:** bookkraftai.com/b7
+- **Audio:** BOOKKRAFTAI.COM/B7
 
 #### Drop caps
 Manuscript & typography · diagram
@@ -106,7 +106,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (a drop cap beside the CSS that makes it)
 - **Social:** <one-line hook>
 - **Keyword:** css drop caps epub standard
-- **Audio:** bookkraftai.com/b8
+- **Audio:** BOOKKRAFTAI.COM/B8
 
 #### Heading levels
 Manuscript & typography · diagram
@@ -116,7 +116,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (logical heading hierarchy map)
 - **Social:** <one-line hook>
 - **Keyword:** html headings epub standards
-- **Audio:** bookkraftai.com/b9
+- **Audio:** BOOKKRAFTAI.COM/B9
 
 #### Links that work
 Manuscript & typography · diagram
@@ -126,7 +126,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (a clickable link's path out of the book and back)
 - **Social:** <one-line hook>
 - **Keyword:** add hyperlinks to kindle book format
-- **Audio:** bookkraftai.com/b10
+- **Audio:** BOOKKRAFTAI.COM/B10
 
 #### Smart table design
 Manuscript & typography · diagram
@@ -136,7 +136,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (fixed-width against responsive table grid)
 - **Social:** <one-line hook>
 - **Keyword:** responsive table css for epub
-- **Audio:** bookkraftai.com/b11
+- **Audio:** BOOKKRAFTAI.COM/B11
 
 #### Custom bullets and lists
 Manuscript & typography · diagram
@@ -146,7 +146,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (bullet spacing and the padding box model)
 - **Social:** <one-line hook>
 - **Keyword:** custom bullet points css kindle
-- **Audio:** bookkraftai.com/b12
+- **Audio:** BOOKKRAFTAI.COM/B12
 
 #### Editing the AI out
 Manuscript & typography · diagram
@@ -156,7 +156,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (AI text refinement funnel: draft to humanised)
 - **Social:** <one-line hook>
 - **Keyword:** edit ai manuscript bypass ai detectors
-- **Audio:** bookkraftai.com/b13
+- **Audio:** BOOKKRAFTAI.COM/B13
 
 #### Title page and copyright page
 Manuscript & typography · diagram
@@ -166,7 +166,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (the front matter every book needs, as a checklist layout)
 - **Social:** <one-line hook>
 - **Keyword:** kindle title page copyright page template
-- **Audio:** bookkraftai.com/b14
+- **Audio:** BOOKKRAFTAI.COM/B14
 
 #### The print test read
 Manuscript & typography · diagram
@@ -176,7 +176,7 @@ Manuscript & typography · diagram
 - **Band:** diagram (the author's loop: print the draft, mark it, edit, print again)
 - **Social:** <one-line hook>
 - **Keyword:** draft manuscript check for printing
-- **Audio:** bookkraftai.com/b15
+- **Audio:** BOOKKRAFTAI.COM/B15
 
 ---
 
@@ -190,7 +190,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (EPUB directory map (OEBPS, META-INF, mimetype))
 - **Social:** <one-line hook>
 - **Keyword:** epub file structure explained
-- **Audio:** bookkraftai.com/b16
+- **Audio:** BOOKKRAFTAI.COM/B16
 
 #### The NCX table of contents
 EPUB & Kindle · diagram
@@ -200,7 +200,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (NCX file hierarchy beside the reader's navigation menu)
 - **Social:** <one-line hook>
 - **Keyword:** kindle table of contents ncx file
-- **Audio:** bookkraftai.com/b17
+- **Audio:** BOOKKRAFTAI.COM/B17
 
 #### HTML TOC vs logical TOC
 EPUB & Kindle · diagram
@@ -210,7 +210,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (where each kind of contents shows up on a device screen)
 - **Social:** <one-line hook>
 - **Keyword:** difference html toc and ncx toc
-- **Audio:** bookkraftai.com/b18
+- **Audio:** BOOKKRAFTAI.COM/B18
 
 #### Media queries for readers
 EPUB & Kindle · diagram
@@ -220,7 +220,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (one layout across phone, tablet and Kindle E Ink)
 - **Social:** <one-line hook>
 - **Keyword:** css media queries kindle epub devices
-- **Audio:** bookkraftai.com/b19
+- **Audio:** BOOKKRAFTAI.COM/B19
 
 #### SVG diagrams, not pictures
 EPUB & Kindle · diagram
@@ -230,7 +230,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (code to image: the same diagram rendered at three scales)
 - **Social:** <one-line hook>
 - **Keyword:** ai svg diagram code generator
-- **Audio:** bookkraftai.com/b20
+- **Audio:** BOOKKRAFTAI.COM/B20
 
 #### EPUBCheck: zero red errors
 EPUB & Kindle · diagram
@@ -240,7 +240,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (reading a validation error and following it to the fix)
 - **Social:** <one-line hook>
 - **Keyword:** epubcheck online validator tutorial
-- **Audio:** bookkraftai.com/b21
+- **Audio:** BOOKKRAFTAI.COM/B21
 
 #### Editing the OPF metadata
 EPUB & Kindle · diagram
@@ -250,7 +250,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (book id and spine hierarchy inside the OPF)
 - **Social:** <one-line hook>
 - **Keyword:** modify opf metadata file epub
-- **Audio:** bookkraftai.com/b22
+- **Audio:** BOOKKRAFTAI.COM/B22
 
 #### Reflowable vs fixed layout
 EPUB & Kindle · diagram
@@ -260,7 +260,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (text reflowing around a fixed image position)
 - **Social:** <one-line hook>
 - **Keyword:** kindle reflowable vs fixed layout
-- **Audio:** bookkraftai.com/b23
+- **Audio:** BOOKKRAFTAI.COM/B23
 
 #### Colour on E Ink
 EPUB & Kindle · diagram
@@ -270,7 +270,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (colour against greyscale, the same page on E Ink)
 - **Social:** <one-line hook>
 - **Keyword:** color contrast rules for e-ink kindle
-- **Audio:** bookkraftai.com/b24
+- **Audio:** BOOKKRAFTAI.COM/B24
 
 #### Collapsing margins
 EPUB & Kindle · diagram
@@ -280,7 +280,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (margin collapsing, two margins becoming one)
 - **Social:** <one-line hook>
 - **Keyword:** css margin collapsing epub fix
-- **Audio:** bookkraftai.com/b25
+- **Audio:** BOOKKRAFTAI.COM/B25
 
 #### Font embedding licences
 EPUB & Kindle · diagram
@@ -290,7 +290,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (OTF/TTF to @font-face declaration flow)
 - **Social:** <one-line hook>
 - **Keyword:** how to embed fonts in epub legally
-- **Audio:** bookkraftai.com/b26
+- **Audio:** BOOKKRAFTAI.COM/B26
 
 #### Images that do not load
 EPUB & Kindle · diagram
@@ -300,7 +300,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (a local image path resolving, and a remote one failing)
 - **Social:** <one-line hook>
 - **Keyword:** images not showing in epub solution
-- **Audio:** bookkraftai.com/b27
+- **Audio:** BOOKKRAFTAI.COM/B27
 
 #### The BookKraft stylesheet
 EPUB & Kindle · diagram
@@ -310,7 +310,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (clean against minified CSS, as the reader renders it)
 - **Social:** <one-line hook>
 - **Keyword:** bookkraftai css stylesheet kdp
-- **Audio:** bookkraftai.com/b28
+- **Audio:** BOOKKRAFTAI.COM/B28
 
 #### Declaring the cover image
 EPUB & Kindle · diagram
@@ -320,7 +320,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (where the cover meta item sits in the OPF)
 - **Social:** <one-line hook>
 - **Keyword:** kdp cover image xml entry epub
-- **Audio:** bookkraftai.com/b29
+- **Audio:** BOOKKRAFTAI.COM/B29
 
 #### Kindle Previewer
 EPUB & Kindle · diagram
@@ -330,7 +330,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (the preview loop across screen sizes and orientations)
 - **Social:** <one-line hook>
 - **Keyword:** kindle previewer desktop tool guide
-- **Audio:** bookkraftai.com/b30
+- **Audio:** BOOKKRAFTAI.COM/B30
 
 #### Splitting chapters into files
 EPUB & Kindle · diagram
@@ -340,7 +340,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (one big file against chapter files, load speed)
 - **Social:** <one-line hook>
 - **Keyword:** epub chapter splitting guidelines file size
-- **Audio:** bookkraftai.com/b31
+- **Audio:** BOOKKRAFTAI.COM/B31
 
 #### Unicode and special characters
 EPUB & Kindle · diagram
@@ -350,7 +350,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (a wrong-encoding error screen, and the UTF-8 conversion that fixes it)
 - **Social:** <one-line hook>
 - **Keyword:** utf-8 encoding epub kindle errors
-- **Audio:** bookkraftai.com/b32
+- **Audio:** BOOKKRAFTAI.COM/B32
 
 #### What the reader can change
 EPUB & Kindle · diagram
@@ -360,7 +360,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (what a reader's font-size change does to a reflowable page)
 - **Social:** <one-line hook>
 - **Keyword:** kindle e-reader font settings user view
-- **Audio:** bookkraftai.com/b33
+- **Audio:** BOOKKRAFTAI.COM/B33
 
 #### A perfect B5 page
 EPUB & Kindle · diagram
@@ -370,7 +370,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (the B5 grid: margins, footer, diagram band)
 - **Social:** <one-line hook>
 - **Keyword:** b5 book formatting css print
-- **Audio:** bookkraftai.com/b34
+- **Audio:** BOOKKRAFTAI.COM/B34
 
 #### The EPUB cleanup script
 EPUB & Kindle · diagram
@@ -380,7 +380,7 @@ EPUB & Kindle · diagram
 - **Band:** diagram (regex search and replace, tags falling out of the markup)
 - **Social:** <one-line hook>
 - **Keyword:** remove span and class tags epub python
-- **Audio:** bookkraftai.com/b35
+- **Audio:** BOOKKRAFTAI.COM/B35
 
 ---
 
@@ -394,7 +394,7 @@ Cover design · diagram
 - **Band:** diagram (the full cover against its thumbnail, legibility tested)
 - **Social:** <one-line hook>
 - **Keyword:** kdp book cover thumbnail check
-- **Audio:** bookkraftai.com/b36
+- **Audio:** BOOKKRAFTAI.COM/B36
 
 #### The cover size calculator
 Cover design · diagram
@@ -404,7 +404,7 @@ Cover design · diagram
 - **Band:** diagram (cover dimensions: front, back, spine, safe zone)
 - **Social:** <one-line hook>
 - **Keyword:** kdp cover size calculator templates
-- **Audio:** bookkraftai.com/b37
+- **Audio:** BOOKKRAFTAI.COM/B37
 
 #### Spine thickness maths
 Cover design · diagram
@@ -414,7 +414,7 @@ Cover design · diagram
 - **Band:** diagram (cream against white paper, spine thickness compared)
 - **Social:** <one-line hook>
 - **Keyword:** kdp spine width math calculation
-- **Audio:** bookkraftai.com/b38
+- **Audio:** BOOKKRAFTAI.COM/B38
 
 #### The barcode safe zone
 Cover design · diagram
@@ -424,7 +424,7 @@ Cover design · diagram
 - **Band:** diagram (the barcode's safe zone on the back cover)
 - **Social:** <one-line hook>
 - **Keyword:** amazon barcode placement safety zone
-- **Audio:** bookkraftai.com/b39
+- **Audio:** BOOKKRAFTAI.COM/B39
 
 #### Exporting a print cover PDF
 Cover design · diagram
@@ -434,7 +434,7 @@ Cover design · diagram
 - **Band:** diagram (RGB against CMYK, the same cover rendered)
 - **Social:** <one-line hook>
 - **Keyword:** export pdf for kdp print cover cmyk
-- **Audio:** bookkraftai.com/b40
+- **Audio:** BOOKKRAFTAI.COM/B40
 
 #### Placeit mockups
 Cover design · diagram
@@ -444,7 +444,7 @@ Cover design · diagram
 - **Band:** diagram (Placeit library search into a finished PNG)
 - **Social:** <one-line hook>
 - **Keyword:** placeit mockups and graphics for kdp
-- **Audio:** bookkraftai.com/b41
+- **Audio:** BOOKKRAFTAI.COM/B41
 
 #### Prompting an AI cover
 Cover design · diagram
@@ -454,7 +454,7 @@ Cover design · diagram
 - **Band:** diagram (prompt refinement loop: generic AI look to custom illustration)
 - **Social:** <one-line hook>
 - **Keyword:** generate book cover using chatgpt prompt
-- **Audio:** bookkraftai.com/b42
+- **Audio:** BOOKKRAFTAI.COM/B42
 
 #### A cover set that matches
 Cover design · diagram
@@ -464,7 +464,7 @@ Cover design · diagram
 - **Band:** diagram (a branded cover set: one font, one template, one palette)
 - **Social:** <one-line hook>
 - **Keyword:** design book series cover consistency
-- **Audio:** bookkraftai.com/b43
+- **Audio:** BOOKKRAFTAI.COM/B43
 
 #### Floral letter art
 Cover design · diagram
@@ -474,7 +474,7 @@ Cover design · diagram
 - **Band:** diagram (letter PNG composition, layered on the canvas)
 - **Social:** <one-line hook>
 - **Keyword:** floral letter designs for book cover
-- **Audio:** bookkraftai.com/b44
+- **Audio:** BOOKKRAFTAI.COM/B44
 
 #### Canva, made professional
 Cover design · diagram
@@ -484,7 +484,7 @@ Cover design · diagram
 - **Band:** diagram (Canva layers with margin guides and snap-to-grid)
 - **Social:** <one-line hook>
 - **Keyword:** canva book cover designer tutorial
-- **Audio:** bookkraftai.com/b45
+- **Audio:** BOOKKRAFTAI.COM/B45
 
 ---
 
@@ -498,7 +498,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (metadata box against the title on the cover, verified)
 - **Social:** <one-line hook>
 - **Keyword:** kdp metadata mismatch rejection solution
-- **Audio:** bookkraftai.com/b46
+- **Audio:** BOOKKRAFTAI.COM/B46
 
 #### Out of margin
 Rejections & fixes · diagram
@@ -508,7 +508,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (the safe area border, and the text that fell outside it)
 - **Social:** <one-line hook>
 - **Keyword:** fix out of margin errors kdp print
-- **Audio:** bookkraftai.com/b47
+- **Audio:** BOOKKRAFTAI.COM/B47
 
 #### Spine text on a thin book
 Rejections & fixes · diagram
@@ -518,7 +518,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (spine limits on a book under 100 pages)
 - **Social:** <one-line hook>
 - **Keyword:** kdp spine text minimum pages
-- **Audio:** bookkraftai.com/b48
+- **Audio:** BOOKKRAFTAI.COM/B48
 
 #### The low-resolution image error
 Rejections & fixes · diagram
@@ -528,7 +528,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (a pixelated image and the upscaling that rescues it)
 - **Social:** <one-line hook>
 - **Keyword:** upscale low resolution images kdp template
-- **Audio:** bookkraftai.com/b49
+- **Audio:** BOOKKRAFTAI.COM/B49
 
 #### Missing embedded fonts
 Rejections & fixes · diagram
@@ -538,7 +538,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (the embed-all-fonts option in a PDF export dialog)
 - **Social:** <one-line hook>
 - **Keyword:** embedded fonts missing kdp pdf
-- **Audio:** bookkraftai.com/b50
+- **Audio:** BOOKKRAFTAI.COM/B50
 
 #### The copyright verification flag
 Rejections & fixes · diagram
@@ -548,7 +548,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (proof-of-rights submission flowchart)
 - **Social:** <one-line hook>
 - **Keyword:** kdp copyright verification email notice
-- **Audio:** bookkraftai.com/b51
+- **Audio:** BOOKKRAFTAI.COM/B51
 
 #### Wrong bleed settings
 Rejections & fixes · diagram
@@ -558,7 +558,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (the bleed toggle in KDP against the size of your PDF)
 - **Social:** <one-line hook>
 - **Keyword:** fix bleed setting errors kdp upload
-- **Audio:** bookkraftai.com/b52
+- **Audio:** BOOKKRAFTAI.COM/B52
 
 #### The ISBN already used
 Rejections & fixes · diagram
@@ -568,7 +568,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (ISBN rules: one ISBN, one format, one platform)
 - **Social:** <one-line hook>
 - **Keyword:** isbn already registered error kdp
-- **Audio:** bookkraftai.com/b53
+- **Audio:** BOOKKRAFTAI.COM/B53
 
 #### Blank pages in the manuscript
 Rejections & fixes · diagram
@@ -578,7 +578,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (blank pages found and removed, as an audit trail)
 - **Social:** <one-line hook>
 - **Keyword:** kdp rejection empty pages in manuscript
-- **Audio:** bookkraftai.com/b54
+- **Audio:** BOOKKRAFTAI.COM/B54
 
 #### Cover size mismatch
 Rejections & fixes · diagram
@@ -588,7 +588,7 @@ Rejections & fixes · diagram
 - **Band:** diagram (re-declaring a custom page size in Acrobat or Canva)
 - **Social:** <one-line hook>
 - **Keyword:** fix cover size pdf mismatch on kdp
-- **Audio:** bookkraftai.com/b55
+- **Audio:** BOOKKRAFTAI.COM/B55
 
 ---
 
@@ -602,7 +602,7 @@ Publishing settings · diagram
 - **Band:** diagram (the dashboard mapped: bookshelf, reports, community, marketing)
 - **Social:** <one-line hook>
 - **Keyword:** amazon kdp dashboard overview beginners
-- **Audio:** bookkraftai.com/b56
+- **Audio:** BOOKKRAFTAI.COM/B56
 
 #### The launch previewer
 Publishing settings · diagram
@@ -612,7 +612,7 @@ Publishing settings · diagram
 - **Band:** diagram (margin warnings and the quality-check sidebar in the previewer)
 - **Social:** <one-line hook>
 - **Keyword:** kdp book previewer before submit
-- **Audio:** bookkraftai.com/b57
+- **Audio:** BOOKKRAFTAI.COM/B57
 
 #### Tax and bank setup
 Publishing settings · diagram
@@ -622,7 +622,7 @@ Publishing settings · diagram
 - **Band:** diagram (the W-8BEN form, step by step, for an author outside the US)
 - **Social:** <one-line hook>
 - **Keyword:** kdp tax interview setup bangladesh
-- **Audio:** bookkraftai.com/b58
+- **Audio:** BOOKKRAFTAI.COM/B58
 
 #### Territories and rights
 Publishing settings · diagram
@@ -632,7 +632,7 @@ Publishing settings · diagram
 - **Band:** diagram (global distribution map: US, UK, EU, Japan)
 - **Social:** <one-line hook>
 - **Keyword:** kdp worldwide rights vs individual territories
-- **Audio:** bookkraftai.com/b59
+- **Audio:** BOOKKRAFTAI.COM/B59
 
 #### Expanded distribution
 Publishing settings · diagram
@@ -642,7 +642,7 @@ Publishing settings · diagram
 - **Band:** diagram (Amazon traffic against other retailers (Ingram, Barnes & Noble))
 - **Social:** <one-line hook>
 - **Keyword:** kdp expanded distribution pros and cons
-- **Audio:** bookkraftai.com/b60
+- **Audio:** BOOKKRAFTAI.COM/B60
 
 #### Pricing: 8.99 or 9.99
 Publishing settings · diagram
@@ -652,7 +652,7 @@ Publishing settings · diagram
 - **Band:** diagram (royalty split: 50% at $8.99 against 60% at $9.99)
 - **Social:** <one-line hook>
 - **Keyword:** kdp book pricing strategy 2026
-- **Audio:** bookkraftai.com/b61
+- **Audio:** BOOKKRAFTAI.COM/B61
 
 #### The 99-cent ending
 Publishing settings · diagram
@@ -662,7 +662,7 @@ Publishing settings · diagram
 - **Band:** diagram (conversion study: $7.95 against $7.99)
 - **Social:** <one-line hook>
 - **Keyword:** psychological pricing end in 99 cents
-- **Audio:** bookkraftai.com/b62
+- **Audio:** BOOKKRAFTAI.COM/B62
 
 #### Setting up a pre-order
 Publishing settings · diagram
@@ -672,7 +672,7 @@ Publishing settings · diagram
 - **Band:** diagram (launch timeline: manuscript deadline against release date)
 - **Social:** <one-line hook>
 - **Keyword:** how to set up kindle ebook preorder
-- **Audio:** bookkraftai.com/b63
+- **Audio:** BOOKKRAFTAI.COM/B63
 
 #### Linking paperback and ebook
 Publishing settings · diagram
@@ -682,7 +682,7 @@ Publishing settings · diagram
 - **Band:** diagram (ebook and paperback tabs, linked on one product page)
 - **Social:** <one-line hook>
 - **Keyword:** link kindle ebook and paperback kdp
-- **Audio:** bookkraftai.com/b64
+- **Audio:** BOOKKRAFTAI.COM/B64
 
 #### What printing costs you
 Publishing settings · diagram
@@ -692,7 +692,7 @@ Publishing settings · diagram
 - **Band:** diagram (money flow: customer pays, print cost comes out, the rest is yours)
 - **Social:** <one-line hook>
 - **Keyword:** kdp print cost calculator per book
-- **Audio:** bookkraftai.com/b65
+- **Audio:** BOOKKRAFTAI.COM/B65
 
 ---
 
@@ -706,7 +706,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a screen reader's path: alt text, ARIA role, reading order)
 - **Social:** <one-line hook>
 - **Keyword:** epub accessibility screen reader kindle
-- **Audio:** bookkraftai.com/b66
+- **Audio:** BOOKKRAFTAI.COM/B66
 
 #### The EU Accessibility Act
 Advanced formatting · diagram
@@ -716,7 +716,7 @@ Advanced formatting · diagram
 - **Band:** diagram (EU Accessibility Act checklist: alt text, semantic markup, navigation)
 - **Social:** <one-line hook>
 - **Keyword:** eu accessibility act ebook compliance
-- **Audio:** bookkraftai.com/b67
+- **Audio:** BOOKKRAFTAI.COM/B67
 
 #### Right-to-left books
 Advanced formatting · diagram
@@ -726,7 +726,7 @@ Advanced formatting · diagram
 - **Band:** diagram (right-to-left against left-to-right text flow)
 - **Social:** <one-line hook>
 - **Keyword:** rtl epub formatting arabic hebrew
-- **Audio:** bookkraftai.com/b68
+- **Audio:** BOOKKRAFTAI.COM/B68
 
 #### Bengali fonts on Kindle
 Advanced formatting · diagram
@@ -736,7 +736,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a broken conjunct beside a correctly rendered Bengali ligature)
 - **Social:** <one-line hook>
 - **Keyword:** bangla font kindle epub rendering
-- **Audio:** bookkraftai.com/b69
+- **Audio:** BOOKKRAFTAI.COM/B69
 
 #### Scrivener to clean EPUB
 Advanced formatting · diagram
@@ -746,7 +746,7 @@ Advanced formatting · diagram
 - **Band:** diagram (Scrivener compile settings into a clean EPUB)
 - **Social:** <one-line hook>
 - **Keyword:** scrivener to epub kindle export
-- **Audio:** bookkraftai.com/b70
+- **Audio:** BOOKKRAFTAI.COM/B70
 
 #### Vellum vs doing it yourself
 Advanced formatting · diagram
@@ -756,7 +756,7 @@ Advanced formatting · diagram
 - **Band:** diagram (cost and time compared: Vellum, manual, BookKraft AI)
 - **Social:** <one-line hook>
 - **Keyword:** vellum ebook formatting review
-- **Audio:** bookkraftai.com/b71
+- **Audio:** BOOKKRAFTAI.COM/B71
 
 #### Footnotes or endnotes
 Advanced formatting · diagram
@@ -766,7 +766,7 @@ Advanced formatting · diagram
 - **Band:** diagram (how a footnote link jumps on a reflowable screen)
 - **Social:** <one-line hook>
 - **Keyword:** footnotes to endnotes epub conversion
-- **Audio:** bookkraftai.com/b72
+- **Audio:** BOOKKRAFTAI.COM/B72
 
 #### Multi-level contents
 Advanced formatting · diagram
@@ -776,7 +776,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a three-level nested contents tree)
 - **Social:** <one-line hook>
 - **Keyword:** multi level toc epub kindle
-- **Audio:** bookkraftai.com/b73
+- **Audio:** BOOKKRAFTAI.COM/B73
 
 #### Testing on three devices
 Advanced formatting · diagram
@@ -786,7 +786,7 @@ Advanced formatting · diagram
 - **Band:** diagram (the same page rendered on three devices)
 - **Social:** <one-line hook>
 - **Keyword:** kindle previewer device testing checklist
-- **Audio:** bookkraftai.com/b74
+- **Audio:** BOOKKRAFTAI.COM/B74
 
 #### EPUBCheck error codes
 Advanced formatting · diagram
@@ -796,7 +796,7 @@ Advanced formatting · diagram
 - **Band:** diagram (error code to cause to fix, as a mapping table)
 - **Social:** <one-line hook>
 - **Keyword:** epubcheck error codes explained
-- **Audio:** bookkraftai.com/b75
+- **Audio:** BOOKKRAFTAI.COM/B75
 
 #### MOBI is dead
 Advanced formatting · diagram
@@ -806,7 +806,7 @@ Advanced formatting · diagram
 - **Band:** diagram (MOBI deprecation timeline and the conversion path out)
 - **Social:** <one-line hook>
 - **Keyword:** convert mobi to epub3 kindle 2025
-- **Audio:** bookkraftai.com/b76
+- **Audio:** BOOKKRAFTAI.COM/B76
 
 #### Tables that break on mobile
 Advanced formatting · diagram
@@ -816,7 +816,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a fixed table breaking on a phone, beside one that does not)
 - **Social:** <one-line hook>
 - **Keyword:** responsive table epub mobile fix
-- **Audio:** bookkraftai.com/b77
+- **Audio:** BOOKKRAFTAI.COM/B77
 
 #### Embedding a custom font
 Advanced formatting · diagram
@@ -826,7 +826,7 @@ Advanced formatting · diagram
 - **Band:** diagram (font licence check into an @font-face embed)
 - **Social:** <one-line hook>
 - **Keyword:** embed custom font epub legally
-- **Audio:** bookkraftai.com/b78
+- **Audio:** BOOKKRAFTAI.COM/B78
 
 #### Poetry line breaks
 Advanced formatting · diagram
@@ -836,7 +836,7 @@ Advanced formatting · diagram
 - **Band:** diagram (stanza breaks preserved by CSS, and lost without it)
 - **Social:** <one-line hook>
 - **Keyword:** poetry formatting epub line breaks
-- **Audio:** bookkraftai.com/b79
+- **Audio:** BOOKKRAFTAI.COM/B79
 
 #### Code blocks and monospace
 Advanced formatting · diagram
@@ -846,7 +846,7 @@ Advanced formatting · diagram
 - **Band:** diagram (monospace with syntax highlighting, rendered on an e-reader)
 - **Social:** <one-line hook>
 - **Keyword:** code block formatting epub kindle
-- **Audio:** bookkraftai.com/b80
+- **Audio:** BOOKKRAFTAI.COM/B80
 
 #### Maths with MathML
 Advanced formatting · diagram
@@ -856,7 +856,7 @@ Advanced formatting · diagram
 - **Band:** diagram (MathML source into a rendered equation)
 - **Social:** <one-line hook>
 - **Keyword:** math equations epub kindle mathml
-- **Audio:** bookkraftai.com/b81
+- **Audio:** BOOKKRAFTAI.COM/B81
 
 #### Picture books, fixed layout
 Advanced formatting · diagram
@@ -866,7 +866,7 @@ Advanced formatting · diagram
 - **Band:** diagram (reflowable against fixed layout, picture and text positions)
 - **Social:** <one-line hook>
 - **Keyword:** fixed layout epub childrens book
-- **Audio:** bookkraftai.com/b82
+- **Audio:** BOOKKRAFTAI.COM/B82
 
 #### Recipe books and ingredient tables
 Advanced formatting · diagram
@@ -876,7 +876,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a recipe card grid: ingredients column beside the steps)
 - **Social:** <one-line hook>
 - **Keyword:** cookbook epub formatting ingredients table
-- **Audio:** bookkraftai.com/b83
+- **Audio:** BOOKKRAFTAI.COM/B83
 
 #### Interactive workbooks
 Advanced formatting · diagram
@@ -886,7 +886,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a fill-in field, and what the reader's typing does)
 - **Social:** <one-line hook>
 - **Keyword:** interactive epub workbook fields
-- **Audio:** bookkraftai.com/b84
+- **Audio:** BOOKKRAFTAI.COM/B84
 
 #### DRM: on or off
 Advanced formatting · diagram
@@ -896,7 +896,7 @@ Advanced formatting · diagram
 - **Band:** diagram (DRM on against off: reader experience and piracy risk)
 - **Social:** <one-line hook>
 - **Keyword:** kdp drm vs no drm ebook
-- **Audio:** bookkraftai.com/b85
+- **Audio:** BOOKKRAFTAI.COM/B85
 
 #### Updating a published book
 Advanced formatting · diagram
@@ -906,7 +906,7 @@ Advanced formatting · diagram
 - **Band:** diagram (an update uploaded, and what existing customers get)
 - **Social:** <one-line hook>
 - **Keyword:** update published kindle book file
-- **Audio:** bookkraftai.com/b86
+- **Audio:** BOOKKRAFTAI.COM/B86
 
 #### Shrinking a heavy EPUB
 Advanced formatting · diagram
@@ -916,7 +916,7 @@ Advanced formatting · diagram
 - **Band:** diagram (chapter splitting against a single file, load time)
 - **Social:** <one-line hook>
 - **Keyword:** epub file size optimization large book
-- **Audio:** bookkraftai.com/b87
+- **Audio:** BOOKKRAFTAI.COM/B87
 
 #### ONIX metadata
 Advanced formatting · diagram
@@ -926,7 +926,7 @@ Advanced formatting · diagram
 - **Band:** diagram (ONIX field mapping: title, author, BISAC)
 - **Social:** <one-line hook>
 - **Keyword:** onix metadata ebook explained
-- **Audio:** bookkraftai.com/b88
+- **Audio:** BOOKKRAFTAI.COM/B88
 
 #### One ISBN per format
 Advanced formatting · diagram
@@ -936,7 +936,7 @@ Advanced formatting · diagram
 - **Band:** diagram (separate ISBNs for ebook, paperback and hardcover)
 - **Social:** <one-line hook>
 - **Keyword:** isbn per format ebook print rules
-- **Audio:** bookkraftai.com/b89
+- **Audio:** BOOKKRAFTAI.COM/B89
 
 #### Choosing a trim size
 Advanced formatting · diagram
@@ -946,7 +946,7 @@ Advanced formatting · diagram
 - **Band:** diagram (common trim sizes compared: 5x8, 6x9, 8.5x11)
 - **Social:** <one-line hook>
 - **Keyword:** kdp trim size formatting guide
-- **Audio:** bookkraftai.com/b90
+- **Audio:** BOOKKRAFTAI.COM/B90
 
 #### Page numbers vs locations
 Advanced formatting · diagram
@@ -956,7 +956,7 @@ Advanced formatting · diagram
 - **Band:** diagram (static page numbers against dynamic locations)
 - **Social:** <one-line hook>
 - **Keyword:** print page numbers vs ebook location
-- **Audio:** bookkraftai.com/b91
+- **Audio:** BOOKKRAFTAI.COM/B91
 
 #### Front matter by genre
 Advanced formatting · diagram
@@ -966,7 +966,7 @@ Advanced formatting · diagram
 - **Band:** diagram (front matter by genre: fiction, non-fiction, academic)
 - **Social:** <one-line hook>
 - **Keyword:** front matter template ebook genre
-- **Audio:** bookkraftai.com/b92
+- **Audio:** BOOKKRAFTAI.COM/B92
 
 #### Names and spelling consistency
 Advanced formatting · diagram
@@ -976,7 +976,7 @@ Advanced formatting · diagram
 - **Band:** diagram (name and spelling drift, caught by a scan)
 - **Social:** <one-line hook>
 - **Keyword:** manuscript consistency checker names
-- **Audio:** bookkraftai.com/b93
+- **Audio:** BOOKKRAFTAI.COM/B93
 
 #### Formatting a whole series
 Advanced formatting · diagram
@@ -986,7 +986,7 @@ Advanced formatting · diagram
 - **Band:** diagram (one series template applied across every book in the set)
 - **Social:** <one-line hook>
 - **Keyword:** format book series consistent style
-- **Audio:** bookkraftai.com/b94
+- **Audio:** BOOKKRAFTAI.COM/B94
 
 #### Read-aloud media overlays
 Advanced formatting · diagram
@@ -996,7 +996,7 @@ Advanced formatting · diagram
 - **Band:** diagram (text and audio synced, the line highlighting itself)
 - **Social:** <one-line hook>
 - **Keyword:** epub3 media overlay read aloud
-- **Audio:** bookkraftai.com/b95
+- **Audio:** BOOKKRAFTAI.COM/B95
 
 #### Glossary and index links
 Advanced formatting · diagram
@@ -1006,7 +1006,7 @@ Advanced formatting · diagram
 - **Band:** diagram (an index term jumping to its place in the text)
 - **Social:** <one-line hook>
 - **Keyword:** glossary index formatting epub
-- **Audio:** bookkraftai.com/b96
+- **Audio:** BOOKKRAFTAI.COM/B96
 
 #### Comics and manga panels
 Advanced formatting · diagram
@@ -1016,7 +1016,7 @@ Advanced formatting · diagram
 - **Band:** diagram (panel grid positioning in a fixed layout)
 - **Social:** <one-line hook>
 - **Keyword:** comic manga fixed layout epub kdp
-- **Audio:** bookkraftai.com/b97
+- **Audio:** BOOKKRAFTAI.COM/B97
 
 #### Dark mode
 Advanced formatting · diagram
@@ -1026,7 +1026,7 @@ Advanced formatting · diagram
 - **Band:** diagram (light against dark mode, contrast compared)
 - **Social:** <one-line hook>
 - **Keyword:** dark mode epub css kindle
-- **Audio:** bookkraftai.com/b98
+- **Audio:** BOOKKRAFTAI.COM/B98
 
 #### Google Docs to clean EPUB
 Advanced formatting · diagram
@@ -1036,7 +1036,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a Google Docs export, and the hidden markup cleaned out of it)
 - **Social:** <one-line hook>
 - **Keyword:** google docs to epub kindle clean
-- **Audio:** bookkraftai.com/b99
+- **Audio:** BOOKKRAFTAI.COM/B99
 
 #### The pre-upload QA checklist
 Advanced formatting · diagram
@@ -1046,7 +1046,7 @@ Advanced formatting · diagram
 - **Band:** diagram (a 15-point pre-submission QA checklist)
 - **Social:** <one-line hook>
 - **Keyword:** ebook formatting qa checklist before kdp
-- **Audio:** bookkraftai.com/b100
+- **Audio:** BOOKKRAFTAI.COM/B100
 
 ---
 
