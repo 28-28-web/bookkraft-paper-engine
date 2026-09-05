@@ -111,7 +111,11 @@ export function resolveOrder(book, pool, editionName, interiorPath, { quiet = fa
   if (!Array.isArray(book.parts) || !book.parts.length)
     die('book.json needs a "parts" array, even if it is one part holding every page.');
 
-  const wantsEdition = Boolean(editionName) && editionName !== 'full';
+  /* "full" means the whole book, unless a book actually defines an edition by
+     that name — then it is an edition like any other, and listing it in
+     book.json is wiring rather than decoration. */
+  const wantsEdition = Boolean(editionName) &&
+    (editionName !== 'full' || Boolean((book.editions || {}).full));
   const edition = wantsEdition ? (book.editions || {})[editionName] : null;
   if (wantsEdition && !edition)
     die(`book.json has no edition named "${editionName}".\n` +

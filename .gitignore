@@ -20,5 +20,9 @@ books/**/page*.png
 
 # The new exporters write here: EPUBs, caption lists, and one PNG per block per
 # social size. All of it is regenerable from the interior, and the images alone
-# run to tens of MB, so none of it belongs in git.
-books/**/exports/
+# run to tens of MB, so none of it belongs in git. The empty folder skeleton
+# does: a fresh clone should have somewhere for the exports to land, so the
+# .gitkeep files survive and everything beside them is ignored.
+books/**/exports/**
+!books/**/exports/**/
+!books/**/exports/**/.gitkeep

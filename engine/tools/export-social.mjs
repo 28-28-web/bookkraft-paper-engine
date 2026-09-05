@@ -27,6 +27,10 @@
        --fallback close   blocks with no Social line borrow the page's closing
                           sentence (default: leave it empty and say so)
        --bom              write the CSV with a UTF-8 BOM, for Excel
+       --layout flat|nested
+                          how export-diagrams.mjs was run, so the image columns
+                          point at real files. Defaults to book.json's
+                          "imageLayout", then flat.
        --out-dir <dir>    default books/<slug>/exports/social
 
    Writes: captions.json and captions.csv
@@ -52,6 +56,7 @@ const editionName = flagOf(argv, 'edition');
 const checkOnly = hasFlag(argv, 'check');
 const fallback = flagOf(argv, 'fallback');
 const wantBom = hasFlag(argv, 'bom');
+const layoutFlag = flagOf(argv, 'layout');
 if (fallback && fallback !== 'close')
   die(`--fallback takes "close" (the page's closing line), not "${fallback}".`);
 
@@ -66,6 +71,14 @@ if (!backlog.path)
 const label = !editionName || editionName === 'full' ? 'full' : editionName;
 const outDir = path.resolve(flagOf(argv, 'out-dir') || path.join(dir, 'exports', 'social'));
 const imgDir = 'exports/images';       // where export-diagrams.mjs writes, relative to the book
+/* Must match how export-diagrams.mjs was told to lay the files out, or every
+   image column in the CSV points at a file that is not there. */
+const layout = layoutFlag || book.imageLayout || 'flat';
+if (!['flat', 'nested'].includes(layout))
+  die(`--layout takes "flat" or "nested", not "${layout}".`);
+const imagePath = (slug, size) => layout === 'nested'
+  ? `${imgDir}/${size}/${slug}.png`
+  : `${imgDir}/${slug}-${size}.png`;
 
 /* ------------------------------------------------------------------- rows */
 const rows = [];
@@ -81,7 +94,11 @@ for (const p of parts) {
     if (backlog.path && !entry) strays.push(title);
 
     const closing = page.paras.find((par) => /class="close"/.test(par.attrs));
-    let caption = entry?.social || null;
+    /* A scaffolded backlog ships the line as "- **Social:** <one-line hook>".
+       That placeholder is not a caption: treat anything still wrapped in angle
+       brackets as unwritten, so --check keeps telling the truth. */
+    const raw = entry?.social || null;
+    let caption = raw && /^<.*>$/.test(raw.trim()) ? null : raw;
     let captionFrom = caption ? 'blocks.md' : null;
     if (!caption && fallback === 'close' && closing) {
       caption = closing.text;
@@ -107,9 +124,9 @@ for (const p of parts) {
       subtitle: page.sub || '',
       closing_line: closing ? closing.text : '',
       action: entry?.action || (page.askHtml || '').replace(/<[^>]*>/g, '').trim(),
-      image_square: `${imgDir}/${base}-square.png`,
-      image_landscape: `${imgDir}/${base}-landscape.png`,
-      image_book: `${imgDir}/${base}-book.png`,
+      image_square: imagePath(base, 'square'),
+      image_landscape: imagePath(base, 'landscape'),
+      image_book: imagePath(base, 'book'),
       book_title: book.title || slug,
       brand: book.brand || '',
       edition: label,

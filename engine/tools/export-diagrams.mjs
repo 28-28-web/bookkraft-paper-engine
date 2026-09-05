@@ -28,6 +28,10 @@
        --edition <name>   only that edition's blocks ("full" = all)
        --only "<title>"   one block, by title (repeatable)
        --sizes a,b,c      any of book,square,landscape (default: all three)
+       --layout flat|nested
+                          flat (default):   exports/images/<slug>-square.png
+                          nested:           exports/images/square/<slug>.png
+                          book.json's "imageLayout" sets the default per book
        --label            print the block's title and the book's brand on the
                           social canvases (square, landscape), not on book
        --svg              also copy the raw .svg next to the PNGs
@@ -56,6 +60,7 @@ if (!bookDir) {
 const editionName = flagOf(argv, 'edition');
 const wantSvg = hasFlag(argv, 'svg');
 const wantLabel = hasFlag(argv, 'label');
+const layoutFlag = flagOf(argv, 'layout');
 const bg = flagOf(argv, 'bg');
 const padFlag = flagOf(argv, 'pad');
 const onlyTitles = argv.reduce((acc, a, i) => (a === '--only' && argv[i + 1] ? [...acc, argv[i + 1]] : acc), []);
@@ -67,6 +72,17 @@ const { dir, slug, book, interiorPath, html } = loadBook(bookDir);
 const { pool } = splitInterior(html, interiorPath);
 const { parts } = resolveOrder(book, pool, editionName, interiorPath, { quiet: true });
 const outDir = path.resolve(flagOf(argv, 'out-dir') || path.join(dir, 'exports', 'images'));
+
+/* Where a size's file lands. Flat keeps one folder per book, which is easier to
+   drag into a scheduler; nested keeps one folder per size, which is easier to
+   hand to someone who only wants the squares. The book picks its own default so
+   nobody has to remember a flag. */
+const layout = layoutFlag || book.imageLayout || 'flat';
+if (!['flat', 'nested'].includes(layout))
+  die(`--layout takes "flat" or "nested", not "${layout}".`);
+const fileFor = (slug, size) => layout === 'nested'
+  ? path.join(outDir, size, `${slug}.png`)
+  : path.join(outDir, `${slug}-${size}.png`);
 
 /* ------------------------------------------------------------- what to draw */
 const jobs = [];
@@ -97,7 +113,7 @@ await withRenderer(async (shot) => {
   for (const page of jobs) {
     for (const size of sizes) {
       const preset = PRESETS[size];
-      const out = path.join(outDir, `${page.slug}-${size}.png`);
+      const out = fileFor(page.slug, size);
       await shot({
         svg: page.band === 'diagram' ? page.svg : null,
         imagePath: page.band === 'photo' ? path.resolve(dir, page.photoSrc) : null,
@@ -127,7 +143,7 @@ const diagrams = jobs.filter((j) => j.band === 'diagram').length;
 const photos = jobs.filter((j) => j.band === 'photo').length;
 const bytes = written.reduce((n, f) => n + fs.statSync(f).size, 0);
 
-console.log(`wrote ${written.length} files to ${rel(outDir)}/  (${(bytes / 1048576).toFixed(1)} MB)`);
+console.log(`wrote ${written.length} files to ${rel(outDir)}/  (${(bytes / 1048576).toFixed(1)} MB, ${layout} layout)`);
 console.log(`  ${jobs.length} block${jobs.length === 1 ? '' : 's'} (${diagrams} diagram, ${photos} photo)` +
             ` x ${sizes.length} size${sizes.length === 1 ? '' : 's'}: ${sizes.map((s) => `${s} ${PRESETS[s].width}x${PRESETS[s].height}`).join(', ')}` +
             (editionName ? `  [${editionName} edition]` : ''));
