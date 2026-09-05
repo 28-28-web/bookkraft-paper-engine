@@ -35,14 +35,20 @@
     {
       "name": "EPUB & Kindle",
       "eyebrow": "Phase 2",
-      "why": "",
-      "blocks": []
+      "why": "What is actually inside the file Amazon reads.",
+      "blocks": [
+        "The NCX file",
+        "EPUBCheck",
+        "Font licences"
+      ]
     },
     {
       "name": "Cover design",
       "eyebrow": "Phase 3",
-      "why": "",
-      "blocks": []
+      "why": "One flat image, and the numbers that size it.",
+      "blocks": [
+        "Cover geometry"
+      ]
     },
     {
       "name": "Rejections & fixes",
@@ -59,8 +65,10 @@
     {
       "name": "Advanced formatting",
       "eyebrow": "Phase 6",
-      "why": "",
-      "blocks": []
+      "why": "The formats, scripts and edge cases the basics do not cover.",
+      "blocks": [
+        "MOBI is dead"
+      ]
     }
   ],
   "editions": {
@@ -81,16 +89,16 @@
       "Title page and copyright page",
       "The print test read",
       "Inside an EPUB file",
-      "The NCX table of contents",
+      "The NCX file",
       "HTML TOC vs logical TOC",
       "Media queries for readers",
       "SVG diagrams, not pictures",
-      "EPUBCheck: zero red errors",
+      "EPUBCheck",
       "Editing the OPF metadata",
       "Reflowable vs fixed layout",
       "Colour on E Ink",
       "Collapsing margins",
-      "Font embedding licences",
+      "Font licences",
       "Images that do not load",
       "The BookKraft stylesheet",
       "Declaring the cover image",
@@ -101,7 +109,7 @@
       "A perfect B5 page",
       "The EPUB cleanup script",
       "The thumbnail test",
-      "The cover size calculator",
+      "Cover geometry",
       "Spine thickness maths",
       "The barcode safe zone",
       "Exporting a print cover PDF",
@@ -177,14 +185,14 @@
       "Links that work",
       "Smart table design",
       "Title page and copyright page",
-      "The NCX table of contents",
-      "EPUBCheck: zero red errors",
+      "The NCX file",
+      "EPUBCheck",
       "Reflowable vs fixed layout",
-      "Font embedding licences",
+      "Font licences",
       "Images that do not load",
       "Kindle Previewer",
       "Unicode and special characters",
-      "The cover size calculator",
+      "Cover geometry",
       "Spine thickness maths",
       "The barcode safe zone"
     ]

@@ -192,13 +192,13 @@ EPUB & Kindle · diagram
 - **Keyword:** epub file structure explained
 - **Audio:** BOOKKRAFTAI.COM/B16
 
-#### The NCX table of contents
+#### The NCX file
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (NCX file hierarchy beside the reader's navigation menu)
-- **Social:** <one-line hook>
+- **Social:** A contents page you typed is not the contents menu. The Kindle builds that from a file you never see.
 - **Keyword:** kindle table of contents ncx file
 - **Audio:** BOOKKRAFTAI.COM/B17
 
@@ -232,13 +232,13 @@ EPUB & Kindle · diagram
 - **Keyword:** ai svg diagram code generator
 - **Audio:** BOOKKRAFTAI.COM/B20
 
-#### EPUBCheck: zero red errors
+#### EPUBCheck
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (reading a validation error and following it to the fix)
-- **Social:** <one-line hook>
+- **Social:** Your reader app forgives a broken EPUB. The store does not, and it will not tell you which line.
 - **Keyword:** epubcheck online validator tutorial
 - **Audio:** BOOKKRAFTAI.COM/B21
 
@@ -282,13 +282,13 @@ EPUB & Kindle · diagram
 - **Keyword:** css margin collapsing epub fix
 - **Audio:** BOOKKRAFTAI.COM/B25
 
-#### Font embedding licences
+#### Font licences
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (OTF/TTF to @font-face declaration flow)
-- **Social:** <one-line hook>
+- **Social:** Paying for a font does not always buy the right to ship it inside a book you sell.
 - **Keyword:** how to embed fonts in epub legally
 - **Audio:** BOOKKRAFTAI.COM/B26
 
@@ -396,13 +396,13 @@ Cover design · diagram
 - **Keyword:** kdp book cover thumbnail check
 - **Audio:** BOOKKRAFTAI.COM/B36
 
-#### The cover size calculator
+#### Cover geometry
 Cover design · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (cover dimensions: front, back, spine, safe zone)
-- **Social:** <one-line hook>
+- **Social:** A paperback cover is not a front. It is back, spine and front in one flat image sized to your page count.
 - **Keyword:** kdp cover size calculator templates
 - **Audio:** BOOKKRAFTAI.COM/B37
 
@@ -804,7 +804,7 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (MOBI deprecation timeline and the conversion path out)
-- **Social:** <one-line hook>
+- **Social:** Amazon stopped taking MOBI. If that is still your master file, it has nowhere left to go.
 - **Keyword:** convert mobi to epub3 kindle 2025
 - **Audio:** BOOKKRAFTAI.COM/B76
 

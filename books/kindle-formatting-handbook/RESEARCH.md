@@ -31,16 +31,16 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 14 | Phase 1 | HIGH | Title page and copyright page | বইয়ের টাইটেল পেইজ ও কপিরাইট পেইজ সাজানোর নিয়ম | kindle title page copyright page template | "kindle title page copyright page template" | 0–10/মাস (US) — GKP |
 | 15 | Phase 1 | MEDIUM | The print test read | ম্যানুস্ক্রিপ্ট ড্রাফট রিভিউ: পেপার ইঞ্জিন প্রিন্ট টেস্টের গুরুত্ব | draft manuscript check for printing | "draft manuscript check for printing" | 0–10/মাস (US) — GKP |
 | 16 | Phase 2 | MEDIUM | Inside an EPUB file | ইপাব (EPUB) আর্কিটেকচার: জিপ ফাইলের ভেতরে আসলে কী থাকে? | epub file structure explained | "epub file structure explained" | 0–10/মাস (US) — GKP |
-| 17 | Phase 2 | HIGH | The NCX table of contents | নেভিগেশনাল ডকস: এনসিএক্স (NCX) টেবিল অফ কন্টেন্টস কী? | kindle table of contents ncx file | "kindle table of contents ncx file" | 0–10/মাস (US) — GKP |
+| 17 | Phase 2 | HIGH | The NCX file | নেভিগেশনাল ডকস: এনসিএক্স (NCX) টেবিল অফ কন্টেন্টস কী? | kindle table of contents ncx file | "kindle table of contents ncx file" | 0–10/মাস (US) — GKP |
 | 18 | Phase 2 | MEDIUM | HTML TOC vs logical TOC | এইচটিএমএল টিওসি (HTML TOC) বনাম লজিক্যাল টিওসি | difference html toc and ncx toc | "difference html toc and ncx toc" | 0–10/মাস (US) — GKP |
 | 19 | Phase 2 | MEDIUM | Media queries for readers | মিডিয়া কোয়েরি ব্যবহার করে সিএসএস রেসপন্সিভ লেআউট | css media queries kindle epub devices | "css media queries kindle epub devices" | 0–10/মাস (US) — GKP |
 | 20 | Phase 2 | MEDIUM | SVG diagrams, not pictures | এআই-জেনারেটেড SVG ডায়াগ্রাম: কেন এটি ছবির চেয়ে সেরা? | ai svg diagram code generator | "ai svg diagram code generator" | 0–10/মাস (US) — GKP |
-| 21 | Phase 2 | HIGH | EPUBCheck: zero red errors | ইপাব চেক (EPUBCheck) ভ্যালিডেশন: ১টি লাল এররও থাকা চলবে না | epubcheck online validator tutorial | "epubcheck online validator tutorial" |  |
+| 21 | Phase 2 | HIGH | EPUBCheck | ইপাব চেক (EPUBCheck) ভ্যালিডেশন: ১টি লাল এররও থাকা চলবে না | epubcheck online validator tutorial | "epubcheck online validator tutorial" |  |
 | 22 | Phase 2 | MEDIUM | Editing the OPF metadata | কনটেন্ট ওপিএফ (OPF) মেটাডেটা এডিটিংয়ের ম্যাজিক | modify opf metadata file epub | "modify opf metadata file epub" | 0–10/মাস (US) — GKP |
 | 23 | Phase 2 | HIGH | Reflowable vs fixed layout | কিন্ডল রিফলোয়েবল লেআউট বনাম ফিক্সড লেআউট: কোনটি ব্যবহার করবেন? | kindle reflowable vs fixed layout | "kindle reflowable vs fixed layout" |  |
 | 24 | Phase 2 | MEDIUM | Colour on E Ink | ই-ইঙ্ক (E-ink) কালার লিমিটেশন: ডার্ক মোড ফ্রেন্ডলি কালার প্যালেট | color contrast rules for e-ink kindle | "color contrast rules for e-ink kindle" | 0–10/মাস (US) — GKP |
 | 25 | Phase 2 | MEDIUM | Collapsing margins | সিএসএস মার্জিন কোলাপ্সিং: প্যারাগ্রাফ স্পেসিংয়ের বাগ ফিক্স | css margin collapsing epub fix | "css margin collapsing epub fix" | 0–10/মাস (US) — GKP |
-| 26 | Phase 2 | HIGH | Font embedding licences | এমবেডেড ফন্ট লাইসেন্সিং: কিন্ডল ই-বুকে ফন্ট এমবেড করার নিয়ম | how to embed fonts in epub legally | "how to embed fonts in epub legally" |  |
+| 26 | Phase 2 | HIGH | Font licences | এমবেডেড ফন্ট লাইসেন্সিং: কিন্ডল ই-বুকে ফন্ট এমবেড করার নিয়ম | how to embed fonts in epub legally | "how to embed fonts in epub legally" |  |
 | 27 | Phase 2 | HIGH | Images that do not load | রিমোট ইমেজ লিঙ্কিং বনাম লোকাল সোর্সিং: ইপাব স্ট্যান্ডার্ড | images not showing in epub solution | "images not showing in epub solution" |  |
 | 28 | Phase 2 | MEDIUM | The BookKraft stylesheet | বুকক্রাফট অটোমেটেড সিএসএস স্টাইলশিট কাস্টমাইজেশন | bookkraftai css stylesheet kdp | "bookkraftai css stylesheet kdp" | 0–10/মাস (US) — GKP |
 | 29 | Phase 2 | MEDIUM | Declaring the cover image | কভার ইমেজ ইনডেক্সিং: কভার ডিক্লেয়ার করার সঠিক এক্সএমএল ট্যাগ | kdp cover image xml entry epub | "kdp cover image xml entry epub" | 0–10/মাস (US) — GKP |
@@ -51,7 +51,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 34 | Phase 2 | MEDIUM | A perfect B5 page | বুকক্রাফট পেপার ইঞ্জিন দিয়ে B5 নিখুঁত পেজ লেআউট তৈরি | b5 book formatting css print | "b5 book formatting css print" | 0–10/মাস (US) — GKP |
 | 35 | Phase 2 | MEDIUM | The EPUB cleanup script | ইপাব ক্লিনআপ স্ক্রিপ্ট: ফালতু ট্যাগ এক ক্লিকে মুছে ফেলুন | remove span and class tags epub python | "remove span and class tags epub python" | 0–10/মাস (US) — GKP |
 | 36 | Phase 3 | MEDIUM | The thumbnail test | বুক কাভার থাম্বনেইল টেস্ট: মোবাইল স্ক্রিনে কি লেখা পড়া যায়? | kdp book cover thumbnail check | "kdp book cover thumbnail check" | 0–10/মাস (US) — GKP |
-| 37 | Phase 3 | HIGH | The cover size calculator | কেডিপি কাভার সাইজ ক্যালকুলেটর ব্যবহার করার নিয়ম | kdp cover size calculator templates | "kdp cover size calculator templates" |  |
+| 37 | Phase 3 | HIGH | Cover geometry | কেডিপি কাভার সাইজ ক্যালকুলেটর ব্যবহার করার নিয়ম | kdp cover size calculator templates | "kdp cover size calculator templates" |  |
 | 38 | Phase 3 | HIGH | Spine thickness maths | স্পাইন থিকনেস ম্যাথমেটিক্স: পেইজ কাউন্ট ও কাগজের ধরণ নির্ধারণ | kdp spine width math calculation | "kdp spine width math calculation" |  |
 | 39 | Phase 3 | HIGH | The barcode safe zone | অ্যামাজন বারকোড সেফটি: নিচের ডানদিকের হলুদ বক্স হ্যাক | amazon barcode placement safety zone | "amazon barcode placement safety zone" |  |
 | 40 | Phase 3 | HIGH | Exporting a print cover PDF | পিডিএফ কাস্টমাইজেশন: কেডিপি প্রিন্ট কাভারের সঠিক পিডিএফ ফরম্যাট | export pdf for kdp print cover cmyk | "export pdf for kdp print cover cmyk" |  |
@@ -134,16 +134,16 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **14. Title page and copyright page** — একই cluster — টাইটেল/কপিরাইট পেজ ফরম্যাটিং সরাসরি একাধিক গাইডে কোর বিষয়।
 - **15. The print test read** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **16. Inside an EPUB file** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **17. The NCX table of contents** — Kboards, Goodreads author blogs, Smashwords community — বছরের পর বছর ধরে (2015-2026) recurring, এমনকি বই de-list হওয়ার ঘটনাও।
+- **17. The NCX file** — Kboards, Goodreads author blogs, Smashwords community — বছরের পর বছর ধরে (2015-2026) recurring, এমনকি বই de-list হওয়ার ঘটনাও।
 - **18. HTML TOC vs logical TOC** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **19. Media queries for readers** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **20. SVG diagrams, not pictures** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **21. EPUBCheck: zero red errors** — একাধিক প্রতিদ্বন্দ্বী পেইড টুল/সার্ভিস (EPUB Fixer, KDP Readiness Score) শুধু এই সমস্যা সমাধানে গড়ে উঠেছে — জোরালো market validation।
+- **21. EPUBCheck** — একাধিক প্রতিদ্বন্দ্বী পেইড টুল/সার্ভিস (EPUB Fixer, KDP Readiness Score) শুধু এই সমস্যা সমাধানে গড়ে উঠেছে — জোরালো market validation।
 - **22. Editing the OPF metadata** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **23. Reflowable vs fixed layout** — Kboards + Adobe community + Kobo Writing Life ব্লগ — reflowable vs fixed layout একটা মৌলিক, বহুল-আলোচিত সিদ্ধান্ত-বিন্দু, বিশেষ করে ইমেজ-ভারী বইয়ের জন্য।
 - **24. Colour on E Ink** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **25. Collapsing margins** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **26. Font embedding licences** — Adobe community-তে 2019-2025 জুড়ে (৬ বছর) বারবার একই "Embedded Subset" বিভ্রান্তি।
+- **26. Font licences** — Adobe community-তে 2019-2025 জুড়ে (৬ বছর) বারবার একই "Embedded Subset" বিভ্রান্তি।
 - **27. Images that do not load** — Adobe community-তে 2020-2023 জুড়ে recurring ("images not showing" — apostrophe in filename, display settings, ইত্যাদি নানা কারণ)।
 - **28. The BookKraft stylesheet** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **29. Declaring the cover image** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
@@ -154,7 +154,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **34. A perfect B5 page** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **35. The EPUB cleanup script** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **36. The thumbnail test** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **37. The cover size calculator** — Adobe community + selfpublishingtitans.com — cover thumbnail/gutter/margin এরর নিয়ে recurring থ্রেড (2024-2025)।
+- **37. Cover geometry** — Adobe community + selfpublishingtitans.com — cover thumbnail/gutter/margin এরর নিয়ে recurring থ্রেড (2024-2025)।
 - **38. Spine thickness maths** — একই ক্লাস্টার — spine width ক্যালকুলেশন ভুল নিয়ে বাস্তব কেস (2025)।
 - **39. The barcode safe zone** — selfpublishingtitans.com + Goodreads author blogs — barcode placement ভুল নিয়ে বাস্তব অভিজ্ঞতা।
 - **40. Exporting a print cover PDF** — কভার cluster-এরই অংশ, CMYK/bleed নিয়ে Adobe forum-এ recurring।
