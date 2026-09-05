@@ -24,37 +24,37 @@
   },
   "parts": [
     {
-      "name": "Phase 1: ম্যানুস্ক্রিপ্ট প্রস্তুতকরণ ও টাইপোগ্রাফি",
+      "name": "Manuscript & typography",
       "eyebrow": "Phase 1",
       "why": "",
       "blocks": []
     },
     {
-      "name": "Phase 2: ইপাব ও কিন্ডল ফরম্যাটিং ডিপ-ডাইভ",
+      "name": "EPUB & Kindle",
       "eyebrow": "Phase 2",
       "why": "",
       "blocks": []
     },
     {
-      "name": "Phase 3: বুক কভার ডিজাইন ও টেকনিক্যাল স্পেসিফিকেশন",
+      "name": "Cover design",
       "eyebrow": "Phase 3",
       "why": "",
       "blocks": []
     },
     {
-      "name": "Phase 4: সাধারণ কেডিপি রিজেকশন ও ফিক্স",
+      "name": "Rejections & fixes",
       "eyebrow": "Phase 4",
       "why": "",
       "blocks": []
     },
     {
-      "name": "Phase 5: আপলোড প্রক্রিয়া ও পাবলিশিং সেটিংস",
+      "name": "Publishing settings",
       "eyebrow": "Phase 5",
       "why": "",
       "blocks": []
     },
     {
-      "name": "Phase 6: অ্যাডভান্সড ও স্পেশালাইজড ফরম্যাটিং (নতুন, মাইক্রো-নিশ গভীরতা)",
+      "name": "Advanced formatting",
       "eyebrow": "Phase 6",
       "why": "",
       "blocks": []
