@@ -188,5 +188,7 @@
       "Spine thickness maths",
       "The barcode safe zone"
     ]
-  }
+  },
+  "audioQrPx": 32,
+  "audioLive": false
 }

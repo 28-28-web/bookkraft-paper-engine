@@ -60,7 +60,13 @@ const edition = editionName ? (book.editions || {})[editionName] : null;
    nothing at all, which is why an empty or broken QR cannot appear. */
 const backlog = readBlocksMd(dir);
 const audioQr = new Map();       // title -> inline <svg> string
-const withAudio = allTitles.filter((t) => backlog.entries.get(t)?.audioUrl);
+/* "audioLive": false in book.json means the URLs are decided but the landing
+   pages are not up yet: keep them in blocks.md, print nothing. Flipping one
+   JSON flag later turns every code on at once, with no page edits and no
+   hundred-line find-and-replace. */
+const audioLive = book.audioLive !== false;
+const withAudio = audioLive ? allTitles.filter((t) => backlog.entries.get(t)?.audioUrl) : [];
+const audioHeld = !audioLive && allTitles.filter((t) => backlog.entries.get(t)?.audioUrl).length;
 /* The printed size of the code. 30px is what the footer holds without growing;
    a book can raise it in book.json, but a taller code makes a taller footer,
    so re-run check.mjs after. */
@@ -405,6 +411,8 @@ if (withAudio.length)
   console.log(`  ${withAudio.length} page(s) carry an audio QR code at ${QR_PX}px ` +
               `(${(QR_PX * PX_MM).toFixed(1)}mm printed)`);
 for (const w of qrWarnings) console.log(`  warn: ${w}`);
+if (audioHeld)
+  console.log(`  ${audioHeld} page(s) have an audio URL, held back by "audioLive": false in book.json`);
 console.log(`  ${countWord(allTitles.length)} in ${parts.length} part${parts.length > 1 ? 's' : ''}` +
             `, cover + copyright` +
             (contentsPages ? ` + contents×${contentsPages}` : '') +

@@ -65,6 +65,9 @@ const { pool } = splitInterior(html, interiorPath);
    URL. A QR code on a screen is useless, so the EPUB gets the same link as
    something you can tap. Same field, same rule: no URL, nothing rendered. */
 const backlog = readBlocksMd(dir);
+/* Same switch as the print build: URLs can be written long before the pages
+   they point at exist. */
+const audioLive = book.audioLive !== false;
 
 /* No --edition means the whole book, which is NOT the same as asking for an
    edition named "full": a book may define one, listing pages it has not
@@ -445,7 +448,7 @@ ${paras}
     <p class="lbl">${esc(page.askLabel || 'Do this')}</p>
     <p>${toXhtml(page.askHtml)}</p>
   </aside>` : ''}${(() => {
-    const raw = backlog.entries.get(title)?.audioUrl;
+    const raw = audioLive ? backlog.entries.get(title)?.audioUrl : null;
     if (!raw) return '';
     const href = /^[a-z][a-z0-9+.-]*:/i.test(raw) ? raw : `https://${raw}`;
     return `
