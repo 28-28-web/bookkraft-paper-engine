@@ -34,7 +34,10 @@
         "Spacing and indents",
         "Headers and footers",
         "Drop caps",
-        "Heading levels"
+        "Heading levels",
+        "Links that work",
+        "Smart table design",
+        "Title and copyright"
       ]
     },
     {
@@ -44,7 +47,9 @@
       "blocks": [
         "The NCX file",
         "EPUBCheck",
-        "Font licences"
+        "Font licences",
+        "Reflowable or fixed",
+        "Missing images"
       ]
     },
     {
@@ -91,7 +96,7 @@
       "Smart table design",
       "Custom bullets and lists",
       "Editing the AI out",
-      "Title page and copyright page",
+      "Title and copyright",
       "The print test read",
       "Inside an EPUB file",
       "The NCX file",
@@ -100,11 +105,11 @@
       "SVG diagrams, not pictures",
       "EPUBCheck",
       "Editing the OPF metadata",
-      "Reflowable vs fixed layout",
+      "Reflowable or fixed",
       "Colour on E Ink",
       "Collapsing margins",
       "Font licences",
-      "Images that do not load",
+      "Missing images",
       "The BookKraft stylesheet",
       "Declaring the cover image",
       "Kindle Previewer",
@@ -189,12 +194,12 @@
       "Heading levels",
       "Links that work",
       "Smart table design",
-      "Title page and copyright page",
+      "Title and copyright",
       "The NCX file",
       "EPUBCheck",
-      "Reflowable vs fixed layout",
+      "Reflowable or fixed",
       "Font licences",
-      "Images that do not load",
+      "Missing images",
       "Kindle Previewer",
       "Unicode and special characters",
       "Cover geometry",

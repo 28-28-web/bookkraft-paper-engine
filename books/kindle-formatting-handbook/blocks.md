@@ -124,7 +124,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a clickable link's path out of the book and back)
-- **Social:** <one-line hook>
+- **Social:** A link inside a book has to point at a bookmark. Point it at a page number and the font size breaks it.
 - **Keyword:** add hyperlinks to kindle book format
 - **Audio:** BOOKKRAFTAI.COM/B10
 
@@ -134,7 +134,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (fixed-width against responsive table grid)
-- **Social:** <one-line hook>
+- **Social:** Five columns fit a page and fall off a phone. A table nobody can see is a table nobody reads.
 - **Keyword:** responsive table css for epub
 - **Audio:** BOOKKRAFTAI.COM/B11
 
@@ -158,13 +158,13 @@ Manuscript & typography · diagram
 - **Keyword:** edit ai manuscript bypass ai detectors
 - **Audio:** BOOKKRAFTAI.COM/B13
 
-#### Title page and copyright page
+#### Title and copyright
 Manuscript & typography · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the front matter every book needs, as a checklist layout)
-- **Social:** <one-line hook>
+- **Social:** Opening straight into chapter one is what makes a book read like a draft.
 - **Keyword:** kindle title page copyright page template
 - **Audio:** BOOKKRAFTAI.COM/B14
 
@@ -252,13 +252,13 @@ EPUB & Kindle · diagram
 - **Keyword:** modify opf metadata file epub
 - **Audio:** BOOKKRAFTAI.COM/B22
 
-#### Reflowable vs fixed layout
+#### Reflowable or fixed
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (text reflowing around a fixed image position)
-- **Social:** <one-line hook>
+- **Social:** Reflowable text bends to the reader. Fixed layout keeps your page and takes their font size away.
 - **Keyword:** kindle reflowable vs fixed layout
 - **Audio:** BOOKKRAFTAI.COM/B23
 
@@ -292,13 +292,13 @@ EPUB & Kindle · diagram
 - **Keyword:** how to embed fonts in epub legally
 - **Audio:** BOOKKRAFTAI.COM/B26
 
-#### Images that do not load
+#### Missing images
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a local image path resolving, and a remote one failing)
-- **Social:** <one-line hook>
+- **Social:** A grey box where a picture should be is nearly always one capital letter, or a file still on your website.
 - **Keyword:** images not showing in epub solution
 - **Audio:** BOOKKRAFTAI.COM/B27
 

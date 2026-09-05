@@ -28,7 +28,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 11 | Phase 1 | HIGH | Smart table design | স্মার্ট টেবিল ডিজাইন: মোবাইলে টেবিল ভেঙে যাওয়া বন্ধ করুন | responsive table css for epub | "responsive table css for epub" | 0–10/মাস (US) — GKP |
 | 12 | Phase 1 | MEDIUM | Custom bullets and lists | বুলিট পয়েন্ট ও লিস্টস: ইপাব সিএসএস দিয়ে কাস্টমাইজেশন | custom bullet points css kindle | "custom bullet points css kindle" | 0–10/মাস (US) — GKP |
 | 13 | Phase 1 | MEDIUM | Editing the AI out | এআই ম্যানুস্ক্রিপ্ট এডিটিং: রোবটিক শব্দ কীভাবে বাদ দেবেন? | edit ai manuscript bypass ai detectors | "edit ai manuscript bypass ai detectors" | 0–10/মাস (US) — GKP |
-| 14 | Phase 1 | HIGH | Title page and copyright page | বইয়ের টাইটেল পেইজ ও কপিরাইট পেইজ সাজানোর নিয়ম | kindle title page copyright page template | "kindle title page copyright page template" | 0–10/মাস (US) — GKP |
+| 14 | Phase 1 | HIGH | Title and copyright | বইয়ের টাইটেল পেইজ ও কপিরাইট পেইজ সাজানোর নিয়ম | kindle title page copyright page template | "kindle title page copyright page template" | 0–10/মাস (US) — GKP |
 | 15 | Phase 1 | MEDIUM | The print test read | ম্যানুস্ক্রিপ্ট ড্রাফট রিভিউ: পেপার ইঞ্জিন প্রিন্ট টেস্টের গুরুত্ব | draft manuscript check for printing | "draft manuscript check for printing" | 0–10/মাস (US) — GKP |
 | 16 | Phase 2 | MEDIUM | Inside an EPUB file | ইপাব (EPUB) আর্কিটেকচার: জিপ ফাইলের ভেতরে আসলে কী থাকে? | epub file structure explained | "epub file structure explained" | 0–10/মাস (US) — GKP |
 | 17 | Phase 2 | HIGH | The NCX file | নেভিগেশনাল ডকস: এনসিএক্স (NCX) টেবিল অফ কন্টেন্টস কী? | kindle table of contents ncx file | "kindle table of contents ncx file" | 0–10/মাস (US) — GKP |
@@ -37,11 +37,11 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 20 | Phase 2 | MEDIUM | SVG diagrams, not pictures | এআই-জেনারেটেড SVG ডায়াগ্রাম: কেন এটি ছবির চেয়ে সেরা? | ai svg diagram code generator | "ai svg diagram code generator" | 0–10/মাস (US) — GKP |
 | 21 | Phase 2 | HIGH | EPUBCheck | ইপাব চেক (EPUBCheck) ভ্যালিডেশন: ১টি লাল এররও থাকা চলবে না | epubcheck online validator tutorial | "epubcheck online validator tutorial" |  |
 | 22 | Phase 2 | MEDIUM | Editing the OPF metadata | কনটেন্ট ওপিএফ (OPF) মেটাডেটা এডিটিংয়ের ম্যাজিক | modify opf metadata file epub | "modify opf metadata file epub" | 0–10/মাস (US) — GKP |
-| 23 | Phase 2 | HIGH | Reflowable vs fixed layout | কিন্ডল রিফলোয়েবল লেআউট বনাম ফিক্সড লেআউট: কোনটি ব্যবহার করবেন? | kindle reflowable vs fixed layout | "kindle reflowable vs fixed layout" |  |
+| 23 | Phase 2 | HIGH | Reflowable or fixed | কিন্ডল রিফলোয়েবল লেআউট বনাম ফিক্সড লেআউট: কোনটি ব্যবহার করবেন? | kindle reflowable vs fixed layout | "kindle reflowable vs fixed layout" |  |
 | 24 | Phase 2 | MEDIUM | Colour on E Ink | ই-ইঙ্ক (E-ink) কালার লিমিটেশন: ডার্ক মোড ফ্রেন্ডলি কালার প্যালেট | color contrast rules for e-ink kindle | "color contrast rules for e-ink kindle" | 0–10/মাস (US) — GKP |
 | 25 | Phase 2 | MEDIUM | Collapsing margins | সিএসএস মার্জিন কোলাপ্সিং: প্যারাগ্রাফ স্পেসিংয়ের বাগ ফিক্স | css margin collapsing epub fix | "css margin collapsing epub fix" | 0–10/মাস (US) — GKP |
 | 26 | Phase 2 | HIGH | Font licences | এমবেডেড ফন্ট লাইসেন্সিং: কিন্ডল ই-বুকে ফন্ট এমবেড করার নিয়ম | how to embed fonts in epub legally | "how to embed fonts in epub legally" |  |
-| 27 | Phase 2 | HIGH | Images that do not load | রিমোট ইমেজ লিঙ্কিং বনাম লোকাল সোর্সিং: ইপাব স্ট্যান্ডার্ড | images not showing in epub solution | "images not showing in epub solution" |  |
+| 27 | Phase 2 | HIGH | Missing images | রিমোট ইমেজ লিঙ্কিং বনাম লোকাল সোর্সিং: ইপাব স্ট্যান্ডার্ড | images not showing in epub solution | "images not showing in epub solution" |  |
 | 28 | Phase 2 | MEDIUM | The BookKraft stylesheet | বুকক্রাফট অটোমেটেড সিএসএস স্টাইলশিট কাস্টমাইজেশন | bookkraftai css stylesheet kdp | "bookkraftai css stylesheet kdp" | 0–10/মাস (US) — GKP |
 | 29 | Phase 2 | MEDIUM | Declaring the cover image | কভার ইমেজ ইনডেক্সিং: কভার ডিক্লেয়ার করার সঠিক এক্সএমএল ট্যাগ | kdp cover image xml entry epub | "kdp cover image xml entry epub" | 0–10/মাস (US) — GKP |
 | 30 | Phase 2 | HIGH | Kindle Previewer | কিন্ডল প্রিভিউয়ার টুলের সাহায্যে রিয়েল-实时 টেস্টিং | kindle previewer desktop tool guide | "kindle previewer desktop tool guide" |  |
@@ -131,7 +131,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **11. Smart table design** — একাধিক আধুনিক গাইড (2026) স্পষ্ট করে বলছে: "HTML tables in ebooks are problematic, don't reflow well on small screens" — একটা স্বীকৃত কোর সমস্যা।
 - **12. Custom bullets and lists** — সীমিত সরাসরি প্রমাণ (Goodreads Editio forum-এ ১টা থ্রেড) — real কিন্তু কম আলোচিত, নিশ্চিতভাবে niche/low-frequency।
 - **13. Editing the AI out** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **14. Title page and copyright page** — একই cluster — টাইটেল/কপিরাইট পেজ ফরম্যাটিং সরাসরি একাধিক গাইডে কোর বিষয়।
+- **14. Title and copyright** — একই cluster — টাইটেল/কপিরাইট পেজ ফরম্যাটিং সরাসরি একাধিক গাইডে কোর বিষয়।
 - **15. The print test read** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **16. Inside an EPUB file** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **17. The NCX file** — Kboards, Goodreads author blogs, Smashwords community — বছরের পর বছর ধরে (2015-2026) recurring, এমনকি বই de-list হওয়ার ঘটনাও।
@@ -140,11 +140,11 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **20. SVG diagrams, not pictures** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **21. EPUBCheck** — একাধিক প্রতিদ্বন্দ্বী পেইড টুল/সার্ভিস (EPUB Fixer, KDP Readiness Score) শুধু এই সমস্যা সমাধানে গড়ে উঠেছে — জোরালো market validation।
 - **22. Editing the OPF metadata** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **23. Reflowable vs fixed layout** — Kboards + Adobe community + Kobo Writing Life ব্লগ — reflowable vs fixed layout একটা মৌলিক, বহুল-আলোচিত সিদ্ধান্ত-বিন্দু, বিশেষ করে ইমেজ-ভারী বইয়ের জন্য।
+- **23. Reflowable or fixed** — Kboards + Adobe community + Kobo Writing Life ব্লগ — reflowable vs fixed layout একটা মৌলিক, বহুল-আলোচিত সিদ্ধান্ত-বিন্দু, বিশেষ করে ইমেজ-ভারী বইয়ের জন্য।
 - **24. Colour on E Ink** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **25. Collapsing margins** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **26. Font licences** — Adobe community-তে 2019-2025 জুড়ে (৬ বছর) বারবার একই "Embedded Subset" বিভ্রান্তি।
-- **27. Images that do not load** — Adobe community-তে 2020-2023 জুড়ে recurring ("images not showing" — apostrophe in filename, display settings, ইত্যাদি নানা কারণ)।
+- **27. Missing images** — Adobe community-তে 2020-2023 জুড়ে recurring ("images not showing" — apostrophe in filename, display settings, ইত্যাদি নানা কারণ)।
 - **28. The BookKraft stylesheet** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **29. Declaring the cover image** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **30. Kindle Previewer** — Adobe community-তে Kindle Previewer crash/error নিয়ে recurring থ্রেড (2020-2025)।
