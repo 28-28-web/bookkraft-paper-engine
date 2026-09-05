@@ -42,6 +42,7 @@ import {
   loadBook, splitInterior, resolveOrder, readPage, slugify,
 } from './lib/book-model.mjs';
 import { Zip } from './lib/zip.mjs';
+import { readBlocksMd } from './lib/blocks-md.mjs';
 
 /* ---------------------------------------------------------------- arguments */
 const argv = process.argv.slice(2);
@@ -60,10 +61,17 @@ if (buildAll && outFlag) die('--all writes one file per edition, so it cannot ta
 
 const { dir, slug, book, interiorPath, html } = loadBook(bookDir);
 const { pool } = splitInterior(html, interiorPath);
+/* The print edition puts a QR code in the footer for a block that has an audio
+   URL. A QR code on a screen is useless, so the EPUB gets the same link as
+   something you can tap. Same field, same rule: no URL, nothing rendered. */
+const backlog = readBlocksMd(dir);
 
+/* No --edition means the whole book, which is NOT the same as asking for an
+   edition named "full": a book may define one, listing pages it has not
+   written yet, and a plain export must not be held to that list. */
 const editions = buildAll
-  ? ['full', ...Object.keys(book.editions || {})]
-  : [editionFlag || 'full'];
+  ? [...new Set(['full', ...Object.keys(book.editions || {})])]
+  : [editionFlag || null];
 
 /* -------------------------------------------------------------- XML helpers */
 /* XHTML is XML: only five named entities are legal, and every void element has
@@ -207,6 +215,11 @@ aside.ask .lbl {
   font-weight: bold;
 }
 aside.ask p { margin: 0; }
+
+/* The audio link, for a block whose blocks.md entry carries an Audio URL. The
+   printed book puts a QR code here instead; a reader on a screen can just tap. */
+p.listen { margin: 1em 0 0; font-family: sans-serif; font-size: 0.85em; }
+p.listen a { color: #4F46E5; text-decoration: underline; }
 
 /* ---- front matter ---- */
 .cover-image { margin: 0; padding: 0; text-align: center; }
@@ -431,7 +444,14 @@ ${paras}
   ${page.askHtml ? `<aside class="ask" epub:type="tip">
     <p class="lbl">${esc(page.askLabel || 'Do this')}</p>
     <p>${toXhtml(page.askHtml)}</p>
-  </aside>` : ''}
+  </aside>` : ''}${(() => {
+    const raw = backlog.entries.get(title)?.audioUrl;
+    if (!raw) return '';
+    const href = /^[a-z][a-z0-9+.-]*:/i.test(raw) ? raw : `https://${raw}`;
+    return `
+  <p class="listen"><a href="${escAttr(href)}">` +
+      `<span aria-hidden="true">&#128266;</span> ${esc(book.audioLabel || 'Listen to this page')}</a></p>`;
+  })()}
 </section>`;
 
       files.set(`OEBPS/${href}`, xhtml(title, body, { lang }));

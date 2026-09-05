@@ -34,7 +34,114 @@
 <body>
   <main class="deck">
 
-    <!-- pages go here, one <section class="sheet bb"> each -->
+    <section class="sheet bb">
+      <h2 class="sr">Manuscript hygiene explainer page: a Word file can look tidy while it is held together by tabs, double spaces and empty paragraphs; turning on formatting marks shows them, and deleting them is what makes the layout survive an EPUB export.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 01</div>
+        <span class="pill">Manuscript &amp; typography</span>
+      </div>
+      <h1 class="title">Manuscript hygiene</h1>
+      <div class="sub">Clean the file before you format it</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same line of a manuscript shown twice. On screen it looks like a neatly indented sentence. With formatting marks turned on, the same line shows a tab arrow, two space dots and three paragraph marks, the ones that break an EPUB.">
+          <defs>
+            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+          </defs>
+
+          <text x="24" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT YOU SEE IN WORD</text>
+          <rect x="24" y="26" width="544" height="52" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
+          <text x="48" y="57" xml:space="preserve" style="font-family:'Inter',sans-serif;font-size:14px;fill:#1A1A2E">        The night was cold.</text>
+
+          <text x="24" y="102" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT IS ACTUALLY IN THE FILE</text>
+          <rect x="24" y="114" width="544" height="52" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
+          <text x="48" y="145" style="font-family:'JetBrains Mono',monospace;font-size:14px;fill:#DC2626">→<tspan fill="#DC2626">··</tspan><tspan fill="#1A1A2E">The night was cold.</tspan><tspan fill="#DC2626">¶¶¶</tspan></text>
+          <text x="486" y="145" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">tab · spaces · empty paragraphs</text>
+
+          <text x="296" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Same line. Only one of them is what Kindle reads.</text>
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say the manuscript is done and it looks fine on screen.</p>
+        <p>Word hides how you got there. That indent might be a tab or five spaces. The gap above a chapter might be twelve empty paragraphs, and an e-reader keeps every one, so you get <span class="bad">ragged indents and blank screens</span>.</p>
+        <p><span class="hl">Turn the marks on and they stop hiding.</span> Delete what you didn't mean to type, then style the spacing. <span class="good">It exports clean.</span></p>
+        <p class="close">You can't clean what you can't see.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">TURN THIS ON</span>
+        <p>Press Ctrl+Shift+8, read one chapter with the marks on, and delete every tab, double space and empty paragraph you find.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
+    <section class="sheet bb">
+      <h2 class="sr">Page breaks explainer page: tapping Enter until the text reaches a new page leaves empty paragraphs behind, and because a Kindle reflows text those empty paragraphs turn into blank screens in the middle of a chapter. One page break does the same job on any device.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 02</div>
+        <span class="pill">Manuscript &amp; typography</span>
+      </div>
+      <h1 class="title">Page breaks, not Enter</h1>
+      <div class="sub">Why blank screens show up mid-chapter</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: two rows. In the first, twelve presses of Enter go through the reader, which reflows the text, and end in blank pages in the middle of a chapter. In the second, one page break goes through the same reader and ends with the chapter starting clean.">
+          <defs>
+            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+          </defs>
+
+          <text x="24" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">TAPPING ENTER</text>
+          <rect x="24" y="26" width="150" height="54" rx="12" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
+          <text x="99" y="49" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#DC2626">Enter × 12</text>
+          <text x="99" y="64" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">to reach a new page</text>
+
+          <rect x="220" y="26" width="150" height="54" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
+          <text x="295" y="49" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">The Kindle</text>
+          <text x="295" y="64" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">reflows the text</text>
+
+          <rect x="416" y="26" width="150" height="54" rx="12" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
+          <text x="491" y="49" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#DC2626">Blank screens</text>
+          <text x="491" y="64" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">inside the chapter</text>
+
+          <line x1="174" y1="53" x2="220" y2="53" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
+          <line x1="370" y1="53" x2="416" y2="53" stroke="#DC2626" stroke-width="1.75" marker-end="url(#ar)"/>
+
+          <text x="24" y="104" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">ONE PAGE BREAK</text>
+          <rect x="24" y="116" width="150" height="54" rx="12" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#cs)"/>
+          <text x="99" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">Page break</text>
+          <text x="99" y="154" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:11px;fill:#6366F1">Ctrl + Enter</text>
+
+          <rect x="220" y="116" width="150" height="54" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
+          <text x="295" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">The Kindle</text>
+          <text x="295" y="154" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">reflows the text</text>
+
+          <rect x="416" y="116" width="150" height="54" rx="12" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
+          <text x="491" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#0D9488">Chapter opens</text>
+          <text x="491" y="154" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">on a fresh screen</text>
+
+          <line x1="174" y1="143" x2="220" y2="143" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
+          <line x1="370" y1="143" x2="416" y2="143" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
+
+          <text x="296" y="192" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Same reader, same file. One of them survives it.</text>
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say chapter four ends halfway down the page, so you tap Enter until the cursor drops onto a fresh one.</p>
+        <p>Those taps are empty paragraphs. A Kindle rebuilds the text for the reader's font size, so the chapter stops ending where it did for you, and they land <span class="bad">as blank screens mid-chapter</span>.</p>
+        <p>A page break says it differently. <span class="hl">Start the next thing on a new page, wherever this one finishes.</span> <span class="good">Every chapter opens clean.</span></p>
+        <p class="close">Enter moves the text. A break moves the page.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">SWAP THEM OUT</span>
+        <p>Delete the runs of empty paragraphs, then set "page break before" on your Heading 1 style once.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
 
   </main>
   <script src="../../engine/sheet-tools.js"></script>

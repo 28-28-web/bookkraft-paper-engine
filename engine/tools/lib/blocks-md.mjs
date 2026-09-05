@@ -11,11 +11,17 @@
        - **Band:** photo (steak resting on a board)
        - **Social:** Cutting straight off the pan spills the juice you paid for.
        - **Keyword:** why rest meat before cutting
+       - **Audio:** https://example.com/listen/resting-meat
 
-   The last two lines are optional. **Social** is a one-line hook for a post,
+   The last three lines are optional. **Social** is a one-line hook for a post,
    written for someone scrolling rather than someone reading the page.
-   **Keyword** is the search phrase the page answers. Neither is ever printed
-   in the book; export-social.mjs is what reads them.
+   **Keyword** is the search phrase the page answers. Neither is printed;
+   export-social.mjs reads them.
+
+   **Audio** is where a recording of this page lives. It IS printed, as a small
+   QR code and a "Listen" line in the page footer, generated at build time by
+   build-book.mjs. Leave the line out and the footer stays exactly as it was:
+   no empty box, no broken QR.
 
    Entries are keyed by title, exactly as the <h1 class="title"> in the
    interior and the "blocks" arrays in book.json spell it.
@@ -35,6 +41,9 @@ const FIELDS = {
   'keyword': 'keyword',
   'target keyword': 'keyword',
   'target_keyword': 'keyword',
+  'audio': 'audioUrl',
+  'audio url': 'audioUrl',
+  'audio_url': 'audioUrl',
 };
 
 const clean = (s) => String(s ?? '')
@@ -63,11 +72,15 @@ export function readBlocksMd(bookDir) {
 
   const flush = () => {
     if (!cur) return;
-    for (const k of ['what', 'useWhen', 'action', 'band', 'social', 'keyword']) cur[k] = clean(cur[k]);
+    for (const k of ['what', 'useWhen', 'action', 'band', 'social', 'keyword', 'audioUrl'])
+      cur[k] = clean(cur[k]);
     /* optional fields read as absent, not as an empty string: a book written
        before these lines existed must parse exactly as it did. */
     if (cur.social === '') cur.social = null;
     if (cur.keyword === '') cur.keyword = null;
+    /* a placeholder like "<url>" is not a URL: treat it as unwritten, the way
+       export-social.mjs treats a placeholder caption */
+    if (cur.audioUrl === '' || /^<.*>$/.test(cur.audioUrl)) cur.audioUrl = null;
     entries.set(cur.title, cur);
     order.push(cur.title);
     cur = null;
@@ -84,7 +97,7 @@ export function readBlocksMd(bookDir) {
       flush();
       cur = {
         title: clean(titleM[1]), part, category: null, bandKind: null,
-        what: '', useWhen: '', action: '', band: '', social: '', keyword: '',
+        what: '', useWhen: '', action: '', band: '', social: '', keyword: '', audioUrl: '',
       };
       field = null;
       continue;

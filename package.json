@@ -16,6 +16,7 @@
     "diagrams": "node engine/tools/export-diagrams.mjs"
   },
   "devDependencies": {
-    "playwright": "^1.48.0"
+    "playwright": "^1.48.0",
+    "qrcode": "^1.5.4"
   }
 }

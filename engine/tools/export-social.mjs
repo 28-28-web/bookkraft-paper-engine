@@ -14,6 +14,7 @@
        - **Band:** photo (steak resting on a board)
        - **Social:** Cutting straight off the pan spills the juice you paid for.
        - **Keyword:** why rest meat before cutting
+       - **Audio:** https://example.com/listen/resting-meat
 
    Usage:
        node engine/tools/export-social.mjs books/<slug>
@@ -125,6 +126,7 @@ for (const p of parts) {
       social_caption: caption || '',
       caption_source: captionFrom || '',
       target_keyword: entry?.keyword || '',
+      audio_url: entry?.audioUrl || '',
       alt_text: page.band === 'diagram' ? (page.svgAlt || page.srSummary || '')
         : page.band === 'photo' ? (page.photoAlt || '') : '',
       subtitle: page.sub || '',
@@ -163,8 +165,8 @@ if (checkOnly) {
 /* ------------------------------------------------------------------ write */
 const COLUMNS = [
   'n', 'title', 'slug', 'part', 'category', 'band',
-  'social_caption', 'caption_source', 'target_keyword', 'alt_text', 'subtitle',
-  'closing_line', 'action',
+  'social_caption', 'caption_source', 'target_keyword', 'audio_url', 'alt_text',
+  'subtitle', 'closing_line', 'action',
   'image_square', 'image_landscape', 'image_book', 'book_title', 'brand', 'edition',
 ];
 

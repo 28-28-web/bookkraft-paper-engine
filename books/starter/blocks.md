@@ -16,7 +16,9 @@ Keep the four lines. They map onto the page:
 Two more lines are optional and NEITHER is printed. **Social** is the one-line hook for a
 post about this page, written for someone scrolling rather than someone reading.
 **Keyword** is the search phrase the page answers — keep it beside the page you are
-writing, not in a research file you have to remember to open. Pair them with the page's
+writing, not in a research file you have to remember to open. **Audio** is a link to a
+recording of the page; give it a real URL and the build prints a QR code and a Listen
+line into that page's footer, with no edit to the page itself. Pair them with the page's
 diagram and you have the post:
 
     node engine/tools/export-social.mjs books/<slug>     # captions.json + captions.csv
@@ -36,6 +38,7 @@ Security · diagram
 - **Band:** diagram (attack: there and back across a trust boundary, red leak arrow)
 - **Social:** Your app can reach things an attacker cannot. That is exactly what they borrow it for.
 - **Keyword:** ssrf guard user supplied url
+- **Audio:** <url of the recording>
 
 ---
 
@@ -49,4 +52,5 @@ Security · diagram
 - **Band:**
 - **Social:**   <- optional, never printed, one line for a post
 - **Keyword:**  <- optional, never printed, the search phrase this page answers
+- **Audio:**    <- optional, a URL: prints a QR + Listen in the footer when set
 -->

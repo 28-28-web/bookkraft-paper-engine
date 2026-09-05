@@ -23,8 +23,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  die, esc, pad2, flagOf, loadBook, splitInterior, resolveOrder,
+  die, esc, escAttr, pad2, flagOf, loadBook, splitInterior, resolveOrder,
 } from './lib/book-model.mjs';
+import { readBlocksMd } from './lib/blocks-md.mjs';
 
 /* ---------------------------------------------------------------- arguments */
 const argv = process.argv.slice(2);
@@ -50,6 +51,47 @@ const { head, tail, pool } = splitInterior(html, interiorPath);
 /* --------------------------------------------------- 2. resolve the running order */
 const { parts, allTitles } = resolveOrder(book, pool, editionName, interiorPath);
 const edition = editionName ? (book.editions || {})[editionName] : null;
+
+/* --------------------------------------------- 2b. the audio QR codes, if any
+   A block with an `- **Audio:**` line in blocks.md gets a QR code and a Listen
+   line stamped into its footer here, at assembly. Nothing is written into the
+   interior, so recording the audio later is a one-line edit to blocks.md and
+   a rebuild: no page is ever touched again. A block without the line gets
+   nothing at all, which is why an empty or broken QR cannot appear. */
+const backlog = readBlocksMd(dir);
+const audioQr = new Map();       // title -> inline <svg> string
+const withAudio = allTitles.filter((t) => backlog.entries.get(t)?.audioUrl);
+/* The printed size of the code. 30px is what the footer holds without growing;
+   a book can raise it in book.json, but a taller code makes a taller footer,
+   so re-run check.mjs after. */
+const QR_PX = Number(book.audioQrPx || 30);
+const PX_MM = 25.4 / 96;              // the engine's page model is 96dpi
+const MIN_MODULE_MM = 0.4;            // the usual floor for a code that scans off paper
+const qrWarnings = [];
+if (withAudio.length) {
+  const QRCode = (await import('qrcode')).default;
+  for (const title of withAudio) {
+    const url = backlog.entries.get(title).audioUrl;
+    /* margin 0: the footer supplies the quiet zone. Level M survives the ink
+       spread of a small printed code without doubling the module count. */
+    const opts = { errorCorrectionLevel: 'M' };
+    const modules = QRCode.create(url, opts).modules.size;
+    const mmPerModule = (QR_PX * PX_MM) / modules;
+    if (mmPerModule < MIN_MODULE_MM) {
+      const needPx = Math.ceil((MIN_MODULE_MM * modules) / PX_MM);
+      qrWarnings.push(
+        `"${title}": ${modules} modules at ${QR_PX}px is ${mmPerModule.toFixed(2)}mm per module, ` +
+        `under the ${MIN_MODULE_MM}mm a printed code usually needs.
+` +
+        `    Shorten the URL, or set "audioQrPx": ${needPx} in book.json and re-run check.mjs.`);
+    }
+    const svg = await QRCode.toString(url, {
+      ...opts, type: 'svg', margin: 0,
+      color: { dark: '#1A1A2E', light: '#FFFFFF' },
+    });
+    audioQr.set(title, svg.replace(/^<\?xml[^>]*\?>\s*/, '').replace('<svg ', '<svg role="img" aria-label="QR code linking to the audio version of this page" '));
+  }
+}
 
 /* ------------------------------------------------------- 3. printed book data */
 const B = {
@@ -208,14 +250,22 @@ for (let i = 0; i < indexPages; i++) {
    The interior stays neutral, so a page can move between parts (or books)
    without being rewritten. The eyebrow number and the running foot are stamped
    here, at assembly, from book.json. */
-const stampPage = (section, partName, nth) => {
+const stampPage = (section, partName, nth, title) => {
   let s = section;
   const eyebrow = B.numbered
     ? `<b>${esc(B.series)}</b> · No. ${pad2(nth)}`
     : `<b>${esc(B.series)}</b>`;
   s = s.replace(/(<div class="eyebrow">)[\s\S]*?(<\/div>)/, `$1${eyebrow}$2`);
   s = s.replace(/(<span class="brand">)[^<]*(<\/span>)/, `$1${esc(B.brand)}$2`);
-  s = s.replace(/(<span class="series">)[^<]*(<\/span>)/, `$1${esc(partName)}$2`);
+
+  /* The listen block rides inside the footer's right-hand span, so the page
+     number stays dead-centre and no page needs new markup. */
+  const qr = audioQr.get(title);
+  const listen = qr
+    ? `<span class="audio"><span class="qr"${QR_PX === 30 ? '' : ` style="width:${QR_PX}px;height:${QR_PX}px;flex:0 0 ${QR_PX}px"`}>${qr}</span><span class="lbl">` +
+      `<span class="ico" aria-hidden="true">&#128266;</span> ${esc(book.audioLabel || 'Listen')}</span></span>`
+    : '';
+  s = s.replace(/(<span class="series">)[^<]*(<\/span>)/, `$1${listen}${esc(partName)}$2`);
   return s;
 };
 
@@ -333,7 +383,7 @@ const out = [coverSection, copyrightSection, ...contentsSections];
 let nth = 0;   // the printed No. runs through the whole book, not per part
 parts.forEach((p, i) => {
   out.push(dividerSection(p, i));
-  p.titles.forEach((t) => out.push(stampPage(pool.get(t), p.name, ++nth)));
+  p.titles.forEach((t) => out.push(stampPage(pool.get(t), p.name, ++nth, t)));
 });
 out.push(...indexSections);
 
@@ -351,6 +401,10 @@ fs.writeFileSync(outPath, merged);
 
 const rel = path.relative(process.cwd(), outPath).replace(/\\/g, '/');
 console.log(`wrote ${out.length} pages to ${rel}`);
+if (withAudio.length)
+  console.log(`  ${withAudio.length} page(s) carry an audio QR code at ${QR_PX}px ` +
+              `(${(QR_PX * PX_MM).toFixed(1)}mm printed)`);
+for (const w of qrWarnings) console.log(`  warn: ${w}`);
 console.log(`  ${countWord(allTitles.length)} in ${parts.length} part${parts.length > 1 ? 's' : ''}` +
             `, cover + copyright` +
             (contentsPages ? ` + contents×${contentsPages}` : '') +

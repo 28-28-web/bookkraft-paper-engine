@@ -26,8 +26,11 @@
     {
       "name": "Manuscript & typography",
       "eyebrow": "Phase 1",
-      "why": "",
-      "blocks": []
+      "why": "The file you hand to KDP is only as clean as the one you wrote in.",
+      "blocks": [
+        "Manuscript hygiene",
+        "Page breaks, not Enter"
+      ]
     },
     {
       "name": "EPUB & Kindle",
