@@ -10,10 +10,12 @@
        - **Action:** five minutes for a steak, fifteen for a roast.
        - **Band:** photo (steak resting on a board)
        - **Social:** Cutting straight off the pan spills the juice you paid for.
+       - **Keyword:** why rest meat before cutting
 
-   The last line is optional and new: a one-line hook for a post, written for
-   someone scrolling, not for someone reading the page. It never appears in
-   the book — export-social.mjs is what reads it.
+   The last two lines are optional. **Social** is a one-line hook for a post,
+   written for someone scrolling rather than someone reading the page.
+   **Keyword** is the search phrase the page answers. Neither is ever printed
+   in the book; export-social.mjs is what reads them.
 
    Entries are keyed by title, exactly as the <h1 class="title"> in the
    interior and the "blocks" arrays in book.json spell it.
@@ -30,6 +32,9 @@ const FIELDS = {
   'social': 'social',
   'social caption': 'social',
   'social_caption': 'social',
+  'keyword': 'keyword',
+  'target keyword': 'keyword',
+  'target_keyword': 'keyword',
 };
 
 const clean = (s) => String(s ?? '')
@@ -58,8 +63,11 @@ export function readBlocksMd(bookDir) {
 
   const flush = () => {
     if (!cur) return;
-    for (const k of ['what', 'useWhen', 'action', 'band', 'social']) cur[k] = clean(cur[k]);
+    for (const k of ['what', 'useWhen', 'action', 'band', 'social', 'keyword']) cur[k] = clean(cur[k]);
+    /* optional fields read as absent, not as an empty string: a book written
+       before these lines existed must parse exactly as it did. */
     if (cur.social === '') cur.social = null;
+    if (cur.keyword === '') cur.keyword = null;
     entries.set(cur.title, cur);
     order.push(cur.title);
     cur = null;
@@ -76,7 +84,7 @@ export function readBlocksMd(bookDir) {
       flush();
       cur = {
         title: clean(titleM[1]), part, category: null, bandKind: null,
-        what: '', useWhen: '', action: '', band: '', social: '',
+        what: '', useWhen: '', action: '', band: '', social: '', keyword: '',
       };
       field = null;
       continue;

@@ -233,10 +233,11 @@ Cooking · photo
 - **Band:** photo (steak resting on a board, juices gathering)
 ```
 
-There is an optional fifth line, **Social**, which is never printed:
+There are two optional lines, neither of them printed:
 
 ```
 - **Social:** Cut it straight off the pan and the juice ends up on the board.
+- **Keyword:** why rest meat before cutting
 ```
 
 It is the one-line hook for a post about this page, and `engine/tools/export-social.mjs`

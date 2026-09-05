@@ -13,6 +13,7 @@
        - **What:** heat drives the juices to the middle ...
        - **Band:** photo (steak resting on a board)
        - **Social:** Cutting straight off the pan spills the juice you paid for.
+       - **Keyword:** why rest meat before cutting
 
    Usage:
        node engine/tools/export-social.mjs books/<slug>
@@ -32,6 +33,10 @@
                           point at real files. Defaults to book.json's
                           "imageLayout", then flat.
        --out-dir <dir>    default books/<slug>/exports/social
+
+   The optional `- **Keyword:**` line rides along as the `target_keyword`
+   column, so the phrase a page was written to answer reaches the post and the
+   store metadata without opening a second file.
 
    Writes: captions.json and captions.csv
 
@@ -119,6 +124,7 @@ for (const p of parts) {
       band: page.band,                                   // diagram | photo | none
       social_caption: caption || '',
       caption_source: captionFrom || '',
+      target_keyword: entry?.keyword || '',
       alt_text: page.band === 'diagram' ? (page.svgAlt || page.srSummary || '')
         : page.band === 'photo' ? (page.photoAlt || '') : '',
       subtitle: page.sub || '',
@@ -157,7 +163,8 @@ if (checkOnly) {
 /* ------------------------------------------------------------------ write */
 const COLUMNS = [
   'n', 'title', 'slug', 'part', 'category', 'band',
-  'social_caption', 'caption_source', 'alt_text', 'subtitle', 'closing_line', 'action',
+  'social_caption', 'caption_source', 'target_keyword', 'alt_text', 'subtitle',
+  'closing_line', 'action',
   'image_square', 'image_landscape', 'image_book', 'book_title', 'brand', 'edition',
 ];
 

@@ -48,5 +48,6 @@ Two more rules for those:
 
 9. Every image needs alt text. A diagram carries `aria-label` on its `<svg>`, a photo
    carries `alt` on its `<img>`. `export-epub.mjs` refuses to build without it.
-10. `blocks.md` may carry an optional `- **Social:**` line: the one-line hook for a post.
-    It is never printed in the book. Only `export-social.mjs` reads it.
+10. `blocks.md` may carry two optional lines, neither of them printed: `- **Social:**`,
+    the one-line hook for a post, and `- **Keyword:**`, the search phrase the page
+    answers. Only `export-social.mjs` reads them, into `captions.csv`.
