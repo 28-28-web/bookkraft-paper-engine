@@ -328,7 +328,7 @@ EPUB & Kindle · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the preview loop across screen sizes and orientations)
-- **Social:** <one-line hook>
+- **Social:** The app you opened the EPUB in is not a Kindle. Amazon's previewer is, and it is free.
 - **Keyword:** kindle previewer desktop tool guide
 - **Audio:** BOOKKRAFTAI.COM/B30
 
@@ -342,13 +342,13 @@ EPUB & Kindle · diagram
 - **Keyword:** epub chapter splitting guidelines file size
 - **Audio:** BOOKKRAFTAI.COM/B31
 
-#### Unicode and special characters
+#### Special characters
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a wrong-encoding error screen, and the UTF-8 conversion that fixes it)
-- **Social:** <one-line hook>
+- **Social:** Symbols where an accent should be is an encoding bug. An empty box is a font bug. Different fixes.
 - **Keyword:** utf-8 encoding epub kindle errors
 - **Audio:** BOOKKRAFTAI.COM/B32
 
@@ -412,7 +412,7 @@ Cover design · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (cream against white paper, spine thickness compared)
-- **Social:** <one-line hook>
+- **Social:** Add twenty pages and the cover is the wrong size. The spine is page count times paper.
 - **Keyword:** kdp spine width math calculation
 - **Audio:** BOOKKRAFTAI.COM/B38
 
@@ -422,7 +422,7 @@ Cover design · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the barcode's safe zone on the back cover)
-- **Social:** <one-line hook>
+- **Social:** Amazon prints a barcode on your back cover whether you left room for it or not.
 - **Keyword:** amazon barcode placement safety zone
 - **Audio:** BOOKKRAFTAI.COM/B39
 

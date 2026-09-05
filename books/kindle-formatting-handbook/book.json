@@ -49,7 +49,9 @@
         "EPUBCheck",
         "Font licences",
         "Reflowable or fixed",
-        "Missing images"
+        "Missing images",
+        "Kindle Previewer",
+        "Special characters"
       ]
     },
     {
@@ -57,7 +59,9 @@
       "eyebrow": "Phase 3",
       "why": "One flat image, and the numbers that size it.",
       "blocks": [
-        "Cover geometry"
+        "Cover geometry",
+        "Spine thickness maths",
+        "The barcode safe zone"
       ]
     },
     {
@@ -114,7 +118,7 @@
       "Declaring the cover image",
       "Kindle Previewer",
       "Splitting chapters into files",
-      "Unicode and special characters",
+      "Special characters",
       "What the reader can change",
       "A perfect B5 page",
       "The EPUB cleanup script",
@@ -201,7 +205,7 @@
       "Font licences",
       "Missing images",
       "Kindle Previewer",
-      "Unicode and special characters",
+      "Special characters",
       "Cover geometry",
       "Spine thickness maths",
       "The barcode safe zone"

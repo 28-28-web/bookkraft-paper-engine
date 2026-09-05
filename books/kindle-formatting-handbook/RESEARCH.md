@@ -46,7 +46,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 29 | Phase 2 | MEDIUM | Declaring the cover image | কভার ইমেজ ইনডেক্সিং: কভার ডিক্লেয়ার করার সঠিক এক্সএমএল ট্যাগ | kdp cover image xml entry epub | "kdp cover image xml entry epub" | 0–10/মাস (US) — GKP |
 | 30 | Phase 2 | HIGH | Kindle Previewer | কিন্ডল প্রিভিউয়ার টুলের সাহায্যে রিয়েল-实时 টেস্টিং | kindle previewer desktop tool guide | "kindle previewer desktop tool guide" |  |
 | 31 | Phase 2 | MEDIUM | Splitting chapters into files | সেকশন ভাগ করা: চ্যাপ্টার স্প্লিটিং এবং রিডার লোডিং টাইম | epub chapter splitting guidelines file size | "epub chapter splitting guidelines file size" | 0–10/মাস (US) — GKP |
-| 32 | Phase 2 | HIGH | Unicode and special characters | স্পেশাল ক্যারেক্টার ও ইউনিকোড এরর সমাধান করার কৌশল | utf-8 encoding epub kindle errors | "utf-8 encoding epub kindle errors" |  |
+| 32 | Phase 2 | HIGH | Special characters | স্পেশাল ক্যারেক্টার ও ইউনিকোড এরর সমাধান করার কৌশল | utf-8 encoding epub kindle errors | "utf-8 encoding epub kindle errors" |  |
 | 33 | Phase 2 | MEDIUM | What the reader can change | কিন্ডল রিডিং সেটিংস: ইউজার ফ্রন্ট-এন্ড কাস্টমাইজেশন বুঝতে পারা | kindle e-reader font settings user view | "kindle e-reader font settings user view" | 0–10/মাস (US) — GKP |
 | 34 | Phase 2 | MEDIUM | A perfect B5 page | বুকক্রাফট পেপার ইঞ্জিন দিয়ে B5 নিখুঁত পেজ লেআউট তৈরি | b5 book formatting css print | "b5 book formatting css print" | 0–10/মাস (US) — GKP |
 | 35 | Phase 2 | MEDIUM | The EPUB cleanup script | ইপাব ক্লিনআপ স্ক্রিপ্ট: ফালতু ট্যাগ এক ক্লিকে মুছে ফেলুন | remove span and class tags epub python | "remove span and class tags epub python" | 0–10/মাস (US) — GKP |
@@ -149,7 +149,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **29. Declaring the cover image** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **30. Kindle Previewer** — Adobe community-তে Kindle Previewer crash/error নিয়ে recurring থ্রেড (2020-2025)।
 - **31. Splitting chapters into files** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **32. Unicode and special characters** — 2008 থেকে 2022 পর্যন্ত (১৪ বছর!) সক্রিয় আলোচনা — the-ebook-reader.com-এ ডেডিকেটেড ফিক্স-গাইড আছে।
+- **32. Special characters** — 2008 থেকে 2022 পর্যন্ত (১৪ বছর!) সক্রিয় আলোচনা — the-ebook-reader.com-এ ডেডিকেটেড ফিক্স-গাইড আছে।
 - **33. What the reader can change** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **34. A perfect B5 page** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **35. The EPUB cleanup script** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন

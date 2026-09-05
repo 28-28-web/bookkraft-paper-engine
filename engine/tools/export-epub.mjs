@@ -292,7 +292,9 @@ function svgForEpub(svg, altText, idPrefix) {
 
 /* --------------------------------------------------------- build one edition */
 function buildEdition(editionName) {
-  const { parts, allTitles } = resolveOrder(book, pool, editionName, interiorPath, { quiet: true });
+  const resolved = resolveOrder(book, pool, editionName, interiorPath, { quiet: true, soft: buildAll });
+  if (resolved.error) return { skipped: resolved.error };
+  const { parts, allTitles } = resolved;
   const lang = book.language || (html.match(/<html[^>]*\blang="([^"]+)"/) || [])[1] || 'en';
   const isFull = !editionName || editionName === 'full';
   const label = isFull ? 'full' : editionName;
@@ -599,6 +601,10 @@ ${spineXml}
 /* --------------------------------------------------------------- write it out */
 for (const editionName of editions) {
   const built = buildEdition(editionName);
+  if (built.skipped) {
+    console.log(`skipped ${editionName === null ? 'the whole book' : `the "${editionName}" edition`}: ${built.skipped}`);
+    continue;
+  }
   const { files, opf, images, rasterJobs, allTitles, parts, label, isFull, warn } = built;
 
   /* Rasterise the diagrams, if that is what was asked for. Done here, after the

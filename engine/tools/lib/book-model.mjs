@@ -107,7 +107,11 @@ export function splitInterior(html, interiorPath) {
 
 /* --------------------------------------------------- the running order
    `editionName` null (or 'full') means the whole book. */
-export function resolveOrder(book, pool, editionName, interiorPath, { quiet = false } = {}) {
+export function resolveOrder(book, pool, editionName, interiorPath, { quiet = false, soft = false } = {}) {
+  /* soft: return { error } instead of exiting. For a caller looping over every
+     edition, where one edition listing pages nobody has written yet must not
+     take the others down with it. */
+  const fail = (msg) => { if (soft) return { error: msg }; die(msg); };
   if (!Array.isArray(book.parts) || !book.parts.length)
     die('book.json needs a "parts" array, even if it is one part holding every page.');
 
@@ -130,16 +134,19 @@ export function resolveOrder(book, pool, editionName, interiorPath, { quiet = fa
     if (titles.length) parts.push({ ...p, titles });
   }
   if (missing.length)
-    die(`book.json lists pages that are not in ${path.basename(interiorPath)}:\n` +
+    return fail(`book.json lists pages that are not in ${path.basename(interiorPath)}:\n` +
         missing.map((t) => `  - ${t}`).join('\n') +
         `\n\nEither write them, or take them out of book.json.`);
-  if (!parts.length) die('Nothing to build: every part came out empty.');
+  if (!parts.length) return fail('Nothing to build: every part came out empty.');
 
   if (keep) {
     const unknown = [...keep].filter((t) => !pool.has(t));
     if (unknown.length)
-      die(`The "${editionName}" edition lists pages that do not exist:\n` +
-          unknown.map((t) => `  - ${t}`).join('\n'));
+      return fail([
+        `the "${editionName}" edition lists ${unknown.length} page(s) that are not written yet:`,
+        ...unknown.slice(0, 5).map((t) => `  - ${t}`),
+        ...(unknown.length > 5 ? [`  ... and ${unknown.length - 5} more`] : []),
+      ].join('\n'));
   }
 
   const placed = new Set(parts.flatMap((p) => p.titles));
