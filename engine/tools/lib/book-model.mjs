@@ -1,0 +1,175 @@
+/* ==========================================================================
+   lib/book-model.mjs  -  read a book folder the way the engine reads it
+   --------------------------------------------------------------------------
+   One place that knows what a book IS: book.json, an interior file holding
+   <section class="sheet bb"> pages, and parts/editions that pick which pages
+   are in and in what order.
+
+   build-book.mjs (HTML), export-epub.mjs (EPUB), export-social.mjs and
+   export-diagrams.mjs all read the same thing, so they all read it from here.
+   Change how a page is found once, and every tool follows.
+   ========================================================================== */
+import fs from 'node:fs';
+import path from 'node:path';
+
+export const die = (msg) => { console.error('\n' + msg + '\n'); process.exit(1); };
+
+export const esc = (s) => String(s ?? '')
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+export const escAttr = (s) => esc(s).replace(/"/g, '&quot;');
+export const stripTags = (s) => String(s ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+export const pad2 = (n) => String(n).padStart(2, '0');
+
+/** A title turned into a filename-safe slug: "The bloom" -> "the-bloom". */
+export const slugify = (s) => String(s ?? '')
+  .toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'untitled';
+
+/** Read a flag's value: --edition free -> 'free'. Returns null when absent. */
+export const flagOf = (argv, name) => {
+  const i = argv.indexOf('--' + name);
+  return i === -1 ? null : argv[i + 1] ?? null;
+};
+export const hasFlag = (argv, name) => argv.includes('--' + name);
+
+/* ------------------------------------------------------------- the folder */
+export function loadBook(bookDir) {
+  if (!bookDir) die('No book folder given. Expected something like books/<slug>.');
+  const dir = path.resolve(bookDir);
+  const slug = path.basename(dir);
+  if (!fs.existsSync(dir)) die(`No such book folder: ${bookDir}`);
+
+  const jsonPath = path.join(dir, 'book.json');
+  if (!fs.existsSync(jsonPath)) die(`No book.json in ${bookDir}. Copy one from books/starter/.`);
+
+  let book;
+  try {
+    book = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  } catch (e) {
+    die(`book.json is not valid JSON:\n  ${e.message}`);
+  }
+
+  const interiorPath = path.join(dir, book.interior || `${slug}.html`);
+  if (!fs.existsSync(interiorPath))
+    die(`No interior file at ${path.relative(process.cwd(), interiorPath)}.\n` +
+        `That is the file holding your <section class="sheet bb"> pages.\n` +
+        `Name it ${slug}.html, or set "interior" in book.json.`);
+
+  return { dir, slug, book, jsonPath, interiorPath, html: fs.readFileSync(interiorPath, 'utf8') };
+}
+
+/* ----------------------------------------------- the interior, split into pages
+   head = doctype .. <main class="deck">, then one chunk per page, then the tail. */
+export function splitInterior(html, interiorPath) {
+  /* Comments are blanked (same length, so every offset stays valid) before we look
+     for pages: the file's own header comment shows the page markup as an example,
+     and that must not be mistaken for a page. */
+  const scan = html.replace(/<!--[\s\S]*?-->/g, (m) => ' '.repeat(m.length));
+  const OPEN = /<section class="sheet bb[^"]*">/g;
+  const opens = [...scan.matchAll(OPEN)];
+  if (!opens.length)
+    die(`No pages found in ${path.basename(interiorPath)}.\n` +
+        `A page is: <section class="sheet bb"> ... </section>`);
+
+  const head = html.slice(0, opens[0].index);
+  const closeIdx = scan.lastIndexOf('</section>') + '</section>'.length;
+  const tail = html.slice(closeIdx);
+  const pageChunks = [];
+  for (let i = 0; i < opens.length; i++) {
+    const start = opens[i].index;
+    const end = i + 1 < opens.length ? opens[i + 1].index : closeIdx;
+    pageChunks.push(html.slice(start, end).replace(/\s+$/, ''));
+  }
+
+  /* key every page by its title, so book.json can name them */
+  const pool = new Map();
+  for (const chunk of pageChunks) {
+    const m = chunk.match(/<h1 class="title">([\s\S]*?)<\/h1>/);
+    if (!m) die('A page has no <h1 class="title">. Every page needs one; it is how book.json finds it.');
+    const key = stripTags(m[1]);
+    if (pool.has(key)) die(`Two pages are both titled "${key}". Titles have to be unique.`);
+    pool.set(key, chunk);
+  }
+  return { head, tail, pageChunks, pool };
+}
+
+/* --------------------------------------------------- the running order
+   `editionName` null (or 'full') means the whole book. */
+export function resolveOrder(book, pool, editionName, interiorPath, { quiet = false } = {}) {
+  if (!Array.isArray(book.parts) || !book.parts.length)
+    die('book.json needs a "parts" array, even if it is one part holding every page.');
+
+  const wantsEdition = Boolean(editionName) && editionName !== 'full';
+  const edition = wantsEdition ? (book.editions || {})[editionName] : null;
+  if (wantsEdition && !edition)
+    die(`book.json has no edition named "${editionName}".\n` +
+        `Add one under "editions", listing the page titles it keeps.`);
+  const keep = edition ? new Set(edition) : null;
+
+  const missing = [];
+  const parts = [];
+  for (const p of book.parts) {
+    const titles = (p.blocks || []).filter((t) => !keep || keep.has(t));
+    for (const t of titles) if (!pool.has(t)) missing.push(t);
+    if (titles.length) parts.push({ ...p, titles });
+  }
+  if (missing.length)
+    die(`book.json lists pages that are not in ${path.basename(interiorPath)}:\n` +
+        missing.map((t) => `  - ${t}`).join('\n') +
+        `\n\nEither write them, or take them out of book.json.`);
+  if (!parts.length) die('Nothing to build: every part came out empty.');
+
+  if (keep) {
+    const unknown = [...keep].filter((t) => !pool.has(t));
+    if (unknown.length)
+      die(`The "${editionName}" edition lists pages that do not exist:\n` +
+          unknown.map((t) => `  - ${t}`).join('\n'));
+  }
+
+  const placed = new Set(parts.flatMap((p) => p.titles));
+  const orphans = [...pool.keys()].filter((t) => !placed.has(t));
+  if (orphans.length && !edition && !quiet)
+    console.log(`note: ${orphans.length} page(s) in the interior are not in any part, so they are not in the book: ` +
+                orphans.join(', '));
+
+  return { parts, allTitles: parts.flatMap((p) => p.titles), edition: wantsEdition ? editionName : null };
+}
+
+/* ------------------------------------------------ what a page is made of
+   Pull the printed parts back out of a page's HTML, so a tool that is not
+   building a B5 sheet (EPUB, a caption list, an image export) does not have to
+   re-parse the markup itself. */
+export function readPage(chunk, title) {
+  const grab = (re) => { const m = chunk.match(re); return m ? m[1] : null; };
+
+  const svgM = chunk.match(/<svg[\s\S]*?<\/svg>/);
+  const imgM = chunk.match(/<figure class="photo">[\s\S]*?<img\s([^>]*)>/);
+  const imgAttrs = imgM ? imgM[1] : null;
+  const attr = (src, name) => {
+    if (!src) return null;
+    const m = src.match(new RegExp(name + '="([^"]*)"'));
+    return m ? m[1] : null;
+  };
+
+  const explainHtml = grab(/<div class="explain">([\s\S]*?)<\/div>\s*<div class="ask">/)
+    ?? grab(/<div class="explain">([\s\S]*?)<\/div>\s*<div class="foot">/);
+  const paras = [...(explainHtml || '').matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)]
+    .map((m) => ({ attrs: m[1], html: m[2].trim(), text: stripTags(m[2]) }));
+
+  return {
+    title,
+    slug: slugify(title),
+    sub: stripTags(grab(/<div class="sub">([\s\S]*?)<\/div>/)),
+    pill: stripTags(grab(/<span class="pill">([\s\S]*?)<\/span>/)),
+    /* the screen-reader summary the engine puts at the top of every page */
+    srSummary: stripTags(grab(/<h2 class="sr">([\s\S]*?)<\/h2>/)),
+    band: svgM ? 'diagram' : imgM ? 'photo' : 'none',
+    svg: svgM ? svgM[0] : null,
+    svgAlt: svgM ? ((svgM[0].match(/aria-label="([^"]*)"/) || [])[1] || null) : null,
+    photoSrc: attr(imgAttrs, 'src'),
+    photoAlt: attr(imgAttrs, 'alt'),
+    paras,
+    askLabel: stripTags(grab(/<span class="lbl">([\s\S]*?)<\/span>/)),
+    askHtml: grab(/<div class="ask">[\s\S]*?<p>([\s\S]*?)<\/p>/),
+  };
+}

@@ -22,6 +22,9 @@
    ========================================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
+import {
+  die, esc, pad2, flagOf, loadBook, splitInterior, resolveOrder,
+} from './lib/book-model.mjs';
 
 /* ---------------------------------------------------------------- arguments */
 const argv = process.argv.slice(2);
@@ -30,112 +33,23 @@ if (!bookDir) {
   console.error('Usage: node engine/tools/build-book.mjs books/<slug> [--edition <name>] [--out <file>]');
   process.exit(1);
 }
-const flag = (name) => {
-  const i = argv.indexOf('--' + name);
-  return i === -1 ? null : argv[i + 1];
-};
+const flag = (name) => flagOf(argv, name);
 const editionName = flag('edition');
-const dir = path.resolve(bookDir);
-const slug = path.basename(dir);
 
-const die = (msg) => { console.error('\n' + msg + '\n'); process.exit(1); };
-
-if (!fs.existsSync(dir)) die(`No such book folder: ${bookDir}`);
-const jsonPath = path.join(dir, 'book.json');
-if (!fs.existsSync(jsonPath)) die(`No book.json in ${bookDir}. Copy one from books/starter/.`);
-
-let book;
-try {
-  book = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
-} catch (e) {
-  die(`book.json is not valid JSON:\n  ${e.message}`);
-}
-
-const interiorPath = path.join(dir, book.interior || `${slug}.html`);
-if (!fs.existsSync(interiorPath))
-  die(`No interior file at ${path.relative(process.cwd(), interiorPath)}.\n` +
-      `That is the file holding your <section class="sheet bb"> pages.\n` +
-      `Name it ${slug}.html, or set "interior" in book.json.`);
+const { dir, slug, book, interiorPath, html } = loadBook(bookDir);
 
 const outPath = path.resolve(flag('out') ||
   path.join(dir, editionName ? `book-${editionName}.html` : 'book.html'));
 
-/* ------------------------------------------------------------------ helpers */
-const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const stripTags = (s) => String(s ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
-const pad2 = (n) => String(n).padStart(2, '0');
-
 /* -------------------------------------------- 1. split the interior into pages
-   head = doctype .. <main class="deck">, then one chunk per page, then the tail. */
-const html = fs.readFileSync(interiorPath, 'utf8');
-
-/* Comments are blanked (same length, so every offset stays valid) before we look for
-   pages: the file's own header comment shows the page markup as an example, and that
-   must not be mistaken for a page. */
-const scan = html.replace(/<!--[\s\S]*?-->/g, (m) => ' '.repeat(m.length));
-const OPEN = /<section class="sheet bb[^"]*">/g;
-const opens = [...scan.matchAll(OPEN)];
-if (!opens.length)
-  die(`No pages found in ${path.basename(interiorPath)}.\n` +
-      `A page is: <section class="sheet bb"> ... </section>`);
-
-const head = html.slice(0, opens[0].index);
-const closeIdx = scan.lastIndexOf('</section>') + '</section>'.length;
-const tail = html.slice(closeIdx);
-const pageChunks = [];
-for (let i = 0; i < opens.length; i++) {
-  const start = opens[i].index;
-  const end = i + 1 < opens.length ? opens[i + 1].index : closeIdx;
-  pageChunks.push(html.slice(start, end).replace(/\s+$/, ''));
-}
-
-/* key every page by its title, so book.json can name them */
-const pool = new Map();
-for (const chunk of pageChunks) {
-  const m = chunk.match(/<h1 class="title">([\s\S]*?)<\/h1>/);
-  if (!m) die('A page has no <h1 class="title">. Every page needs one; it is how book.json finds it.');
-  const key = stripTags(m[1]);
-  if (pool.has(key)) die(`Two pages are both titled "${key}". Titles have to be unique.`);
-  pool.set(key, chunk);
-}
+   head = doctype .. <main class="deck">, then one chunk per page, then the tail.
+   Both the split and the running order below live in lib/book-model.mjs, so the
+   EPUB, caption and image exporters see exactly the same pages this does. */
+const { head, tail, pool } = splitInterior(html, interiorPath);
 
 /* --------------------------------------------------- 2. resolve the running order */
-if (!Array.isArray(book.parts) || !book.parts.length)
-  die('book.json needs a "parts" array, even if it is one part holding every page.');
-
+const { parts, allTitles } = resolveOrder(book, pool, editionName, interiorPath);
 const edition = editionName ? (book.editions || {})[editionName] : null;
-if (editionName && !edition)
-  die(`book.json has no edition named "${editionName}".\n` +
-      `Add one under "editions", listing the page titles it keeps.`);
-const keep = edition ? new Set(edition) : null;
-
-const missing = [];
-const parts = [];
-for (const p of book.parts) {
-  const titles = (p.blocks || []).filter((t) => !keep || keep.has(t));
-  for (const t of titles) if (!pool.has(t)) missing.push(t);
-  if (titles.length) parts.push({ ...p, titles });
-}
-if (missing.length)
-  die(`book.json lists pages that are not in ${path.basename(interiorPath)}:\n` +
-      missing.map((t) => `  - ${t}`).join('\n') +
-      `\n\nEither write them, or take them out of book.json.`);
-if (!parts.length) die('Nothing to build: every part came out empty.');
-
-if (keep) {
-  const unknown = [...keep].filter((t) => !pool.has(t));
-  if (unknown.length)
-    die(`The "${editionName}" edition lists pages that do not exist:\n` +
-        unknown.map((t) => `  - ${t}`).join('\n'));
-}
-
-const placed = new Set(parts.flatMap((p) => p.titles));
-const orphans = [...pool.keys()].filter((t) => !placed.has(t));
-if (orphans.length && !edition)
-  console.log(`note: ${orphans.length} page(s) in the interior are not in any part, so they are not in the book: ` +
-              orphans.join(', '));
-
-const allTitles = parts.flatMap((p) => p.titles);
 
 /* ------------------------------------------------------- 3. printed book data */
 const B = {
