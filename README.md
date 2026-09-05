@@ -1,3 +1,14 @@
+# বুকক্র্যাফট পেপার ইন্জিন
+
+diagram-heavy block-method বই তৈরির টুল: reflowable EPUB export, KDP/epubcheck validation,
+আর multi-format social image export।
+
+Based on [github.com/hassancs91/paper-engine](https://github.com/hassancs91/paper-engine),
+extended with EPUB export, social caption export, and multi-format image export. Everything
+below is the upstream README, unchanged.
+
+---
+
 # paper engine
 
 **Write one page at a time. Get a real book.**
