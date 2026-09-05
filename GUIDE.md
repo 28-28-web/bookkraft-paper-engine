@@ -233,6 +233,17 @@ Cooking · photo
 - **Band:** photo (steak resting on a board, juices gathering)
 ```
 
+There is an optional fifth line, **Social**, which is never printed:
+
+```
+- **Social:** Cut it straight off the pan and the juice ends up on the board.
+```
+
+It is the one-line hook for a post about this page, and `engine/tools/export-social.mjs`
+pairs it with the page's diagram to write `captions.json` and `captions.csv` for a
+scheduler. `engine/tools/export-diagrams.mjs` writes the images those rows point at, at
+1080x1080 and 1200x630 as well as page size.
+
 The four lines map onto the page: **What** becomes the explainer, **Use when** tells you
 whether the page is worth writing at all, **Action** becomes the box at the bottom, and
 **Band** decides diagram or photograph.

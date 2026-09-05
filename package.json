@@ -9,7 +9,11 @@
     "check": "node engine/tools/check.mjs",
     "shot": "node engine/tools/shot.mjs",
     "export": "node engine/tools/export.mjs",
-    "image": "node engine/tools/gen-image.mjs"
+    "image": "node engine/tools/gen-image.mjs",
+    "epub": "node engine/tools/export-epub.mjs",
+    "epub:check": "node engine/tools/check-epub.mjs",
+    "social": "node engine/tools/export-social.mjs",
+    "diagrams": "node engine/tools/export-diagrams.mjs"
   },
   "devDependencies": {
     "playwright": "^1.48.0"

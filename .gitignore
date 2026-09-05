@@ -17,3 +17,8 @@ node_modules/
 # images like docs/images/page-anatomy.png, silently, and break the README on GitHub.
 books/**/page*.png
 /page*.png
+
+# The new exporters write here: EPUBs, caption lists, and one PNG per block per
+# social size. All of it is regenerable from the interior, and the images alone
+# run to tens of MB, so none of it belongs in git.
+books/**/exports/

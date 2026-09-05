@@ -32,3 +32,21 @@ added to a part in `book.json`. Copy
 
 **Full authoring guidance** (voice, diagram vocabulary, design rules, photo prompts) is
 in `.claude/skills/block/`. Read `SKILL.md` there before writing a page.
+
+**The other outputs.** The same interior also ships as an EPUB, as a caption list and as
+social images. All three read `book.json`'s parts and `editions`, so they never need HTML
+surgery:
+
+```bash
+node engine/tools/export-epub.mjs     books/<slug> --all    # full + every edition
+node engine/tools/check-epub.mjs      books/<slug>/exports/epub/<slug>.epub
+node engine/tools/export-social.mjs   books/<slug>          # captions.json + .csv
+node engine/tools/export-diagrams.mjs books/<slug> --label  # book/square/landscape PNGs
+```
+
+Two more rules for those:
+
+9. Every image needs alt text. A diagram carries `aria-label` on its `<svg>`, a photo
+   carries `alt` on its `<img>`. `export-epub.mjs` refuses to build without it.
+10. `blocks.md` may carry an optional `- **Social:**` line: the one-line hook for a post.
+    It is never printed in the book. Only `export-social.mjs` reads it.

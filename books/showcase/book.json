@@ -48,6 +48,7 @@
   ],
 
   "editions": {
-    "free": ["Resting meat", "The bloom", "Progressive overload", "Circuit breaker"]
+    "sampler": ["Resting meat", "The bloom", "Progressive overload", "Spaced repetition", "The emergency fund", "Circuit breaker"],
+    "free": ["Resting meat", "Progressive overload", "Circuit breaker"]
   }
 }
