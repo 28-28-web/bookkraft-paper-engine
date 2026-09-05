@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+  THE INTERIOR — this book's source file. You (and the /block skill) edit THIS.
+
+  Empty on purpose: the 100 planned pages are listed in blocks.md and none is written.
+
+  To add a page:
+    1. copy .claude/skills/block/references/example-page.html into <main class="deck">
+    2. write it from its blocks.md entry
+    3. add its title to the matching part in book.json ("blocks": [...])
+    4. node engine/tools/build-book.mjs books/kindle-formatting-handbook
+       node engine/tools/check.mjs      books/kindle-formatting-handbook/book.html   # must read 0 mm
+       node engine/tools/shot.mjs       books/kindle-formatting-handbook/book.html   # then LOOK
+
+  Until the first page exists, build-book.mjs will say there are no pages. Correct, not
+  a bug.
+
+  LANGUAGE: book.json says "en" and the metadata is English, but the block titles in
+  blocks.md are the Bengali ones from the planning sheet. Whichever language the pages
+  are written in, the <h1 class="title"> has to match the title in book.json's parts and
+  editions exactly — that string is the key the whole toolchain uses. If the pages end up
+  in Bengali, set lang="bn" here and "language": "bn" in book.json, and add a Bengali
+  face to engine/fonts: Inter, Space Grotesk and JetBrains Mono carry no Bengali glyphs.
+-->
+<html lang="en" data-size="b5">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One Page, One Fix: The Kindle Formatting Handbook</title>
+  <link rel="stylesheet" href="../../engine/sheet.css">
+  <link rel="stylesheet" href="../../engine/sizes/b5.css">
+  <link rel="stylesheet" href="../../engine/themes/studio.css">
+</head>
+<body>
+  <main class="deck">
+
+    <!-- pages go here, one <section class="sheet bb"> each -->
+
+  </main>
+  <script src="../../engine/sheet-tools.js"></script>
+</body>
+</html>
