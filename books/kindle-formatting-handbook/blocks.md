@@ -506,27 +506,27 @@ Rejections & fixes · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the safe area border, and the text that fell outside it)
-- **Social:** <one-line hook>
+- **Social:** The printable page is smaller than the paper, and the inside margin grows with the page count.
 - **Keyword:** fix out of margin errors kdp print
 - **Audio:** BOOKKRAFTAI.COM/B47
 
-#### Spine text on a thin book
+#### Spine text
 Rejections & fixes · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (spine limits on a book under 100 pages)
-- **Social:** <one-line hook>
+- **Social:** A thin book's spine is a few millimetres wide. Print a name on it and the press puts it on your cover.
 - **Keyword:** kdp spine text minimum pages
 - **Audio:** BOOKKRAFTAI.COM/B48
 
-#### The low-resolution image error
+#### Low-resolution images
 Rejections & fixes · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a pixelated image and the upscaling that rescues it)
-- **Social:** <one-line hook>
+- **Social:** Upscaling adds pixels, not detail. The warning clears and the print is still soft.
 - **Keyword:** upscale low resolution images kdp template
 - **Audio:** BOOKKRAFTAI.COM/B49
 
@@ -570,13 +570,13 @@ Rejections & fixes · diagram
 - **Keyword:** isbn already registered error kdp
 - **Audio:** BOOKKRAFTAI.COM/B53
 
-#### Blank pages in the manuscript
+#### Blank pages
 Rejections & fixes · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (blank pages found and removed, as an audit trail)
-- **Social:** <one-line hook>
+- **Social:** A page can look empty and still hold something the printer counts. That is what gets flagged.
 - **Keyword:** kdp rejection empty pages in manuscript
 - **Audio:** BOOKKRAFTAI.COM/B54
 
@@ -600,7 +600,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the dashboard mapped: bookshelf, reports, community, marketing)
-- **Social:** <one-line hook>
+- **Social:** Four tabs, and only one of them publishes anything. The rest report on it.
 - **Keyword:** amazon kdp dashboard overview beginners
 - **Audio:** BOOKKRAFTAI.COM/B56
 

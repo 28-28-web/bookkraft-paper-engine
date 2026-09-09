@@ -64,7 +64,8 @@
         "The barcode safe zone",
         "The print cover PDF",
         "Prompting an AI cover",
-        "Canva covers"
+        "Canva covers",
+        "Spine text"
       ]
     },
     {
@@ -77,7 +78,10 @@
         "The copyright flag",
         "Wrong bleed settings",
         "The ISBN already used",
-        "Cover size mismatch"
+        "Cover size mismatch",
+        "Blank pages",
+        "Out of margin",
+        "Low-resolution images"
       ]
     },
     {
@@ -87,7 +91,8 @@
       "blocks": [
         "Territories and rights",
         "Expanded distribution",
-        "Pricing: 8.99 or 9.99"
+        "Pricing: 8.99 or 9.99",
+        "The KDP dashboard"
       ]
     },
     {
@@ -148,13 +153,13 @@
       "Canva covers",
       "Metadata mismatch",
       "Out of margin",
-      "Spine text on a thin book",
-      "The low-resolution image error",
+      "Spine text",
+      "Low-resolution images",
       "Unembedded fonts",
       "The copyright flag",
       "Wrong bleed settings",
       "The ISBN already used",
-      "Blank pages in the manuscript",
+      "Blank pages",
       "Cover size mismatch",
       "The KDP dashboard",
       "The launch previewer",

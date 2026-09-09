@@ -62,13 +62,13 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 45 | Phase 3 | HIGH | Canva covers | ক্যানভা কাভার কাস্টমাইজেশন: ফ্রি টেমপ্লেটকে প্রফেশনাল লুক দিন | canva book cover designer tutorial | "canva book cover designer tutorial" |  |
 | 46 | Phase 4 | HIGH | Metadata mismatch | মেটাডেটা মিসম্যাচ এরর: টাইটেল ও কভার আলাদা হলে কী করবেন? | kdp metadata mismatch rejection solution | "kdp metadata mismatch rejection solution" |  |
 | 47 | Phase 4 | MEDIUM | Out of margin | আউট অফ মার্জিন রিজেকশন: টেক্সট সেফ জোনের বাইরে গেলে সমাধান | fix out of margin errors kdp print | "fix out of margin errors kdp print" | 0–10/মাস (US) — GKP |
-| 48 | Phase 4 | MEDIUM | Spine text on a thin book | স্পাইন টেক্সট এরর: পাতলা বইয়ের মেরুদণ্ডে লেখা রিজেক্ট হওয়ার কারণ | kdp spine text minimum pages | "kdp spine text minimum pages" | 0–10/মাস (US) — GKP |
-| 49 | Phase 4 | MEDIUM | The low-resolution image error | লো-রেজোলিউশন ইমেজ এরর: পিডিএফ প্রিন্ট কোয়ালিটি ফিক্স করুন | upscale low resolution images kdp template | "upscale low resolution images kdp template" | 0–10/মাস (US) — GKP |
+| 48 | Phase 4 | MEDIUM | Spine text | স্পাইন টেক্সট এরর: পাতলা বইয়ের মেরুদণ্ডে লেখা রিজেক্ট হওয়ার কারণ | kdp spine text minimum pages | "kdp spine text minimum pages" | 0–10/মাস (US) — GKP |
+| 49 | Phase 4 | MEDIUM | Low-resolution images | লো-রেজোলিউশন ইমেজ এরর: পিডিএফ প্রিন্ট কোয়ালিটি ফিক্স করুন | upscale low resolution images kdp template | "upscale low resolution images kdp template" | 0–10/মাস (US) — GKP |
 | 50 | Phase 4 | HIGH | Unembedded fonts | এমবেডেড ফন্ট এরর: কেডিপি রিজেকশন রুখতে ফন্ট এমবেড করার কৌশল | embedded fonts missing kdp pdf | "embedded fonts missing kdp pdf" |  |
 | 51 | Phase 4 | HIGH | The copyright flag | কপিরাইট ভেরিফিকেশন ফ্ল্যাগ: অ্যামাজন আইনি নোটিশ দিলে কীভাবে বাঁচবেন? | kdp copyright verification email notice | "kdp copyright verification email notice" |  |
 | 52 | Phase 4 | HIGH | Wrong bleed settings | ইনকারেক্ট ব্লিড সেটিংস: পিডিএফ আপলোডের পর লাল বর্ডার এরর ফিক্স | fix bleed setting errors kdp upload | "fix bleed setting errors kdp upload" |  |
 | 53 | Phase 4 | HIGH | The ISBN already used | ডাবল আইএসবিএন এরর: ফ্রি আইএসবিএন দুই জায়গায় ব্যবহার করলে কী হয়? | isbn already registered error kdp | "isbn already registered error kdp" |  |
-| 54 | Phase 4 | MEDIUM | Blank pages in the manuscript | ব্ল্যাঙ্ক পেইজ রিজেকশন: বইয়ের ভেতরে অতিরিক্ত খালি পৃষ্ঠা দূর করুন | kdp rejection empty pages in manuscript | "kdp rejection empty pages in manuscript" | 0–10/মাস (US) — GKP |
+| 54 | Phase 4 | MEDIUM | Blank pages | ব্ল্যাঙ্ক পেইজ রিজেকশন: বইয়ের ভেতরে অতিরিক্ত খালি পৃষ্ঠা দূর করুন | kdp rejection empty pages in manuscript | "kdp rejection empty pages in manuscript" | 0–10/মাস (US) — GKP |
 | 55 | Phase 4 | HIGH | Cover size mismatch | কাভার সাইজ মিসম্যাচ ফিক্স: পিডিএফ এরর এক মিনিটে রুটআউট করুন | fix cover size pdf mismatch on kdp | "fix cover size pdf mismatch on kdp" |  |
 | 56 | Phase 5 | MEDIUM | The KDP dashboard | কেডিপি ড্যাশবোর্ড পরিচিতি: এক নজরে সব ফিচার এবং বুকশেলফ | amazon kdp dashboard overview beginners | "amazon kdp dashboard overview beginners" | 0–10/মাস (US) — GKP |
 | 57 | Phase 5 | MEDIUM | The launch previewer | লঞ্চ প্রিভিউয়ার (Launch Previewer): প্রি-সবমিশন অডিটের গুরুত্ব | kdp book previewer before submit | "kdp book previewer before submit" | 0–10/মাস (US) — GKP |
@@ -165,13 +165,13 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **45. Canva covers** — Canva cover design নিয়ে পাবলিশড বই আছে (Scott La Counte, 2019) ও বহু বছর ধরে (2012-2026) সক্রিয় আলোচনা।
 - **46. Metadata mismatch** — kboards + KDP community — metadata mismatch account suspension পর্যন্ত গড়িয়েছে এমন বাস্তব কেস (2012, historic but pattern persists)।
 - **47. Out of margin** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **48. Spine text on a thin book** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **49. The low-resolution image error** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **48. Spine text** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **49. Low-resolution images** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **50. Unembedded fonts** — একই embedded font cluster — 2019-2025 জুড়ে recurring।
 - **51. The copyright flag** — KDP community threads — কপিরাইট ভেরিফিকেশন নিয়ে উচ্চ-আবেগী, account-blocking পর্যন্ত যাওয়া কেস।
 - **52. Wrong bleed settings** — কভার cluster — bleed setting এরর নিয়ে recurring (Adobe community, 2025)।
 - **53. The ISBN already used** — kboards + Goodreads Librarians group — ISBN দ্বৈত-ব্যবহার এরর নিয়ে সাম্প্রতিক (2025) বাস্তব কেস।
-- **54. Blank pages in the manuscript** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **54. Blank pages** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **55. Cover size mismatch** — কভার cluster — PDF সাইজ মিসম্যাচ, Adobe community 2025।
 - **56. The KDP dashboard** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **57. The launch previewer** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
