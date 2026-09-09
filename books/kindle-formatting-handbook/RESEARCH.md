@@ -78,13 +78,13 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 61 | Phase 5 | HIGH | Pricing: 8.99 or 9.99 | প্রাইসিং স্ট্র্যাটেজি: ৮.৯৯ বনাম ৯.৯৯ ডলার—কোনটিতে বেশি প্রফিট? | kdp book pricing strategy 2026 | "kdp book pricing strategy 2026" |  |
 | 62 | Phase 5 | HIGH | The 99-cent ending | প্রাইস এন্ডিং ট্রিক: মার্কেটপ্লেসে ৯৯ সেন্টে প্রাইসিং রাউন্ড করবেন? | psychological pricing end in 99 cents | "psychological pricing end in 99 cents" |  |
 | 63 | Phase 5 | MEDIUM | Setting up a pre-order | কিন্ডল প্রি-অর্ডার সেটআপ: লঞ্চের আগে হাইপ তৈরির গাইডলাইন | how to set up kindle ebook preorder | "how to set up kindle ebook preorder" | 0–10/মাস (US) — GKP |
-| 64 | Phase 5 | HIGH | Linking paperback and ebook | বुक লিঙ্কিং সিক্রেট: পেপারব্যাক ও ই-বুক স্বয়ংক্রিয়ভাবে লিঙ্ক করুন | link kindle ebook and paperback kdp | "link kindle ebook and paperback kdp" |  |
+| 64 | Phase 5 | HIGH | Linking the editions | বुक লিঙ্কিং সিক্রেট: পেপারব্যাক ও ই-বুক স্বয়ংক্রিয়ভাবে লিঙ্ক করুন | link kindle ebook and paperback kdp | "link kindle ebook and paperback kdp" |  |
 | 65 | Phase 5 | MEDIUM | What printing costs you | প্রিন্টিং কস্ট ক্যালকুলেশন: আপনার লাভ কত দাঁড়াবে? | kdp print cost calculator per book | "kdp print cost calculator per book" | 0–10/মাস (US) — GKP |
 | 66 | Phase 6 | HIGH | Screen readers | স্ক্রিন রিডার এক্সেসিবিলিটি: দৃষ্টি প্রতিবন্ধী পাঠকদের জন্য ইপাব প্রস্তুত করুন | epub accessibility screen reader kindle | "epub accessibility screen reader kindle" |  |
-| 67 | Phase 6 | HIGH | The EU Accessibility Act | ইউরোপে বই বিক্রি করতে চান? ২০২৫-এর নতুন আইন যা সবার জানা দরকার | eu accessibility act ebook compliance | "eu accessibility act ebook compliance" |  |
+| 67 | Phase 6 | HIGH | The Accessibility Act | ইউরোপে বই বিক্রি করতে চান? ২০২৫-এর নতুন আইন যা সবার জানা দরকার | eu accessibility act ebook compliance | "eu accessibility act ebook compliance" |  |
 | 68 | Phase 6 | MEDIUM | Right-to-left books | ডানদিক থেকে বামে: আরবি ও হিব্রু ভাষার বই ফরম্যাটিং জটিলতা | rtl epub formatting arabic hebrew | "rtl epub formatting arabic hebrew" | 0–10/মাস (US) — GKP |
 | 69 | Phase 6 | MEDIUM | Bengali fonts on Kindle | বাংলা ফন্ট কিন্ডলে ভেঙে যায় কেন? ইউনিকোড রেন্ডারিং সমাধান | bangla font kindle epub rendering | "bangla font kindle epub rendering" | 0–10/মাস (US) — GKP |
-| 70 | Phase 6 | HIGH | Scrivener to clean EPUB | স্ক্রিভেনার থেকে সরাসরি ক্লিন ইপাব: এক্সপোর্ট সেটিংসের গোপন রহস্য | scrivener to epub kindle export | "scrivener to epub kindle export" |  |
+| 70 | Phase 6 | HIGH | Scrivener exports | স্ক্রিভেনার থেকে সরাসরি ক্লিন ইপাব: এক্সপোর্ট সেটিংসের গোপন রহস্য | scrivener to epub kindle export | "scrivener to epub kindle export" |  |
 | 71 | Phase 6 | HIGH | Vellum vs doing it yourself | ভেলাম বনাম ম্যানুয়াল ফরম্যাটিং: কোনটায় সময় ও টাকা বাঁচে? | vellum ebook formatting review | "vellum ebook formatting review" |  |
 | 72 | Phase 6 | HIGH | Footnotes or endnotes | ফুটনোট বনাম এন্ডনোট: ইপাব রূপান্তরে কোনটা ভালো কাজ করে? | footnotes to endnotes epub conversion | "footnotes to endnotes epub conversion" |  |
 | 73 | Phase 6 | MEDIUM | Multi-level contents | ৩০০+ পৃষ্ঠার বইয়ে মাল্টি-লেভেল টিওসি: নেস্টিং কীভাবে ভাঙা এড়াবেন | multi level toc epub kindle | "multi level toc epub kindle" | 0–10/মাস (US) — GKP |
@@ -181,13 +181,13 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **61. Pricing: 8.99 or 9.99** — Kboards-এ ২০১১-২০২৬ জুড়ে (১৫ বছর!) ক্রমাগত সক্রিয় থ্রেড, $9.99 cap নিয়ে এখনও বিভ্রান্তি।
 - **62. The 99-cent ending** — একই pricing cluster — 99-cent psychology নিয়ে বাস্তব লেখকদের experiment-ভিত্তিক আলোচনা।
 - **63. Setting up a pre-order** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **64. Linking paperback and ebook** — Kboards — paperback/ebook auto-linking ভুল নিয়ে recurring থ্রেড।
+- **64. Linking the editions** — Kboards — paperback/ebook auto-linking ভুল নিয়ে recurring থ্রেড।
 - **65. What printing costs you** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **66. Screen readers** — ALLi/Self-Publishing Advice, PublishDrive, Lulu, Rahatt — ২০২৫-২০২৬ জুড়ে সক্রিয়ভাবে আলোচিত, খুবই বর্তমান টপিক।
-- **67. The EU Accessibility Act** — একই সোর্স — কিন্তু গুরুত্বপূর্ণ তথ্য: বেশিরভাগ ইন্ডি লেখক microenterprise ছাড় পান (<10 কর্মী/<€2M টার্নওভার)। কন্টেন্টে honest framing দরকার — legal obligation না হলেও retailer/best-practice angle থেকে গুরুত্বপূর্ণ।
+- **67. The Accessibility Act** — একই সোর্স — কিন্তু গুরুত্বপূর্ণ তথ্য: বেশিরভাগ ইন্ডি লেখক microenterprise ছাড় পান (<10 কর্মী/<€2M টার্নওভার)। কন্টেন্টে honest framing দরকার — legal obligation না হলেও retailer/best-practice angle থেকে গুরুত্বপূর্ণ।
 - **68. Right-to-left books** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **69. Bengali fonts on Kindle** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **70. Scrivener to clean EPUB** — Scrivener epub export নিয়ে ২০১২ থেকে ২০২৬ পর্যন্ত (১৪ বছর) ধারাবাহিক আলোচনা — recurring pain point।
+- **70. Scrivener exports** — Scrivener epub export নিয়ে ২০১২ থেকে ২০২৬ পর্যন্ত (১৪ বছর) ধারাবাহিক আলোচনা — recurring pain point।
 - **71. Vellum vs doing it yourself** — Vellum নিয়ে দীর্ঘমেয়াদী, খুবই সক্রিয় কমিউনিটি (Kindlepreneur comparison আর্টিকেল, একাধিক author blog) — evergreen টপিক।
 - **72. Footnotes or endnotes** — Goodreads Support for Indie Authors group-এ ১২-কমেন্টের সক্রিয় থ্রেড — "Formatting Footnotes for Kindle", বাস্তব confusion confirmed।
 - **73. Multi-level contents** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন

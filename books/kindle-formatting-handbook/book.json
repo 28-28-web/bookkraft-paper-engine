@@ -92,7 +92,9 @@
         "Territories and rights",
         "Expanded distribution",
         "Pricing: 8.99 or 9.99",
-        "The KDP dashboard"
+        "The KDP dashboard",
+        "The 99-cent ending",
+        "Linking the editions"
       ]
     },
     {
@@ -100,7 +102,10 @@
       "eyebrow": "Phase 6",
       "why": "The formats, scripts and edge cases the basics do not cover.",
       "blocks": [
-        "MOBI is dead"
+        "MOBI is dead",
+        "Screen readers",
+        "The Accessibility Act",
+        "Scrivener exports"
       ]
     }
   ],
@@ -169,13 +174,13 @@
       "Pricing: 8.99 or 9.99",
       "The 99-cent ending",
       "Setting up a pre-order",
-      "Linking paperback and ebook",
+      "Linking the editions",
       "What printing costs you",
       "Screen readers",
-      "The EU Accessibility Act",
+      "The Accessibility Act",
       "Right-to-left books",
       "Bengali fonts on Kindle",
-      "Scrivener to clean EPUB",
+      "Scrivener exports",
       "Vellum vs doing it yourself",
       "Footnotes or endnotes",
       "Multi-level contents",

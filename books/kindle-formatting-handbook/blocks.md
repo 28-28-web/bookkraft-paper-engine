@@ -660,7 +660,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (conversion study: $7.95 against $7.99)
-- **Social:** <one-line hook>
+- **Social:** The last two digits of your price are a signal, not a strategy. The royalty difference is pennies.
 - **Keyword:** psychological pricing end in 99 cents
 - **Audio:** BOOKKRAFTAI.COM/B62
 
@@ -674,13 +674,13 @@ Publishing settings · diagram
 - **Keyword:** how to set up kindle ebook preorder
 - **Audio:** BOOKKRAFTAI.COM/B63
 
-#### Linking paperback and ebook
+#### Linking the editions
 Publishing settings · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (ebook and paperback tabs, linked on one product page)
-- **Social:** <one-line hook>
+- **Social:** Two listings split your reviews. Amazon merges them only when the title and author match exactly.
 - **Keyword:** link kindle ebook and paperback kdp
 - **Audio:** BOOKKRAFTAI.COM/B64
 
@@ -704,17 +704,17 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a screen reader's path: alt text, ARIA role, reading order)
-- **Social:** <one-line hook>
+- **Social:** A screen reader follows your file's structure, not your design. Bold text is silent to it.
 - **Keyword:** epub accessibility screen reader kindle
 - **Audio:** BOOKKRAFTAI.COM/B66
 
-#### The EU Accessibility Act
+#### The Accessibility Act
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (EU Accessibility Act checklist: alt text, semantic markup, navigation)
-- **Social:** <one-line hook>
+- **Social:** Selling into the EU since June 2025 means the accessibility basics are law, not a nicety.
 - **Keyword:** eu accessibility act ebook compliance
 - **Audio:** BOOKKRAFTAI.COM/B67
 
@@ -738,13 +738,13 @@ Advanced formatting · diagram
 - **Keyword:** bangla font kindle epub rendering
 - **Audio:** BOOKKRAFTAI.COM/B69
 
-#### Scrivener to clean EPUB
+#### Scrivener exports
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (Scrivener compile settings into a clean EPUB)
-- **Social:** <one-line hook>
+- **Social:** What you see while writing is not what Scrivener exports. Compile decides the book.
 - **Keyword:** scrivener to epub kindle export
 - **Audio:** BOOKKRAFTAI.COM/B70
 
