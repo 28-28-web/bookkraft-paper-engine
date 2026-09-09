@@ -51,3 +51,7 @@ Two more rules for those:
 10. `blocks.md` may carry two optional lines, neither of them printed: `- **Social:**`,
     the one-line hook for a post, and `- **Keyword:**`, the search phrase the page
     answers. Only `export-social.mjs` reads them, into `captions.csv`.
+11. A page has one of three shapes, chosen from the concept BEFORE writing:
+    `sheet bb roomy steps` for a sequence, `sheet bb roomy figure` for a single
+    before-and-after, `sheet bb roomy` for a mechanism that needs prose. The rule,
+    with what each looks like, is in the book's `VOICE.md`.

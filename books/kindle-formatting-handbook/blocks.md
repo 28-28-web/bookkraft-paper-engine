@@ -566,7 +566,7 @@ Rejections & fixes · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (ISBN rules: one ISBN, one format, one platform)
-- **Social:** <one-line hook>
+- **Social:** One ISBN is one format of one book. Move it to the hardcover and the upload stops dead.
 - **Keyword:** isbn already registered error kdp
 - **Audio:** BOOKKRAFTAI.COM/B53
 
@@ -586,7 +586,7 @@ Rejections & fixes · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (re-declaring a custom page size in Acrobat or Canva)
-- **Social:** <one-line hook>
+- **Social:** Your cover's width is decided by three things, and none of them is the artwork.
 - **Keyword:** fix cover size pdf mismatch on kdp
 - **Audio:** BOOKKRAFTAI.COM/B55
 
@@ -630,7 +630,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (global distribution map: US, UK, EU, Japan)
-- **Social:** <one-line hook>
+- **Social:** Ticking worldwide is right until someone else holds the rights somewhere. Then it is a contract problem.
 - **Keyword:** kdp worldwide rights vs individual territories
 - **Audio:** BOOKKRAFTAI.COM/B59
 
@@ -640,7 +640,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (Amazon traffic against other retailers (Ingram, Barnes & Noble))
-- **Social:** <one-line hook>
+- **Social:** Expanded distribution pays 40% instead of 60%. The wider shelf is real, and you buy it with royalty.
 - **Keyword:** kdp expanded distribution pros and cons
 - **Audio:** BOOKKRAFTAI.COM/B60
 
@@ -650,7 +650,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (royalty split: 50% at $8.99 against 60% at $9.99)
-- **Social:** <one-line hook>
+- **Social:** 8.99 and 9.99 pay the same royalty rate. One step past 9.99 and it halves.
 - **Keyword:** kdp book pricing strategy 2026
 - **Audio:** BOOKKRAFTAI.COM/B61
 

@@ -75,14 +75,20 @@
         "Metadata mismatch",
         "Unembedded fonts",
         "The copyright flag",
-        "Wrong bleed settings"
+        "Wrong bleed settings",
+        "The ISBN already used",
+        "Cover size mismatch"
       ]
     },
     {
       "name": "Publishing settings",
       "eyebrow": "Phase 5",
-      "why": "",
-      "blocks": []
+      "why": "The settings you tick once, and live with.",
+      "blocks": [
+        "Territories and rights",
+        "Expanded distribution",
+        "Pricing: 8.99 or 9.99"
+      ]
     },
     {
       "name": "Advanced formatting",

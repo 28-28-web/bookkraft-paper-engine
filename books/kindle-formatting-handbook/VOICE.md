@@ -27,6 +27,19 @@ explain it as though they have never heard it.
   real amount of time) reads as "I have actually done this".
 - **Never invent a number, a study, or a personal story.** If you did not do it, do not
   write it. A page that fakes authority is worse than a page that has none.
+- **Pick the page's shape before you write a word.** Three exist, and the concept
+  decides which one, not the mood:
+
+  | The concept is | Shape | What the page looks like |
+  |---|---|---|
+  | a sequence, or a diagnosis: this happens, then this, then you do this | `class="sheet bb roomy steps"` | three short panels stacked, a caption of a line or two under each, no explainer paragraph |
+  | one before-and-after, or a single comparison | `class="sheet bb roomy figure"` | one large drawing, a lede line, a closer, nothing else |
+  | an abstract mechanism or rule that needs explaining in prose | `class="sheet bb roomy"` | the default: one diagram, three short paragraphs, a closer |
+
+  If a step in a `steps` page needs a paragraph, it is not a step, it is a page of
+  its own. If a `figure` page needs more than a lede and a closer, it wanted the
+  default shape.
+
 - **Titles stay under about twenty characters.** At 50px a longer one wraps to a second
   line and takes 52px off a page that has none to give, and every page it happens to has
   to lose a line of the explainer to pay for it. Write the short name first and let the
