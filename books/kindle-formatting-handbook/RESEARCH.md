@@ -54,17 +54,17 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 37 | Phase 3 | HIGH | Cover geometry | কেডিপি কাভার সাইজ ক্যালকুলেটর ব্যবহার করার নিয়ম | kdp cover size calculator templates | "kdp cover size calculator templates" |  |
 | 38 | Phase 3 | HIGH | Spine thickness maths | স্পাইন থিকনেস ম্যাথমেটিক্স: পেইজ কাউন্ট ও কাগজের ধরণ নির্ধারণ | kdp spine width math calculation | "kdp spine width math calculation" |  |
 | 39 | Phase 3 | HIGH | The barcode safe zone | অ্যামাজন বারকোড সেফটি: নিচের ডানদিকের হলুদ বক্স হ্যাক | amazon barcode placement safety zone | "amazon barcode placement safety zone" |  |
-| 40 | Phase 3 | HIGH | Exporting a print cover PDF | পিডিএফ কাস্টমাইজেশন: কেডিপি প্রিন্ট কাভারের সঠিক পিডিএফ ফরম্যাট | export pdf for kdp print cover cmyk | "export pdf for kdp print cover cmyk" |  |
+| 40 | Phase 3 | HIGH | The print cover PDF | পিডিএফ কাস্টমাইজেশন: কেডিপি প্রিন্ট কাভারের সঠিক পিডিএফ ফরম্যাট | export pdf for kdp print cover cmyk | "export pdf for kdp print cover cmyk" |  |
 | 41 | Phase 3 | MEDIUM | Placeit mockups | প্লেসইট (Placeit) টুল হ্যাক: কপিরাইট ফ্রি কাস্টম গ্রাফিক্স খোঁজা | placeit mockups and graphics for kdp | "placeit mockups and graphics for kdp" |  |
 | 42 | Phase 3 | HIGH | Prompting an AI cover | এআই কাভার ডিজাইন প্রম্পটিং: চ্যাটজিপিটি দিয়ে ইউনিক আর্ট | generate book cover using chatgpt prompt | "generate book cover using chatgpt prompt" |  |
 | 43 | Phase 3 | MEDIUM | A cover set that matches | ম্যাচিং কাভার সেট ডিজাইন: কীভাবে একটি ট্রাস্টেড সিরিজ গড়বেন? | design book series cover consistency | "design book series cover consistency" | 0–10/মাস (US) — GKP |
 | 44 | Phase 3 | MEDIUM | Floral letter art | পিএনজি ফ্লোরাল লেটার আর্ট: কাস্টম ক্যাচি বুক টাইটেল তৈরি | floral letter designs for book cover | "floral letter designs for book cover" |  |
-| 45 | Phase 3 | HIGH | Canva, made professional | ক্যানভা কাভার কাস্টমাইজেশন: ফ্রি টেমপ্লেটকে প্রফেশনাল লুক দিন | canva book cover designer tutorial | "canva book cover designer tutorial" |  |
+| 45 | Phase 3 | HIGH | Canva covers | ক্যানভা কাভার কাস্টমাইজেশন: ফ্রি টেমপ্লেটকে প্রফেশনাল লুক দিন | canva book cover designer tutorial | "canva book cover designer tutorial" |  |
 | 46 | Phase 4 | HIGH | Metadata mismatch | মেটাডেটা মিসম্যাচ এরর: টাইটেল ও কভার আলাদা হলে কী করবেন? | kdp metadata mismatch rejection solution | "kdp metadata mismatch rejection solution" |  |
 | 47 | Phase 4 | MEDIUM | Out of margin | আউট অফ মার্জিন রিজেকশন: টেক্সট সেফ জোনের বাইরে গেলে সমাধান | fix out of margin errors kdp print | "fix out of margin errors kdp print" | 0–10/মাস (US) — GKP |
 | 48 | Phase 4 | MEDIUM | Spine text on a thin book | স্পাইন টেক্সট এরর: পাতলা বইয়ের মেরুদণ্ডে লেখা রিজেক্ট হওয়ার কারণ | kdp spine text minimum pages | "kdp spine text minimum pages" | 0–10/মাস (US) — GKP |
 | 49 | Phase 4 | MEDIUM | The low-resolution image error | লো-রেজোলিউশন ইমেজ এরর: পিডিএফ প্রিন্ট কোয়ালিটি ফিক্স করুন | upscale low resolution images kdp template | "upscale low resolution images kdp template" | 0–10/মাস (US) — GKP |
-| 50 | Phase 4 | HIGH | Missing embedded fonts | এমবেডেড ফন্ট এরর: কেডিপি রিজেকশন রুখতে ফন্ট এমবেড করার কৌশল | embedded fonts missing kdp pdf | "embedded fonts missing kdp pdf" |  |
+| 50 | Phase 4 | HIGH | Unembedded fonts | এমবেডেড ফন্ট এরর: কেডিপি রিজেকশন রুখতে ফন্ট এমবেড করার কৌশল | embedded fonts missing kdp pdf | "embedded fonts missing kdp pdf" |  |
 | 51 | Phase 4 | HIGH | The copyright verification flag | কপিরাইট ভেরিফিকেশন ফ্ল্যাগ: অ্যামাজন আইনি নোটিশ দিলে কীভাবে বাঁচবেন? | kdp copyright verification email notice | "kdp copyright verification email notice" |  |
 | 52 | Phase 4 | HIGH | Wrong bleed settings | ইনকারেক্ট ব্লিড সেটিংস: পিডিএফ আপলোডের পর লাল বর্ডার এরর ফিক্স | fix bleed setting errors kdp upload | "fix bleed setting errors kdp upload" |  |
 | 53 | Phase 4 | HIGH | The ISBN already used | ডাবল আইএসবিএন এরর: ফ্রি আইএসবিএন দুই জায়গায় ব্যবহার করলে কী হয়? | isbn already registered error kdp | "isbn already registered error kdp" |  |
@@ -157,17 +157,17 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **37. Cover geometry** — Adobe community + selfpublishingtitans.com — cover thumbnail/gutter/margin এরর নিয়ে recurring থ্রেড (2024-2025)।
 - **38. Spine thickness maths** — একই ক্লাস্টার — spine width ক্যালকুলেশন ভুল নিয়ে বাস্তব কেস (2025)।
 - **39. The barcode safe zone** — selfpublishingtitans.com + Goodreads author blogs — barcode placement ভুল নিয়ে বাস্তব অভিজ্ঞতা।
-- **40. Exporting a print cover PDF** — কভার cluster-এরই অংশ, CMYK/bleed নিয়ে Adobe forum-এ recurring।
+- **40. The print cover PDF** — কভার cluster-এরই অংশ, CMYK/bleed নিয়ে Adobe forum-এ recurring।
 - **41. Placeit mockups** — সরাসরি প্রমাণ নেই কিন্তু AI/Canva কভার cluster-এর সাথে সম্পর্কিত, একই ব্যবহারকারী-প্রবণতার অংশ।
 - **42. Prompting an AI cover** — একাধিক পাবলিশড বই ও পেইড টুল ecosystem ("ChatGPT AI Art Advantage for Authors", ImagineArt, Adobe Express) — এমনকি community-তে debate/বিতর্কও আছে, যা topic-এর বাস্তবতা প্রমাণ করে।
 - **43. A cover set that matches** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **44. Floral letter art** — সরাসরি প্রমাণ নেই, কভার-ডিজাইন cluster-এর একটা niche সাব-টপিক।
-- **45. Canva, made professional** — Canva cover design নিয়ে পাবলিশড বই আছে (Scott La Counte, 2019) ও বহু বছর ধরে (2012-2026) সক্রিয় আলোচনা।
+- **45. Canva covers** — Canva cover design নিয়ে পাবলিশড বই আছে (Scott La Counte, 2019) ও বহু বছর ধরে (2012-2026) সক্রিয় আলোচনা।
 - **46. Metadata mismatch** — kboards + KDP community — metadata mismatch account suspension পর্যন্ত গড়িয়েছে এমন বাস্তব কেস (2012, historic but pattern persists)।
 - **47. Out of margin** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **48. Spine text on a thin book** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **49. The low-resolution image error** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **50. Missing embedded fonts** — একই embedded font cluster — 2019-2025 জুড়ে recurring।
+- **50. Unembedded fonts** — একই embedded font cluster — 2019-2025 জুড়ে recurring।
 - **51. The copyright verification flag** — KDP community threads — কপিরাইট ভেরিফিকেশন নিয়ে উচ্চ-আবেগী, account-blocking পর্যন্ত যাওয়া কেস।
 - **52. Wrong bleed settings** — কভার cluster — bleed setting এরর নিয়ে recurring (Adobe community, 2025)।
 - **53. The ISBN already used** — kboards + Goodreads Librarians group — ISBN দ্বৈত-ব্যবহার এরর নিয়ে সাম্প্রতিক (2025) বাস্তব কেস।

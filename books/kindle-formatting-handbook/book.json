@@ -61,14 +61,20 @@
       "blocks": [
         "Cover geometry",
         "Spine thickness maths",
-        "The barcode safe zone"
+        "The barcode safe zone",
+        "The print cover PDF",
+        "Prompting an AI cover",
+        "Canva covers"
       ]
     },
     {
       "name": "Rejections & fixes",
       "eyebrow": "Phase 4",
-      "why": "",
-      "blocks": []
+      "why": "What review sends back, and the one-line reason it gives.",
+      "blocks": [
+        "Metadata mismatch",
+        "Unembedded fonts"
+      ]
     },
     {
       "name": "Publishing settings",
@@ -126,17 +132,17 @@
       "Cover geometry",
       "Spine thickness maths",
       "The barcode safe zone",
-      "Exporting a print cover PDF",
+      "The print cover PDF",
       "Placeit mockups",
       "Prompting an AI cover",
       "A cover set that matches",
       "Floral letter art",
-      "Canva, made professional",
+      "Canva covers",
       "Metadata mismatch",
       "Out of margin",
       "Spine text on a thin book",
       "The low-resolution image error",
-      "Missing embedded fonts",
+      "Unembedded fonts",
       "The copyright verification flag",
       "Wrong bleed settings",
       "The ISBN already used",

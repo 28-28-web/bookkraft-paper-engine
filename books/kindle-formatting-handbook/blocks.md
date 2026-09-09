@@ -426,13 +426,13 @@ Cover design · diagram
 - **Keyword:** amazon barcode placement safety zone
 - **Audio:** BOOKKRAFTAI.COM/B39
 
-#### Exporting a print cover PDF
+#### The print cover PDF
 Cover design · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (RGB against CMYK, the same cover rendered)
-- **Social:** <one-line hook>
+- **Social:** A press is fussier than a screen: no bleed, no embedded fonts, no flattening, no book.
 - **Keyword:** export pdf for kdp print cover cmyk
 - **Audio:** BOOKKRAFTAI.COM/B40
 
@@ -452,7 +452,7 @@ Cover design · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (prompt refinement loop: generic AI look to custom illustration)
-- **Social:** <one-line hook>
+- **Social:** An image model paints well and spells badly. Ask for the art, set the title yourself.
 - **Keyword:** generate book cover using chatgpt prompt
 - **Audio:** BOOKKRAFTAI.COM/B42
 
@@ -476,13 +476,13 @@ Cover design · diagram
 - **Keyword:** floral letter designs for book cover
 - **Audio:** BOOKKRAFTAI.COM/B44
 
-#### Canva, made professional
+#### Canva covers
 Cover design · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (Canva layers with margin guides and snap-to-grid)
-- **Social:** <one-line hook>
+- **Social:** A template with the words changed is still the template everyone else picked.
 - **Keyword:** canva book cover designer tutorial
 - **Audio:** BOOKKRAFTAI.COM/B45
 
@@ -496,7 +496,7 @@ Rejections & fixes · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (metadata box against the title on the cover, verified)
-- **Social:** <one-line hook>
+- **Social:** A human compares your cover to your KDP form. A dropped subtitle is a rejection.
 - **Keyword:** kdp metadata mismatch rejection solution
 - **Audio:** BOOKKRAFTAI.COM/B46
 
@@ -530,13 +530,13 @@ Rejections & fixes · diagram
 - **Keyword:** upscale low resolution images kdp template
 - **Audio:** BOOKKRAFTAI.COM/B49
 
-#### Missing embedded fonts
+#### Unembedded fonts
 Rejections & fixes · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the embed-all-fonts option in a PDF export dialog)
-- **Social:** <one-line hook>
+- **Social:** Name a font in your PDF and the press shrugs. Send the font and it obeys.
 - **Keyword:** embedded fonts missing kdp pdf
 - **Audio:** BOOKKRAFTAI.COM/B50
 
