@@ -73,7 +73,9 @@
       "why": "What review sends back, and the one-line reason it gives.",
       "blocks": [
         "Metadata mismatch",
-        "Unembedded fonts"
+        "Unembedded fonts",
+        "The copyright flag",
+        "Wrong bleed settings"
       ]
     },
     {
@@ -143,7 +145,7 @@
       "Spine text on a thin book",
       "The low-resolution image error",
       "Unembedded fonts",
-      "The copyright verification flag",
+      "The copyright flag",
       "Wrong bleed settings",
       "The ISBN already used",
       "Blank pages in the manuscript",

@@ -540,13 +540,13 @@ Rejections & fixes · diagram
 - **Keyword:** embedded fonts missing kdp pdf
 - **Audio:** BOOKKRAFTAI.COM/B50
 
-#### The copyright verification flag
+#### The copyright flag
 Rejections & fixes · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (proof-of-rights submission flowchart)
-- **Social:** <one-line hook>
+- **Social:** Amazon holding your book and asking you to prove the rights is a question, not a refusal. Silence is what kills it.
 - **Keyword:** kdp copyright verification email notice
 - **Audio:** BOOKKRAFTAI.COM/B51
 
@@ -556,7 +556,7 @@ Rejections & fixes · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the bleed toggle in KDP against the size of your PDF)
-- **Social:** <one-line hook>
+- **Social:** A cut that lands a hair outside the trim leaves a white line down your page. Bleed is what stops it.
 - **Keyword:** fix bleed setting errors kdp upload
 - **Audio:** BOOKKRAFTAI.COM/B52
 

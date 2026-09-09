@@ -66,6 +66,63 @@
 .bb .diagram{ flex:0 0 auto; display:flex; align-items:center; justify-content:center; margin-top:4px; }
 .bb .diagram svg{ width:100%; height:auto; max-height:200px; display:block; }  /* preserveAspectRatio keeps it crisp; never overlaps */
 
+/* ---- .roomy: a shorter band, so the explainer gets the height back --------
+   The default page gives the diagram up to 200px and the words what is left,
+   which measured out at 189px of picture against 393px of text. It works, but
+   the explainer sits right on its limit: three short paragraphs and a closer,
+   and every fourth page needed a line cut to fit.
+
+   A .roomy page caps the band at 150px instead, which hands about 40px, call
+   it a line and a half, to the words. Draw those diagrams on a 592x150 viewBox
+   rather than 592x200: the band is shorter because the drawing is shorter, not
+   because it was scaled down, so an 11px label stays an 11px label.
+
+   Used from block 27 onward. The blocks before it are finished and stay as
+   they are. */
+.sheet.bb.roomy .diagram svg{ max-height:150px; }
+
+/* The other half of the budget is not the picture at all: 149px of a .bb page
+   is the gaps between its parts, and 76px of that sits around the two rules
+   bracketing the diagram. Tightening those on a .roomy page frees about as
+   much again as the shorter band does, and costs nothing that shows. */
+.sheet.bb.roomy .rule{ margin:12px 0; }
+.sheet.bb.roomy .diagram{ margin-top:2px; }
+.sheet.bb.roomy .ask{ margin-top:10px; }
+
+/* ==========================================================================
+   TWO PAGE SHAPES BESIDES THE DEFAULT
+   The default page is one diagram and an explainer. Some concepts are not
+   shaped like that. Both of these are modifiers on .roomy, so they inherit
+   its tighter rules and gaps.
+   ========================================================================== */
+
+/* ---- .steps: a sequence, drawn three times instead of described once -----
+   For a concept that IS a sequence: what happens, why it happened, what to do.
+   Three short full-width panels stacked, each with a caption of a line or two
+   under it. No explainer paragraph at all: if a step needs a paragraph, it is
+   not a step, it is a page of its own. */
+.sheet.bb.steps .steps{ display:flex; flex-direction:column; gap:11px; margin-top:2px; }
+.sheet.bb.steps .step svg{ width:100%; height:auto; max-height:132px; display:block; }
+.sheet.bb.steps .step .cap{
+  font-size:14px; line-height:1.45; color:var(--muted); margin:5px 0 0;
+}
+.sheet.bb.steps .step .cap b{ color:var(--ink); font-weight:600; }
+.sheet.bb.steps .step + .step{ border-top:1px solid var(--line); padding-top:10px; }
+
+/* ---- .figure: one big drawing, and almost no words ----------------------
+   For a concept that is a single before-and-after. The diagram gets the room
+   the explainer would have taken, and the words shrink to a lede line, the
+   captions inside the drawing, and the closer. */
+.sheet.bb.figure .diagram svg{ max-height:452px; }
+
+/* Shared by both: the one line that sets the scene, and the closer. */
+.sheet.bb .lede{ font-size:17px; line-height:1.5; color:var(--ink); margin:0 0 4px; }
+.sheet.bb .closer{
+  font-size:17px; line-height:1.5; font-weight:600; color:var(--ink); margin:12px 0 0;
+}
+.sheet.bb .closer .good{ color:var(--signal); }
+.sheet.bb .closer .bad{ color:var(--danger); }
+
 /* A PHOTO band instead of a diagram, for pages where a picture teaches better
    than a drawing (a dish, a plant, a posture, a finished print). Same fixed
    band, so the page below it is laid out identically either way. Diagrams stay
