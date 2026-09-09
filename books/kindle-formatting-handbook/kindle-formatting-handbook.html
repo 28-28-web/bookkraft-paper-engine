@@ -2486,6 +2486,273 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
     </section>
 
+    <section class="sheet bb roomy figure">
+      <h2 class="sr">Error codes page: an EPUBCheck code is a prefix and a number, the prefix says which part of the book is unhappy, and the message names the file and the line so you can go straight to it.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 44</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Error codes</h1>
+      <div class="sub">What RSC-005 is telling you</div>
+      <hr class="rule">
+      <p class="lede">Let's say EPUBCheck prints forty lines and every one starts with letters.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: an EPUBCheck line broken into its parts, then the meaning of the common prefixes: RSC for a file or its contents, OPF for the package, HTM for the XHTML, NAV for the contents document, and ACC for accessibility.">
+          <defs><filter id="ec" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">ONE LINE, FOUR PARTS</text>
+          <rect x="0" y="28" width="592" height="76" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#ec)"/>
+          <text x="24" y="62" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#1A1A2E"><tspan fill="#DC2626">ERROR</tspan>(<tspan fill="#4F46E5">RSC-005</tspan>): <tspan fill="#B45309">chapter-04.xhtml</tspan>(<tspan fill="#0D9488">26,15</tspan>): mismatched tag</text>
+          <text x="24" y="88" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">how bad · what kind · which file · line and column · what is wrong</text>
+
+          <text x="0" y="136" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT THE PREFIX MEANS</text>
+
+          <rect x="0" y="150" width="288" height="56" rx="11" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#ec)"/>
+          <text x="20" y="174" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#4F46E5">RSC</text>
+          <text x="76" y="174" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">a file, or what is inside it</text>
+          <text x="20" y="194" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">broken markup, or a picture that isn't there</text>
+
+          <rect x="304" y="150" width="288" height="56" rx="11" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#ec)"/>
+          <text x="324" y="174" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#4F46E5">OPF</text>
+          <text x="380" y="174" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the package file</text>
+          <text x="324" y="194" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">something undeclared, or declared wrong</text>
+
+          <rect x="0" y="218" width="288" height="56" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#ec)"/>
+          <text x="20" y="242" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">HTM</text>
+          <text x="76" y="242" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the XHTML itself</text>
+          <text x="20" y="262" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">a tag or attribute that is not allowed</text>
+
+          <rect x="304" y="218" width="288" height="56" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#ec)"/>
+          <text x="324" y="242" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">NAV</text>
+          <text x="380" y="242" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the contents document</text>
+          <text x="324" y="262" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">missing, or pointing somewhere odd</text>
+
+          <rect x="0" y="286" width="592" height="56" rx="11" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#ec)"/>
+          <text x="20" y="310" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#0D9488">ACC</text>
+          <text x="76" y="310" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">accessibility</text>
+          <text x="20" y="330" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">usually a warning, and usually alt text or a missing language</text>
+
+          <rect x="0" y="356" width="592" height="60" rx="12" fill="#FDF6E8" stroke="#EFDCB6" stroke-width="1" filter="url(#ec)"/>
+          <text x="24" y="384" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Forty lines is usually four faults. One broken tag makes the parser complain</text>
+          <text x="24" y="406" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">about everything after it, so fix the first error and run it again.</text>
+        </svg>
+      </div>
+      <p class="closer">Fix the first one. Half the list goes with it.</p>
+      <div class="ask">
+        <span class="lbl">WORK TOP DOWN</span>
+        <p>Take the first ERROR, open the file it names at the line it names, fix that, and re-run. Ignore the count until the second run.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
+    <section class="sheet bb roomy">
+      <h2 class="sr">Footnotes page: on a reflowing screen there is no bottom of the page, so a note becomes a link that jumps to the note and a return link that comes back. Marking them as notes is what gives Kindle its pop-up.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 45</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Footnotes or endnotes</h1>
+      <div class="sub">There is no bottom of the page</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a note marker in the text links to the note at the end of the section, and a return link brings the reader back to exactly where they were. Marked up as a note, a Kindle shows it as a pop-up instead.">
+          <defs>
+            <marker id="fn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+            <filter id="fnf" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+          </defs>
+
+          <rect x="0" y="30" width="216" height="60" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#fnf)"/>
+          <text x="20" y="56" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">...the second edition<tspan font-size="9" baseline-shift="super" fill="#4F46E5">12</tspan> was</text>
+          <text x="20" y="76" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">quietly withdrawn.</text>
+
+          <path d="M216 52 L268 52" fill="none" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#fn)"/>
+          <path d="M268 76 L216 76" fill="none" stroke="#0D9488" stroke-width="1.75" marker-end="url(#fn)"/>
+          <text x="242" y="42" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:10.5px;font-style:italic;fill:#5B6472">jump</text>
+          <text x="242" y="96" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:10.5px;font-style:italic;fill:#0D9488">back</text>
+
+          <rect x="270" y="30" width="200" height="60" rx="11" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#fnf)"/>
+          <text x="290" y="56" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#4F46E5">12. Publisher's records,</text>
+          <text x="290" y="76" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#4F46E5">March 1974.</text>
+
+          <rect x="486" y="30" width="106" height="60" rx="11" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#fnf)"/>
+          <text x="539" y="56" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Or a pop-up</text>
+          <text x="539" y="76" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">if marked as a note</text>
+
+          <text x="0" y="126" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">The note lives at the end of its section. The reader never has to find their place again.</text>
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say your manuscript has footnotes at the bottom of each page.</p>
+        <p>A reflowing screen has no bottom of the page: the page changes size with the reader's font. So the export turns each note into a link, and <span class="bad">a note without a return link strands the reader at the back of the chapter</span>.</p>
+        <p><span class="hl">Mark them up as notes, not as small text at the end.</span> A Kindle can then show the note as a pop-up over the paragraph. <span class="good">Same words, no journey.</span></p>
+        <p class="close">Print puts the note under your eye. A screen has to fetch it.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">CHECK THE ROUND TRIP</span>
+        <p>Tap a note marker in Kindle Previewer, read the note, then take the way back. If there isn't one, the notes need marking up properly.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
+    <section class="sheet bb roomy figure">
+      <h2 class="sr">Vellum or by hand page: a formatting app buys speed and a house style for a one-off price on a Mac, while doing it yourself costs time and buys control over every detail and every future book.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 46</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Vellum or by hand</h1>
+      <div class="sub">What each one actually costs</div>
+      <hr class="rule">
+      <p class="lede">Let's say you're deciding whether to buy the app everyone recommends.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the two routes compared on what they cost, what they buy, what they take away, and who each suits.">
+          <defs><filter id="vf" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <rect x="0" y="8" width="288" height="248" rx="12" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#vf)"/>
+          <text x="24" y="42" style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:700;fill:#4F46E5">A formatting app</text>
+          <text x="24" y="72" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">buys an evening back, every book</text>
+          <text x="24" y="98" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">a house style that already works</text>
+          <text x="24" y="124" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">EPUB and print from one file</text>
+          <line x1="24" y1="146" x2="264" y2="146" stroke="#D5D8FA" stroke-width="1"/>
+          <text x="24" y="172" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">costs money once, not per book</text>
+          <text x="24" y="198" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">Vellum is Mac only</text>
+          <text x="24" y="228" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#B45309">you get its look, not yours</text>
+
+          <rect x="304" y="8" width="288" height="248" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#vf)"/>
+          <text x="328" y="42" style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:700;fill:#1A1A2E">Doing it yourself</text>
+          <text x="328" y="72" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">every detail is yours to set</text>
+          <text x="328" y="98" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">no licence, no platform to be on</text>
+          <text x="328" y="124" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the skill carries to the next book</text>
+          <line x1="328" y1="146" x2="568" y2="146" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="328" y="172" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">costs hours, mostly the first time</text>
+          <text x="328" y="198" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">you own the mistakes too</text>
+          <text x="328" y="228" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#B45309">nobody to ask at midnight</text>
+
+          <rect x="0" y="276" width="592" height="116" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#vf)"/>
+          <text x="24" y="306" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">The question is not which is better</text>
+          <text x="24" y="334" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">One book, on a Mac, with a deadline: the app pays for itself the first evening.</text>
+          <text x="24" y="358" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">A series, an unusual layout, or a machine that isn't a Mac: learn the file.</text>
+          <text x="24" y="382" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">Either way, the EPUB it makes still has to pass EPUBCheck.</text>
+        </svg>
+      </div>
+      <p class="closer">Buy the hours, or buy the control. Not both.</p>
+      <div class="ask">
+        <span class="lbl">COUNT THE BOOKS</span>
+        <p>If this is your only book and you own a Mac, buy the app. If there will be a shelf of them, spend the first evening learning the file instead.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
+    <section class="sheet bb roomy">
+      <h2 class="sr">Multi-level contents page: a contents can nest chapters and their sections, but past two or three levels readers stop using it and some devices flatten it anyway.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 47</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Multi-level contents</h1>
+      <div class="sub">How deep to nest it</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a contents nested two levels deep reads cleanly, while the same contents nested four levels deep runs off to the right and some readers flatten it back anyway.">
+          <defs><filter id="mf" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#0D9488">TWO LEVELS</text>
+          <rect x="0" y="24" width="288" height="118" rx="11" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#mf)"/>
+          <text x="20" y="48" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Chapter 4</text>
+          <text x="40" y="70" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">The first survey</text>
+          <text x="40" y="92" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">What it missed</text>
+          <text x="20" y="114" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Chapter 5</text>
+          <text x="20" y="134" style="font-family:'Inter',sans-serif;font-size:11px;fill:#0D9488">scannable on a phone</text>
+
+          <text x="304" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#DC2626">FOUR LEVELS</text>
+          <rect x="304" y="24" width="288" height="118" rx="11" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#mf)"/>
+          <text x="324" y="48" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Chapter 4</text>
+          <text x="344" y="68" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">The first survey</text>
+          <text x="368" y="88" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">Method</text>
+          <text x="394" y="108" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">Sampling frame</text>
+          <text x="324" y="134" style="font-family:'Inter',sans-serif;font-size:11px;fill:#DC2626">a wall of indents, and some readers flatten it</text>
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say the book has parts, chapters, sections and subsections.</p>
+        <p>All four can go in the contents, and on your screen it looks thorough. On a phone it becomes <span class="bad">a column of indents nobody scrolls to the end of</span>, and some readers flatten the deeper levels back out regardless.</p>
+        <p><span class="hl">Two levels is the useful depth: chapters, and the sections inside them.</span> Anything finer belongs in the text, not the menu. <span class="good">A contents is for getting somewhere.</span></p>
+        <p class="close">A menu nobody finishes reading is a menu nobody uses.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">CUT IT TO TWO</span>
+        <p>Build the contents from Heading 1 and Heading 2 only, and check it on the narrowest screen in Kindle Previewer.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
+    <section class="sheet bb roomy steps">
+      <h2 class="sr">Device testing page, in three steps: an e-ink reader shows what greys out, a phone shows what breaks at narrow widths, and the tablet app shows colour and layout, and each catches a different fault.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 48</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Device testing</h1>
+      <div class="sub">Three screens, three faults</div>
+      <hr class="rule">
+      <p class="lede">Let's say it looks right on your laptop, so you call it done.</p>
+      <div class="steps">
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step one: on an e-ink reader everything is grey, so colour-coded diagrams lose their meaning and pale text disappears.">
+            <defs><filter id="d1" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">1 · E-INK</text>
+            <rect x="0" y="26" width="150" height="56" rx="11" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#d1)"/>
+            <text x="75" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#5B6472">Everything grey</text>
+            <text x="75" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">no colour at all</text>
+            <text x="176" y="46" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Catches: a diagram that only works in colour,</text>
+            <text x="176" y="68" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">pale text, and anything told apart by hue alone.</text>
+          </svg>
+          <p class="cap">If the red and the green go the same grey, <b>the picture has stopped explaining</b>.</p>
+        </div>
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step two: on a phone the column is narrow, so wide tables, long code lines and big images are the first things to break.">
+            <defs><filter id="d2" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">2 · PHONE</text>
+            <rect x="0" y="26" width="150" height="56" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#d2)"/>
+            <text x="75" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#1A1A2E">A narrow column</text>
+            <text x="75" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">and a big font</text>
+            <text x="176" y="46" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Catches: tables running off the edge, code lines</text>
+            <text x="176" y="68" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">wrapping badly, images shrunk past reading.</text>
+          </svg>
+          <p class="cap">Push the font size up two steps while you are there. <b>That is how a real reader has it.</b></p>
+        </div>
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step three: the tablet app shows colour and a wide page, so it catches the opposite faults: images too small for the space and layouts that only work narrow.">
+            <defs><filter id="d3" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">3 · TABLET OR APP</text>
+            <rect x="0" y="26" width="150" height="56" rx="11" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#d3)"/>
+            <text x="75" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Wide, and in colour</text>
+            <text x="75" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the flattering one</text>
+            <text x="176" y="46" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Catches: pictures too small for the space, and</text>
+            <text x="176" y="68" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">anything that only held together when narrow.</text>
+          </svg>
+          <p class="cap">Kindle Previewer does all three from one file. <b>You do not need to own the hardware.</b></p>
+        </div>
+
+      </div>
+      <p class="closer">Your laptop is the one screen nobody reads it on.</p>
+      <div class="ask">
+        <span class="lbl">WALK ALL THREE</span>
+        <p>Open the same chapter in Kindle Previewer as e-ink, phone and tablet, with the font size raised, before you upload.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+    </section>
+
   </main>
   <script src="../../engine/sheet-tools.js"></script>
 </body>

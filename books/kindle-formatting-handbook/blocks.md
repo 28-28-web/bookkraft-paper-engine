@@ -748,13 +748,13 @@ Advanced formatting · diagram
 - **Keyword:** scrivener to epub kindle export
 - **Audio:** BOOKKRAFTAI.COM/B70
 
-#### Vellum vs doing it yourself
+#### Vellum or by hand
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (cost and time compared: Vellum, manual, BookKraft AI)
-- **Social:** <one-line hook>
+- **Social:** An app buys you an evening. Doing it yourself buys control that carries to the next book.
 - **Keyword:** vellum ebook formatting review
 - **Audio:** BOOKKRAFTAI.COM/B71
 
@@ -764,7 +764,7 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (how a footnote link jumps on a reflowable screen)
-- **Social:** <one-line hook>
+- **Social:** A reflowing screen has no bottom of the page, so a footnote becomes a journey. Give it a way back.
 - **Keyword:** footnotes to endnotes epub conversion
 - **Audio:** BOOKKRAFTAI.COM/B72
 
@@ -774,27 +774,27 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a three-level nested contents tree)
-- **Social:** <one-line hook>
+- **Social:** Four levels of contents is a wall of indents nobody scrolls. Two is the useful depth.
 - **Keyword:** multi level toc epub kindle
 - **Audio:** BOOKKRAFTAI.COM/B73
 
-#### Testing on three devices
+#### Device testing
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the same page rendered on three devices)
-- **Social:** <one-line hook>
+- **Social:** Your laptop is the one screen nobody will read the book on.
 - **Keyword:** kindle previewer device testing checklist
 - **Audio:** BOOKKRAFTAI.COM/B74
 
-#### EPUBCheck error codes
+#### Error codes
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (error code to cause to fix, as a mapping table)
-- **Social:** <one-line hook>
+- **Social:** Forty EPUBCheck lines are usually four faults. Fix the first one and half the list disappears.
 - **Keyword:** epubcheck error codes explained
 - **Audio:** BOOKKRAFTAI.COM/B75
 

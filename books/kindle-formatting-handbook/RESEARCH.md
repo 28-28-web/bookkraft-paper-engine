@@ -85,11 +85,11 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 68 | Phase 6 | MEDIUM | Right-to-left books | ডানদিক থেকে বামে: আরবি ও হিব্রু ভাষার বই ফরম্যাটিং জটিলতা | rtl epub formatting arabic hebrew | "rtl epub formatting arabic hebrew" | 0–10/মাস (US) — GKP |
 | 69 | Phase 6 | MEDIUM | Bengali fonts on Kindle | বাংলা ফন্ট কিন্ডলে ভেঙে যায় কেন? ইউনিকোড রেন্ডারিং সমাধান | bangla font kindle epub rendering | "bangla font kindle epub rendering" | 0–10/মাস (US) — GKP |
 | 70 | Phase 6 | HIGH | Scrivener exports | স্ক্রিভেনার থেকে সরাসরি ক্লিন ইপাব: এক্সপোর্ট সেটিংসের গোপন রহস্য | scrivener to epub kindle export | "scrivener to epub kindle export" |  |
-| 71 | Phase 6 | HIGH | Vellum vs doing it yourself | ভেলাম বনাম ম্যানুয়াল ফরম্যাটিং: কোনটায় সময় ও টাকা বাঁচে? | vellum ebook formatting review | "vellum ebook formatting review" |  |
+| 71 | Phase 6 | HIGH | Vellum or by hand | ভেলাম বনাম ম্যানুয়াল ফরম্যাটিং: কোনটায় সময় ও টাকা বাঁচে? | vellum ebook formatting review | "vellum ebook formatting review" |  |
 | 72 | Phase 6 | HIGH | Footnotes or endnotes | ফুটনোট বনাম এন্ডনোট: ইপাব রূপান্তরে কোনটা ভালো কাজ করে? | footnotes to endnotes epub conversion | "footnotes to endnotes epub conversion" |  |
 | 73 | Phase 6 | MEDIUM | Multi-level contents | ৩০০+ পৃষ্ঠার বইয়ে মাল্টি-লেভেল টিওসি: নেস্টিং কীভাবে ভাঙা এড়াবেন | multi level toc epub kindle | "multi level toc epub kindle" | 0–10/মাস (US) — GKP |
-| 74 | Phase 6 | MEDIUM | Testing on three devices | পেপারহোয়াইট, ফায়ার, অ্যাপ — তিন ডিভাইসেই টেস্ট করার চেকলিস্ট | kindle previewer device testing checklist | "kindle previewer device testing checklist" | 0–10/মাস (US) — GKP |
-| 75 | Phase 6 | HIGH | EPUBCheck error codes | ইপাবচেক এরর কোড ডিকোড করুন: RSC, OPF, HTM এররের আসল মানে | epubcheck error codes explained | "epubcheck error codes explained" |  |
+| 74 | Phase 6 | MEDIUM | Device testing | পেপারহোয়াইট, ফায়ার, অ্যাপ — তিন ডিভাইসেই টেস্ট করার চেকলিস্ট | kindle previewer device testing checklist | "kindle previewer device testing checklist" | 0–10/মাস (US) — GKP |
+| 75 | Phase 6 | HIGH | Error codes | ইপাবচেক এরর কোড ডিকোড করুন: RSC, OPF, HTM এররের আসল মানে | epubcheck error codes explained | "epubcheck error codes explained" |  |
 | 76 | Phase 6 | HIGH | MOBI is dead | মোবি ফাইল এখন অচল: পুরনো বই ইপাব৩-এ রূপান্তরের গাইড | convert mobi to epub3 kindle 2025 | "convert mobi to epub3 kindle 2025" |  |
 | 77 | Phase 6 | MEDIUM | Tables that break on mobile | মোবাইল স্ক্রিনে টেবিল ভেঙে যাওয়া বন্ধ করুন: রেসপন্সিভ টেবিল কৌশল | responsive table epub mobile fix | "responsive table epub mobile fix" | 0–10/মাস (US) — GKP |
 | 78 | Phase 6 | HIGH | Embedding a custom font | কাস্টম ফন্ট এমবেড করার আইনি ও টেকনিক্যাল দুই দিক | embed custom font epub legally | "embed custom font epub legally" |  |
@@ -188,11 +188,11 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **68. Right-to-left books** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **69. Bengali fonts on Kindle** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **70. Scrivener exports** — Scrivener epub export নিয়ে ২০১২ থেকে ২০২৬ পর্যন্ত (১৪ বছর) ধারাবাহিক আলোচনা — recurring pain point।
-- **71. Vellum vs doing it yourself** — Vellum নিয়ে দীর্ঘমেয়াদী, খুবই সক্রিয় কমিউনিটি (Kindlepreneur comparison আর্টিকেল, একাধিক author blog) — evergreen টপিক।
+- **71. Vellum or by hand** — Vellum নিয়ে দীর্ঘমেয়াদী, খুবই সক্রিয় কমিউনিটি (Kindlepreneur comparison আর্টিকেল, একাধিক author blog) — evergreen টপিক।
 - **72. Footnotes or endnotes** — Goodreads Support for Indie Authors group-এ ১২-কমেন্টের সক্রিয় থ্রেড — "Formatting Footnotes for Kindle", বাস্তব confusion confirmed।
 - **73. Multi-level contents** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **74. Testing on three devices** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **75. EPUBCheck error codes** — ব্লক ২১-এর সাথে একই cluster।
+- **74. Device testing** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **75. Error codes** — ব্লক ২১-এর সাথে একই cluster।
 - **76. MOBI is dead** — MOBI সম্পূর্ণ বন্ধ ১৮ মার্চ ২০২৫-এ (ধাপে ধাপে ২০২১ থেকে); ২০২৬-এর জুন মাসেও (ScribeCount, WritePublishSell) নতুন গাইড লেখা হচ্ছে — সম্পূর্ণ বর্তমান, backlist authors-দের জন্য এখনও active দরকার।
 - **77. Tables that break on mobile** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **78. Embedding a custom font** — ব্লক ২৬-এর সাথে একই cluster।

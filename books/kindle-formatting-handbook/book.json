@@ -105,7 +105,12 @@
         "MOBI is dead",
         "Screen readers",
         "The Accessibility Act",
-        "Scrivener exports"
+        "Scrivener exports",
+        "Error codes",
+        "Footnotes or endnotes",
+        "Vellum or by hand",
+        "Multi-level contents",
+        "Device testing"
       ]
     }
   ],
@@ -181,11 +186,11 @@
       "Right-to-left books",
       "Bengali fonts on Kindle",
       "Scrivener exports",
-      "Vellum vs doing it yourself",
+      "Vellum or by hand",
       "Footnotes or endnotes",
       "Multi-level contents",
-      "Testing on three devices",
-      "EPUBCheck error codes",
+      "Device testing",
+      "Error codes",
       "MOBI is dead",
       "Tables that break on mobile",
       "Embedding a custom font",
