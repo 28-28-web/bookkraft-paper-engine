@@ -92,7 +92,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 75 | Phase 6 | HIGH | Error codes | ইপাবচেক এরর কোড ডিকোড করুন: RSC, OPF, HTM এররের আসল মানে | epubcheck error codes explained | "epubcheck error codes explained" |  |
 | 76 | Phase 6 | HIGH | MOBI is dead | মোবি ফাইল এখন অচল: পুরনো বই ইপাব৩-এ রূপান্তরের গাইড | convert mobi to epub3 kindle 2025 | "convert mobi to epub3 kindle 2025" |  |
 | 77 | Phase 6 | MEDIUM | Tables that break on mobile | মোবাইল স্ক্রিনে টেবিল ভেঙে যাওয়া বন্ধ করুন: রেসপন্সিভ টেবিল কৌশল | responsive table epub mobile fix | "responsive table epub mobile fix" | 0–10/মাস (US) — GKP |
-| 78 | Phase 6 | HIGH | Embedding a custom font | কাস্টম ফন্ট এমবেড করার আইনি ও টেকনিক্যাল দুই দিক | embed custom font epub legally | "embed custom font epub legally" |  |
+| 78 | Phase 6 | HIGH | Embedding a font | কাস্টম ফন্ট এমবেড করার আইনি ও টেকনিক্যাল দুই দিক | embed custom font epub legally | "embed custom font epub legally" |  |
 | 79 | Phase 6 | MEDIUM | Poetry line breaks | কবিতা ও পদ্যের লাইন-ব্রেক সংরক্ষণ: ইপাবে কেন এলোমেলো হয়ে যায় | poetry formatting epub line breaks | "poetry formatting epub line breaks" | 0–10/মাস (US) — GKP |
 | 80 | Phase 6 | LOW | Code blocks | কোড ব্লক ও মনোস্পেস ফরম্যাটিং: টেকনিক্যাল বইয়ের জন্য বিশেষ যত্ন | code block formatting epub kindle | "code block formatting epub kindle" |  |
 | 81 | Phase 6 | LOW | Maths with MathML | গণিতের সমীকরণ ইপাবে দেখাবেন কীভাবে? MathML-এর ব্যবহার | math equations epub kindle mathml | "math equations epub kindle mathml" |  |
@@ -101,12 +101,12 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 84 | Phase 6 | MEDIUM | Interactive workbooks | ইন্টারঅ্যাক্টিভ ওয়ার্কবুক: পাঠক নিজেই ইপাবে লিখে রাখতে পারবে | interactive epub workbook fields | "interactive epub workbook fields" | 0–10/মাস (US) — GKP |
 | 85 | Phase 6 | HIGH | DRM: on or off | ডিআরএম চালু রাখবেন নাকি বন্ধ? কেডিপি-র দুই অপশনের পার্থক্য | kdp drm vs no drm ebook | "kdp drm vs no drm ebook" |  |
 | 86 | Phase 6 | MEDIUM | Updating a published book | পাবলিশ হওয়া বই আপডেট করবেন কীভাবে? পুরনো কাস্টমারদের কী হবে? | update published kindle book file | "update published kindle book file" | 0–10/মাস (US) — GKP |
-| 87 | Phase 6 | HIGH | Shrinking a heavy EPUB | বড় ম্যানুস্ক্রিপ্ট ধীরে লোড হচ্ছে? ফাইল সাইজ অপ্টিমাইজেশনের কৌশল | epub file size optimization large book | "epub file size optimization large book" |  |
+| 87 | Phase 6 | HIGH | A heavy EPUB file | বড় ম্যানুস্ক্রিপ্ট ধীরে লোড হচ্ছে? ফাইল সাইজ অপ্টিমাইজেশনের কৌশল | epub file size optimization large book | "epub file size optimization large book" |  |
 | 88 | Phase 6 | MEDIUM | ONIX metadata | ONIX মেটাডেটা: বড় ডিস্ট্রিবিউটরদের কাছে বই পাঠানোর ভাষা | onix metadata ebook explained | "onix metadata ebook explained" | 0–10/মাস (US) — GKP |
 | 89 | Phase 6 | MEDIUM | One ISBN per format | ১টা আইএসবিএন = ১টা ফরম্যাট: নিয়মটা যেভাবে ভুল বোঝা হয় | isbn per format ebook print rules | "isbn per format ebook print rules" | 0–10/মাস (US) — GKP |
 | 90 | Phase 6 | HIGH | Choosing a trim size | প্রিন্ট বইয়ের ট্রিম সাইজ বাছাই: কোনটা আপনার নিশের জন্য সেরা? | kdp trim size formatting guide | "kdp trim size formatting guide" |  |
 | 91 | Phase 6 | MEDIUM | Page numbers vs locations | প্রিন্ট পেজ নম্বর বনাম ই-বুক লোকেশন: রিডার কেন বিভ্রান্ত হয় | print page numbers vs ebook location | "print page numbers vs ebook location" | 0–10/মাস (US) — GKP |
-| 92 | Phase 6 | HIGH | Front matter by genre | জনরা অনুযায়ী ফ্রন্ট/ব্যাক-ম্যাটার টেমপ্লেট: ফিকশন বনাম নন-ফিকশন | front matter template ebook genre | "front matter template ebook genre" |  |
+| 92 | Phase 6 | HIGH | Front matter | জনরা অনুযায়ী ফ্রন্ট/ব্যাক-ম্যাটার টেমপ্লেট: ফিকশন বনাম নন-ফিকশন | front matter template ebook genre | "front matter template ebook genre" |  |
 | 93 | Phase 6 | MEDIUM | Names and spelling consistency | নাম ও বানান ধারাবাহিকতা: ম্যানুস্ক্রিপ্টে চুপচাপ ঢুকে পড়া ভুল ধরুন | manuscript consistency checker names | "manuscript consistency checker names" | 0–10/মাস (US) — GKP |
 | 94 | Phase 6 | MEDIUM | Formatting a whole series | সিরিজের সবগুলো বই একই স্টাইলে: ব্যাচ-ফরম্যাটিং কৌশল | format book series consistent style | "format book series consistent style" | 0–10/মাস (US) — GKP |
 | 95 | Phase 6 | MEDIUM | Read-aloud media overlays | ইপাব৩ মিডিয়া ওভারলে: পড়ার সময় লাইন হাইলাইট হবে নিজে থেকেই | epub3 media overlay read aloud | "epub3 media overlay read aloud" | 0–10/মাস (US) — GKP |

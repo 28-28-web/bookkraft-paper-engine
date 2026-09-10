@@ -153,7 +153,7 @@
           <hr class="gp-rule">
           <div class="cv-meta">
             <span class="cv-author">Fateh</span>
-            <span class="cv-count">53 blocks</span>
+            <span class="cv-count">58 blocks</span>
           </div>
           <p class="cv-note">One concept per page. One diagram per concept.</p>
         </div>
@@ -282,6 +282,11 @@
             <div class="toc-row"><span class="nm">Maths with MathML</span><span class="pg">62</span></div>
             <div class="toc-row"><span class="nm">Picture books</span><span class="pg">63</span></div>
             <div class="toc-row"><span class="nm">Ingredient tables</span><span class="pg">64</span></div>
+            <div class="toc-row"><span class="nm">Embedding a font</span><span class="pg">65</span></div>
+            <div class="toc-row"><span class="nm">DRM: on or off</span><span class="pg">66</span></div>
+            <div class="toc-row"><span class="nm">A heavy EPUB file</span><span class="pg">67</span></div>
+            <div class="toc-row"><span class="nm">Choosing a trim size</span><span class="pg">68</span></div>
+            <div class="toc-row"><span class="nm">Front matter</span><span class="pg">69</span></div>
           </div>
         </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>One Page, One Fix: The Kindle Formatting Handbook</span></div>
@@ -2664,6 +2669,11 @@
             <li><span class="n">12</span><span class="nm">Maths with MathML</span></li>
             <li><span class="n">13</span><span class="nm">Picture books</span></li>
             <li><span class="n">14</span><span class="nm">Ingredient tables</span></li>
+            <li><span class="n">15</span><span class="nm">Embedding a font</span></li>
+            <li><span class="n">16</span><span class="nm">DRM: on or off</span></li>
+            <li><span class="n">17</span><span class="nm">A heavy EPUB file</span></li>
+            <li><span class="n">18</span><span class="nm">Choosing a trim size</span></li>
+            <li><span class="n">19</span><span class="nm">Front matter</span></li>
           </ol>
         </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>Edition 1.0</span></div>
@@ -3444,6 +3454,286 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
     </section>
 
+<section class="sheet bb roomy steps">
+      <h2 class="sr">Embedding a font page, in three steps: the subset font file goes inside the book, an @font-face rule names it and a style uses that name, and the reader can still switch publisher fonts off.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 54</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Embedding a font</h1>
+      <div class="sub">Three things have to line up</div>
+      <hr class="rule">
+      <p class="lede">Let's say you've picked the font, and the licence says you're allowed to ship it.</p>
+      <div class="steps">
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step one: the font file itself is placed inside the book's files, subset down to the characters the book actually uses.">
+            <defs><filter id="e1" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">1 · THE FILE GOES IN</text>
+            <rect x="0" y="26" width="200" height="56" rx="8" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#e1)"/>
+            <text x="18" y="48" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">fonts/</text>
+            <text x="18" y="68" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">Serif-Regular.woff2</text>
+            <text x="220" y="46" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">The font file travels inside the book, in its</text>
+            <text x="220" y="68" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">own folder, one file per weight you use.</text>
+          </svg>
+          <p class="cap">Subset it first, so it carries <b>the characters your book prints</b>, not every alphabet.</p>
+        </div>
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step two: an at font-face rule gives the file a family name, and a body style asks for that same name.">
+            <defs><filter id="e2" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">2 · THE STYLESHEET ASKS FOR IT</text>
+            <rect x="0" y="26" width="592" height="56" rx="10" fill="#F7F8FA" stroke="#E7E9EF" stroke-width="1" filter="url(#e2)"/>
+            <text x="18" y="48" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#4F46E5">@font-face { font-family: Serif; src: url(fonts/Serif-Regular.woff2) }</text>
+            <text x="18" y="68" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">body { font-family: Serif, serif; }</text>
+          </svg>
+          <p class="cap">@font-face only introduces the file. <b>A style still has to use it.</b></p>
+        </div>
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step three: on a Kindle the publisher font setting can be switched off, in which case the device uses its own face, and the reader always controls the size.">
+            <defs><filter id="e3" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">3 · THE READER STILL DECIDES</text>
+            <rect x="0" y="26" width="186" height="56" rx="11" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#e3)"/>
+            <text x="93" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Publisher font on</text>
+            <text x="93" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">your face renders</text>
+            <rect x="203" y="26" width="186" height="56" rx="11" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#e3)"/>
+            <text x="296" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#DC2626">Switched off</text>
+            <text x="296" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the device uses its own</text>
+            <rect x="406" y="26" width="186" height="56" rx="11" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#e3)"/>
+            <text x="499" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#5B6472">Size, always theirs</text>
+            <text x="499" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">you never set that</text>
+          </svg>
+          <p class="cap">So the book has to read well both ways. <b>Test it with the setting off.</b></p>
+        </div>
+
+      </div>
+      <p class="closer">Embedding offers your font. The reader can still decline.</p>
+      <div class="ask">
+        <span class="lbl">EMBED IT, THEN SWITCH IT OFF</span>
+        <p>Subset the font, put the file in the book, declare it once with an @font-face rule, and set that name on the body style. Then open the book with publisher fonts turned off and read a page.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy figure">
+      <h2 class="sr">DRM page: turning DRM on ties the file to one account and blocks lending and converting, turning it off lets the buyer read it anywhere, neither stops a determined copier, and the setting cannot be changed after the book is published.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 55</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">DRM: on or off</h1>
+      <div class="sub">One box, and it locks</div>
+      <hr class="rule">
+      <p class="lede">Let's say the upload form asks about DRM, and you tick it because it sounds safer.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: DRM on ties the file to one account, blocks lending and moving it to another reader, and still does not stop a determined copier. DRM off lets the buyer read it on anything they own and move it between apps, and equally does not stop copying. The setting is locked once the book is live.">
+          <defs><filter id="dr" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">DRM ON</text>
+          <rect x="0" y="28" width="288" height="248" rx="12" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#dr)"/>
+          <rect x="20" y="50" width="248" height="50" rx="9" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="144" y="72" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#DC2626">Tied to one account</text>
+          <text x="144" y="90" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the shop's app, and nowhere else</text>
+          <text x="20" y="130" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">No lending it to a friend.</text>
+          <text x="20" y="156" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">No moving it to another reader</text>
+          <text x="20" y="176" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the buyer already owns.</text>
+          <text x="20" y="206" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">No help with a blind reader's</text>
+          <text x="20" y="226" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">own software, either.</text>
+          <text x="20" y="256" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">and it still doesn't stop a determined copier</text>
+
+          <text x="304" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">DRM OFF</text>
+          <rect x="304" y="28" width="288" height="248" rx="12" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#dr)"/>
+          <rect x="324" y="50" width="248" height="50" rx="9" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="448" y="72" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Theirs to read</text>
+          <text x="448" y="90" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">on anything they own</text>
+          <text x="324" y="130" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Lending works.</text>
+          <text x="324" y="156" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Their own reading software</text>
+          <text x="324" y="176" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">opens it, whatever it is.</text>
+          <text x="324" y="206" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">A copy is easier to pass</text>
+          <text x="324" y="226" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">around, if someone wants to.</text>
+          <text x="324" y="256" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">and the honest buyer never meets a wall</text>
+
+          <rect x="0" y="296" width="592" height="60" rx="12" fill="#F5F3FF" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="24" y="322" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#4F46E5">You choose once, at the first upload</text>
+          <text x="24" y="342" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Once the book is live, that box can't be changed for it.</text>
+        </svg>
+      </div>
+      <p class="closer">DRM is a lock on the file, not on the internet.</p>
+      <div class="ask">
+        <span class="lbl">DECIDE BEFORE YOU PUBLISH</span>
+        <p>Settle the DRM question on the first upload, since it can't be undone for that book. Choose by what you want a paying reader to be able to do with a copy they bought.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy">
+      <h2 class="sr">Heavy EPUB page: pictures are what make the file large and a single enormous chapter file is what makes it slow to open, so resize the images and export one file per chapter.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 56</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">A heavy EPUB file</h1>
+      <div class="sub">Two problems wearing one coat</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 102" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the whole book exported as one long file has to be laid out before anything appears, while one file per chapter opens the chapter the reader asked for. Pictures are what make the file large.">
+          <defs><filter id="hv" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#DC2626">THE WHOLE BOOK, ONE FILE</text>
+          <rect x="0" y="24" width="288" height="72" rx="10" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#hv)"/>
+          <text x="16" y="46" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">book.xhtml</text>
+          <text x="16" y="66" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">chapters 1 to 30, plus every picture</text>
+          <text x="16" y="86" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">laid out in full before page one shows</text>
+
+          <text x="304" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#0D9488">ONE FILE PER CHAPTER</text>
+          <rect x="304" y="24" width="88" height="30" rx="7" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="348" y="44" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:11px;fill:#0D9488">ch01</text>
+          <rect x="402" y="24" width="88" height="30" rx="7" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="446" y="44" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:11px;fill:#0D9488">ch02</text>
+          <rect x="500" y="24" width="88" height="30" rx="7" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="544" y="44" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:11px;fill:#0D9488">ch03</text>
+          <text x="304" y="76" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">the reader opens one of them, not all of them</text>
+          <text x="304" y="94" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">so the book opens at the chapter they tapped</text>
+
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say the book opens straight away on your laptop and takes a breath on a Kindle.</p>
+        <p>Two things are going on. Pictures are almost always the size, and <span class="bad">one enormous file is the wait</span>, because the device lays the whole thing out before showing you anything. Size costs money too: on the higher royalty rate, a delivery fee comes off each sale.</p>
+        <p><span class="hl">Export one file per chapter, and resize each image to the width it's shown at</span> before saving it as a JPEG. <span class="good">Same book, a fraction of the megabytes.</span></p>
+        <p class="close">Shrink the pictures. Split the file.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">SPLIT AND RESIZE</span>
+        <p>Export with a file per chapter, then resize every image to the largest width it shows at, save it as a JPEG, and rebuild before you check the size again.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Trim size page: the same manuscript set at 5 by 8, 6 by 9 and 8.5 by 11 produces different page counts, and the page count decides the spine width, the printing cost and the lowest price the book can be sold at.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 57</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Choosing a trim size</h1>
+      <div class="sub">The number everything else is measured from</div>
+      <hr class="rule">
+      <p class="lede">Let's say you're picking between 5 by 8 and 6 by 9, and it feels like a matter of taste.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three trim sizes drawn to scale. 5 by 8 is small and gives the most pages, 6 by 9 is the common non-fiction size and gives fewer pages for the same words, and 8.5 by 11 is a workbook size with room for tables and photographs.">
+          <defs><filter id="tr" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <rect x="52" y="86" width="90" height="144" rx="6" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#tr)"/>
+          <text x="97" y="112" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#1A1A2E">5 × 8</text>
+          <rect x="66" y="126" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="66" y="140" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="66" y="154" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="66" y="168" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="66" y="182" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="66" y="196" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="66" y="210" width="62" height="4" rx="2" fill="#EDEFF3"/>
+          <text x="97" y="252" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">novels, memoir</text>
+          <text x="97" y="272" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">most pages, thickest spine</text>
+
+          <rect x="242" y="68" width="108" height="162" rx="6" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#tr)"/>
+          <text x="296" y="96" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">6 × 9</text>
+          <rect x="256" y="112" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="126" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="140" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="154" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="168" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="182" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="196" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="256" y="210" width="80" height="4" rx="2" fill="#EDEFF3"/>
+          <text x="296" y="252" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">most non-fiction</text>
+          <text x="296" y="272" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">same words, fewer pages</text>
+
+          <rect x="415" y="32" width="153" height="198" rx="6" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#tr)"/>
+          <text x="491" y="62" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#1A1A2E">8.5 × 11</text>
+          <rect x="431" y="80" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="94" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="108" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="122" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="136" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="150" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="164" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="178" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="192" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <rect x="431" y="206" width="121" height="4" rx="2" fill="#EDEFF3"/>
+          <text x="491" y="252" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">workbooks, cookbooks</text>
+          <text x="491" y="272" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">room for tables and photos</text>
+
+          <rect x="0" y="296" width="592" height="56" rx="12" fill="#F5F3FF" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="24" y="320" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#4F46E5">The trim sets the page count</text>
+          <text x="24" y="340" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">and the page count sets the spine, the printing cost and the lowest price you can charge.</text>
+        </svg>
+      </div>
+      <p class="closer">Pick the trim first. Everything after it is measured from that.</p>
+      <div class="ask">
+        <span class="lbl">LOOK AT THE SHELF FIRST</span>
+        <p>Pick the trim your genre already uses, run the finished manuscript through it once, and read the page count before anybody starts the cover.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy">
+      <h2 class="sr">Front matter page: how much goes before chapter one differs by genre, and because a shop's free sample is a slice off the front of the file, long front matter spends the sample before the writing starts.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 58</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Front matter</h1>
+      <div class="sub">What goes first, and how much of it</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three genres compared. A novel reaches chapter one after three short pages, non-fiction after four, and an academic book stacks foreword, preface and acknowledgements so the free sample runs out before the writing starts.">
+          <rect x="0" y="24" width="186" height="100" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="203" y="24" width="186" height="100" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="406" y="24" width="186" height="100" rx="10" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">A NOVEL</text>
+          <text x="16" y="46" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Title page</text>
+          <text x="16" y="68" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Copyright</text>
+          <text x="16" y="90" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Dedication, one line</text>
+          <text x="16" y="112" style="font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:600;fill:#0D9488">Chapter one</text>
+
+          <text x="203" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">NON-FICTION</text>
+          <text x="219" y="46" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Title page</text>
+          <text x="219" y="68" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Copyright</text>
+          <text x="219" y="90" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Contents</text>
+          <text x="219" y="112" style="font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:600;fill:#0D9488">Introduction</text>
+
+          <text x="406" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">EVERYTHING AT THE FRONT</text>
+          <text x="422" y="46" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Title, copyright, contents</text>
+          <text x="422" y="68" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Foreword, preface</text>
+          <text x="422" y="90" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Praise, acknowledgements</text>
+          <text x="422" y="112" style="font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:600;fill:#DC2626">Sample ends here</text>
+
+          <line x1="0" y1="128" x2="592" y2="128" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="0" y="146" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">The reader who is deciding never gets past the part you put first.</text>
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say the book opens with six pages before anyone reads a sentence of it.</p>
+        <p>A shop's free sample is a slice taken off the front of the file, and it doesn't skip anything. <span class="bad">Pages of praise, a foreword and two of thanks are spent before the writing starts</span>, so the reader decides on the only part of the book that isn't yours.</p>
+        <p><span class="hl">Keep the title page, the copyright page and the contents at the front, and move the rest behind the last chapter.</span> <span class="good">Then the sample opens on your first real page.</span></p>
+        <p class="close">The sample starts at page one, whatever you put there.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">MOVE IT TO THE BACK</span>
+        <p>Leave title, copyright and contents at the front, move praise, acknowledgements and any long foreword behind the final chapter, then open the sample and see where it stops.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
     <section class="sheet gp index">
       <div class="in">
         <div class="gp-top">
@@ -3453,19 +3743,24 @@
         <h1 class="lp-title">Index</h1>
         <hr class="gp-rule">
         <div class="idx">
+            <div class="idx-row"><span class="nm">A heavy EPUB file</span><span class="pg">67</span></div>
             <div class="idx-row"><span class="nm">Blank pages</span><span class="pg">40</span></div>
             <div class="idx-row"><span class="nm">Canva covers</span><span class="pg">31</span></div>
             <div class="idx-row"><span class="nm">Choosing a book font</span><span class="pg">9</span></div>
+            <div class="idx-row"><span class="nm">Choosing a trim size</span><span class="pg">68</span></div>
             <div class="idx-row"><span class="nm">Code blocks</span><span class="pg">61</span></div>
             <div class="idx-row"><span class="nm">Cover geometry</span><span class="pg">26</span></div>
             <div class="idx-row"><span class="nm">Cover size mismatch</span><span class="pg">39</span></div>
             <div class="idx-row"><span class="nm">Device testing</span><span class="pg">59</span></div>
+            <div class="idx-row"><span class="nm">DRM: on or off</span><span class="pg">66</span></div>
             <div class="idx-row"><span class="nm">Drop caps</span><span class="pg">12</span></div>
+            <div class="idx-row"><span class="nm">Embedding a font</span><span class="pg">65</span></div>
             <div class="idx-row"><span class="nm">EPUBCheck</span><span class="pg">19</span></div>
             <div class="idx-row"><span class="nm">Error codes</span><span class="pg">55</span></div>
             <div class="idx-row"><span class="nm">Expanded distribution</span><span class="pg">45</span></div>
             <div class="idx-row"><span class="nm">Font licences</span><span class="pg">20</span></div>
             <div class="idx-row"><span class="nm">Footnotes or endnotes</span><span class="pg">56</span></div>
+            <div class="idx-row"><span class="nm">Front matter</span><span class="pg">69</span></div>
             <div class="idx-row"><span class="nm">Headers and footers</span><span class="pg">11</span></div>
             <div class="idx-row"><span class="nm">Heading levels</span><span class="pg">13</span></div>
             <div class="idx-row"><span class="nm">Ingredient tables</span><span class="pg">64</span></div>
@@ -3510,7 +3805,6 @@
         <div class="gp-foot"><span>bookkraftai.com</span><span>One Page, One Fix: The Kindle Formatting Handbook</span></div>
       </div>
     </section>
-
 
   </main>
   <script src="../../engine/sheet-tools.js"></script>

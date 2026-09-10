@@ -115,7 +115,12 @@
         "Code blocks",
         "Maths with MathML",
         "Picture books",
-        "Ingredient tables"
+        "Ingredient tables",
+        "Embedding a font",
+        "DRM: on or off",
+        "A heavy EPUB file",
+        "Choosing a trim size",
+        "Front matter"
       ]
     }
   ],
@@ -198,7 +203,7 @@
       "Error codes",
       "MOBI is dead",
       "Tables that break on mobile",
-      "Embedding a custom font",
+      "Embedding a font",
       "Poetry line breaks",
       "Code blocks",
       "Maths with MathML",
@@ -207,12 +212,12 @@
       "Interactive workbooks",
       "DRM: on or off",
       "Updating a published book",
-      "Shrinking a heavy EPUB",
+      "A heavy EPUB file",
       "ONIX metadata",
       "One ISBN per format",
       "Choosing a trim size",
       "Page numbers vs locations",
-      "Front matter by genre",
+      "Front matter",
       "Names and spelling consistency",
       "Formatting a whole series",
       "Read-aloud media overlays",

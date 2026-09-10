@@ -818,13 +818,13 @@ Advanced formatting · diagram
 - **Keyword:** responsive table epub mobile fix
 - **Audio:** BOOKKRAFTAI.COM/B77
 
-#### Embedding a custom font
+#### Embedding a font
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (font licence check into an @font-face embed)
-- **Social:** <one-line hook>
+- **Social:** Embedding puts your font in the file. The reader's device still gets a vote.
 - **Keyword:** embed custom font epub legally
 - **Audio:** BOOKKRAFTAI.COM/B78
 
@@ -894,7 +894,7 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (DRM on against off: reader experience and piracy risk)
-- **Social:** <one-line hook>
+- **Social:** DRM is a lock on the file, not on the internet, and you only get to pick once.
 - **Keyword:** kdp drm vs no drm ebook
 - **Audio:** BOOKKRAFTAI.COM/B85
 
@@ -908,13 +908,13 @@ Advanced formatting · diagram
 - **Keyword:** update published kindle book file
 - **Audio:** BOOKKRAFTAI.COM/B86
 
-#### Shrinking a heavy EPUB
+#### A heavy EPUB file
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (chapter splitting against a single file, load time)
-- **Social:** <one-line hook>
+- **Social:** Pictures make an ebook heavy. One giant file makes it slow. Two different fixes.
 - **Keyword:** epub file size optimization large book
 - **Audio:** BOOKKRAFTAI.COM/B87
 
@@ -944,7 +944,7 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (common trim sizes compared: 5x8, 6x9, 8.5x11)
-- **Social:** <one-line hook>
+- **Social:** Trim size isn't taste. It sets the page count, the spine and your lowest price.
 - **Keyword:** kdp trim size formatting guide
 - **Audio:** BOOKKRAFTAI.COM/B90
 
@@ -958,13 +958,13 @@ Advanced formatting · diagram
 - **Keyword:** print page numbers vs ebook location
 - **Audio:** BOOKKRAFTAI.COM/B91
 
-#### Front matter by genre
+#### Front matter
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (front matter by genre: fiction, non-fiction, academic)
-- **Social:** <one-line hook>
+- **Social:** Six pages of front matter means the free sample ends before your book begins.
 - **Keyword:** front matter template ebook genre
 - **Audio:** BOOKKRAFTAI.COM/B92
 
