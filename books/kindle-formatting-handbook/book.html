@@ -153,7 +153,7 @@
           <hr class="gp-rule">
           <div class="cv-meta">
             <span class="cv-author">Fateh</span>
-            <span class="cv-count">48 blocks</span>
+            <span class="cv-count">53 blocks</span>
           </div>
           <p class="cv-note">One concept per page. One diagram per concept.</p>
         </div>
@@ -277,6 +277,11 @@
             <div class="toc-row"><span class="nm">Vellum or by hand</span><span class="pg">57</span></div>
             <div class="toc-row"><span class="nm">Multi-level contents</span><span class="pg">58</span></div>
             <div class="toc-row"><span class="nm">Device testing</span><span class="pg">59</span></div>
+            <div class="toc-row"><span class="nm">Poetry line breaks</span><span class="pg">60</span></div>
+            <div class="toc-row"><span class="nm">Code blocks</span><span class="pg">61</span></div>
+            <div class="toc-row"><span class="nm">Maths with MathML</span><span class="pg">62</span></div>
+            <div class="toc-row"><span class="nm">Picture books</span><span class="pg">63</span></div>
+            <div class="toc-row"><span class="nm">Ingredient tables</span><span class="pg">64</span></div>
           </div>
         </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>One Page, One Fix: The Kindle Formatting Handbook</span></div>
@@ -2654,6 +2659,11 @@
             <li><span class="n">07</span><span class="nm">Vellum or by hand</span></li>
             <li><span class="n">08</span><span class="nm">Multi-level contents</span></li>
             <li><span class="n">09</span><span class="nm">Device testing</span></li>
+            <li><span class="n">10</span><span class="nm">Poetry line breaks</span></li>
+            <li><span class="n">11</span><span class="nm">Code blocks</span></li>
+            <li><span class="n">12</span><span class="nm">Maths with MathML</span></li>
+            <li><span class="n">13</span><span class="nm">Picture books</span></li>
+            <li><span class="n">14</span><span class="nm">Ingredient tables</span></li>
           </ol>
         </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>Edition 1.0</span></div>
@@ -3167,6 +3177,273 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
     </section>
 
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Poetry page: a poem's line breaks are the poem, so the export has to keep them, and a line too long for the screen needs a hanging indent so its runover is visibly a continuation and not a new line.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 49</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Poetry line breaks</h1>
+      <div class="sub">The lines are the poem</div>
+      <hr class="rule">
+      <p class="lede">Let's say the poem reads correctly in Word, and comes out as prose on a phone.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 416" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a stanza set three ways. Run together as one paragraph the breaks are lost. Broken with returns the long line wraps flush and reads as a new line. With a hanging indent the runover is stepped in, so it is visibly a continuation.">
+          <defs><filter id="po" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">AS ONE PARAGRAPH</text>
+          <rect x="0" y="28" width="592" height="82" rx="12" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#po)"/>
+          <text x="24" y="58" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">The tide went out at dawn and took the boats with it, and the harbour</text>
+          <text x="24" y="80" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">lay open like a hand, and nobody came down to look.</text>
+          <text x="24" y="100" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">the breaks are gone, and with them the poem</text>
+
+          <text x="0" y="146" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#B45309">BROKEN, BUT FLUSH LEFT</text>
+          <rect x="0" y="158" width="592" height="104" rx="12" fill="#FFFFFF" stroke="#EFDCB6" stroke-width="1" filter="url(#po)"/>
+          <text x="24" y="188" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">The tide went out at dawn and took the boats</text>
+          <text x="24" y="210" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#B45309">with it</text>
+          <text x="24" y="232" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">and the harbour lay open like a hand</text>
+          <text x="24" y="252" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#B45309">"with it" is a wrap, but it looks like a line the poet wrote</text>
+
+          <text x="0" y="298" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">BROKEN, WITH A HANGING INDENT</text>
+          <rect x="0" y="310" width="592" height="104" rx="12" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#po)"/>
+          <text x="24" y="340" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">The tide went out at dawn and took the boats</text>
+          <text x="60" y="362" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#0D9488">with it</text>
+          <text x="24" y="384" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">and the harbour lay open like a hand</text>
+          <text x="24" y="404" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">the runover is stepped in, so it reads as a continuation</text>
+        </svg>
+      </div>
+      <p class="closer">Where the line ends is not a formatting detail.</p>
+      <div class="ask">
+        <span class="lbl">SET A HANGING INDENT</span>
+        <p>Give the verse style a small left indent and a negative first-line indent, so any line too long for the screen steps in instead of starting flush.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy">
+      <h2 class="sr">Code blocks page: code needs a monospace face and its spaces kept, and because a narrow screen cannot scroll sideways the only reliable fix is writing shorter lines.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 50</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Code blocks</h1>
+      <div class="sub">Short lines, or no lines</div>
+      <hr class="rule">
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a long line of code on a narrow screen either runs off the edge, wraps into the indentation and confuses the structure, or is written short enough to fit.">
+          <defs><filter id="cb" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#DC2626">TOO LONG FOR THE COLUMN</text>
+          <rect x="0" y="24" width="288" height="54" rx="10" fill="#F7F8FA" stroke="#F8D6D6" stroke-width="1" filter="url(#cb)"/>
+          <text x="16" y="46" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">const result = items.filter(x =&gt;</text>
+          <text x="16" y="64" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#DC2626">x.ok).map(x =&gt; x.value)</text>
+          <line x1="276" y1="30" x2="276" y2="72" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="0" y="96" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">the wrap lands flush left, so the shape lies</text>
+
+          <text x="304" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#0D9488">WRITTEN TO FIT</text>
+          <rect x="304" y="24" width="288" height="54" rx="10" fill="#F7F8FA" stroke="#CDEFE8" stroke-width="1" filter="url(#cb)"/>
+          <text x="320" y="46" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">const ok = items.filter(good)</text>
+          <text x="320" y="64" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">const out = ok.map(value)</text>
+          <text x="304" y="96" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">two short lines say it, and they fit anywhere</text>
+
+          <rect x="0" y="112" width="592" height="36" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="16" y="135" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Monospace, spaces preserved, and no colour to rely on: an e-ink screen prints it all grey.</text>
+        </svg>
+      </div>
+      <hr class="rule">
+      <div class="explain">
+        <p>Let's say your book has code in it, and it looked fine at desktop width.</p>
+        <p>A phone gives the block about forty characters. Anything longer wraps, and the wrap lands hard against the left edge, so <span class="bad">the indentation stops describing the structure</span>. Some readers scroll sideways instead, which is worse.</p>
+        <p><span class="hl">Write the examples short enough to fit, and let the block keep its spaces.</span> Break long expressions into named steps. <span class="good">Then it reads the same everywhere, in grey.</span></p>
+        <p class="close">The screen decides your line length. Write for it.</p>
+      </div>
+      <div class="ask">
+        <span class="lbl">COUNT THE CHARACTERS</span>
+        <p>Keep code lines under about forty characters, set the block in a monospace style that preserves spaces, and check one on a phone.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Equations page: three ways to put maths in an ebook. Unicode text for simple expressions, MathML for real notation where the reader supports it, and a picture with alt text as the fallback that always renders and never resizes.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 51</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Maths with MathML</h1>
+      <div class="sub">Three ways, and what each costs</div>
+      <hr class="rule">
+      <p class="lede">Let's say the equations came through as squares, or as nothing at all.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same equation as Unicode text, as MathML, and as an image. Text always renders and resizes but only suits simple maths. MathML is real notation where supported. An image always renders but never resizes and needs alt text.">
+          <defs><filter id="mq" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <rect x="0" y="8" width="592" height="52" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#mq)"/>
+          <text x="24" y="40" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">One equation, three ways to put it in the file</text>
+
+          <rect x="0" y="76" width="592" height="96" rx="12" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#mq)"/>
+          <text x="24" y="104" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#0D9488">As text</text>
+          <text x="24" y="132" style="font-family:'JetBrains Mono',monospace;font-size:14px;fill:#1A1A2E">a² + b² = c²</text>
+          <text x="300" y="112" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">always renders, resizes, searchable</text>
+          <text x="300" y="136" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">runs out at fractions and integrals</text>
+          <text x="24" y="158" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">use it whenever it is enough</text>
+
+          <rect x="0" y="188" width="592" height="96" rx="12" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#mq)"/>
+          <text x="24" y="216" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">As MathML</text>
+          <text x="24" y="244" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#4F46E5">&lt;math&gt;…&lt;/math&gt;</text>
+          <text x="300" y="224" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">real notation, still text underneath</text>
+          <text x="300" y="248" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">support varies by reader and device</text>
+          <text x="24" y="270" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">test it on the devices you actually sell to</text>
+
+          <rect x="0" y="300" width="592" height="96" rx="12" fill="#FDF6E8" stroke="#EFDCB6" stroke-width="1" filter="url(#mq)"/>
+          <text x="24" y="328" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#B45309">As a picture</text>
+          <rect x="24" y="340" width="112" height="34" rx="6" fill="#FFFFFF" stroke="#EFDCB6" stroke-width="1"/>
+          <text x="80" y="362" text-anchor="middle" style="font-family:Georgia,serif;font-size:14px;fill:#1A1A2E">a² + b² = c²</text>
+          <text x="300" y="336" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">always renders, everywhere</text>
+          <text x="300" y="360" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">never resizes, and it is silent</text>
+          <text x="300" y="384" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#B45309">so the alt text has to say the equation</text>
+        </svg>
+      </div>
+      <p class="closer">Text where you can. A picture only when you must.</p>
+      <div class="ask">
+        <span class="lbl">START WITH TEXT</span>
+        <p>Write simple maths as Unicode characters. Reach for MathML when the notation needs it, and if you fall back to an image, put the equation in its alt text.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy steps">
+      <h2 class="sr">Picture books page, in three steps: what a picture book needs from the page, what fixed layout gives it, and what it takes away, including the reader's font size and, if the words are baked into the art, the words themselves.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 52</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Picture books</h1>
+      <div class="sub">When fixed layout is the only answer</div>
+      <hr class="rule">
+      <p class="lede">Let's say the words sit in a particular corner of every illustration.</p>
+      <div class="steps">
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step one: in a picture book the position of the words is part of the picture, so reflowing them somewhere else breaks the spread.">
+            <defs><filter id="p1" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">1 · WHAT THE BOOK NEEDS</text>
+            <rect x="0" y="26" width="200" height="56" rx="8" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#p1)"/>
+            <text x="30" y="50" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">the picture</text>
+            <text x="30" y="70" style="font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:600;fill:#1A1A2E">"and then it rained."</text>
+            <text x="220" y="46" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">The words belong in that corner, at that</text>
+            <text x="220" y="68" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">size, on that picture. Move them and the spread breaks.</text>
+          </svg>
+          <p class="cap">This is the one case where <b>the layout is the content</b>.</p>
+        </div>
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step two: fixed layout keeps every page exactly as designed, at one shape, and scales the whole page to whatever screen opens it.">
+            <defs><filter id="p2" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">2 · WHAT FIXED LAYOUT GIVES</text>
+            <rect x="0" y="26" width="186" height="56" rx="11" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#p2)"/>
+            <text x="93" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">The page, kept</text>
+            <text x="93" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">exactly as designed</text>
+            <rect x="203" y="26" width="186" height="56" rx="11" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#p2)"/>
+            <text x="296" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">One shape</text>
+            <text x="296" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">scaled to the screen</text>
+            <rect x="406" y="26" width="186" height="56" rx="11" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#p2)"/>
+            <text x="499" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Spreads survive</text>
+            <text x="499" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">left and right together</text>
+          </svg>
+          <p class="cap">Nothing reflows, which is the point. <b>Design each page at one size and stay there.</b></p>
+        </div>
+
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step three: what fixed layout takes away. The reader cannot resize the type, the files are much larger, and text baked into the artwork cannot be read aloud or searched.">
+            <defs><filter id="p3" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">3 · WHAT IT TAKES AWAY</text>
+            <rect x="0" y="26" width="186" height="56" rx="11" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#p3)"/>
+            <text x="93" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#DC2626">No font size</text>
+            <text x="93" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the reader can't change it</text>
+            <rect x="203" y="26" width="186" height="56" rx="11" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#p3)"/>
+            <text x="296" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#DC2626">Heavy files</text>
+            <text x="296" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">a picture per page</text>
+            <rect x="406" y="26" width="186" height="56" rx="11" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#p3)"/>
+            <text x="499" y="50" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#DC2626">Silent words</text>
+            <text x="499" y="68" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">if they are inside the art</text>
+          </svg>
+          <p class="cap">Keep the words as real text over the picture. <b>Baked-in words cannot be read aloud.</b></p>
+        </div>
+
+      </div>
+      <p class="closer">Fixed layout is a trade, not an upgrade.</p>
+      <div class="ask">
+        <span class="lbl">KEEP THE TEXT REAL</span>
+        <p>Use fixed layout only where the position matters, and keep every word as text layered over the artwork rather than drawn into it.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Ingredient tables page: a recipe laid out as a wide table falls apart on a phone, while the same recipe as a short ingredient list followed by numbered steps reads on any screen and keeps each quantity beside its ingredient.</h2>
+      <div class="tab"></div>
+      <div class="top">
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 53</div>
+        <span class="pill">Advanced formatting</span>
+      </div>
+      <h1 class="title">Ingredient tables</h1>
+      <div class="sub">A recipe that survives a phone</div>
+      <hr class="rule">
+      <p class="lede">Let's say each recipe is a four-column table, the way it sits on a page.</p>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a four-column recipe table squeezed onto a phone loses its last columns and separates quantities from ingredients, while the same recipe as a list of ingredients followed by numbered steps fits and keeps each quantity with its ingredient.">
+          <defs><filter id="rc" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">AS A WIDE TABLE, ON A PHONE</text>
+          <rect x="0" y="28" width="288" height="164" rx="12" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#rc)"/>
+          <rect x="20" y="48" width="60" height="22" rx="4" fill="#F1F2F6"/>
+          <rect x="86" y="48" width="60" height="22" rx="4" fill="#F1F2F6"/>
+          <rect x="152" y="48" width="60" height="22" rx="4" fill="#F1F2F6"/>
+          <rect x="218" y="48" width="60" height="22" rx="4" fill="#FEF1F1"/>
+          <rect x="20" y="76" width="60" height="18" rx="4" fill="#F7F8FA"/>
+          <rect x="86" y="76" width="60" height="18" rx="4" fill="#F7F8FA"/>
+          <rect x="152" y="76" width="60" height="18" rx="4" fill="#F7F8FA"/>
+          <rect x="218" y="76" width="60" height="18" rx="4" fill="#FEF1F1"/>
+          <rect x="20" y="100" width="60" height="18" rx="4" fill="#F7F8FA"/>
+          <rect x="86" y="100" width="60" height="18" rx="4" fill="#F7F8FA"/>
+          <rect x="152" y="100" width="60" height="18" rx="4" fill="#F7F8FA"/>
+          <rect x="218" y="100" width="60" height="18" rx="4" fill="#FEF1F1"/>
+          <line x1="216" y1="34" x2="216" y2="128" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="20" y="146" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">the method column is off the screen</text>
+          <text x="20" y="170" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">and "200" has drifted from "flour"</text>
+
+          <text x="304" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">AS A LIST, THEN STEPS</text>
+          <rect x="304" y="28" width="288" height="164" rx="12" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#rc)"/>
+          <text x="324" y="54" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">200 g flour</text>
+          <text x="324" y="76" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">2 eggs</text>
+          <text x="324" y="98" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">300 ml milk</text>
+          <line x1="324" y1="114" x2="568" y2="114" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="324" y="138" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">1. Whisk the eggs into the flour.</text>
+          <text x="324" y="160" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">2. Add the milk slowly.</text>
+          <text x="324" y="182" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">quantity and ingredient never separate</text>
+
+          <rect x="0" y="216" width="592" height="80" rx="12" fill="#FDF6E8" stroke="#EFDCB6" stroke-width="1" filter="url(#rc)"/>
+          <text x="24" y="246" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#B45309">Keep the number in the same cell as the thing</text>
+          <text x="24" y="272" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">A quantity column of its own is what strands "200" on a line by itself.</text>
+
+          <rect x="0" y="312" width="592" height="84" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#rc)"/>
+          <text x="24" y="342" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">If you want two columns for a wide screen, let them stack on a narrow one.</text>
+          <text x="24" y="368" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">A table is for data that is genuinely a grid. A recipe is a list and a sequence.</text>
+        </svg>
+      </div>
+      <p class="closer">Cooks read standing up, on the smallest screen they own.</p>
+      <div class="ask">
+        <span class="lbl">UNPACK THE TABLE</span>
+        <p>Turn each recipe into a plain ingredient list with the quantity in the same line, then numbered steps. Keep tables for things that really are grids.</p>
+      </div>
+      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+    </section>
+
     <section class="sheet gp index">
       <div class="in">
         <div class="gp-top">
@@ -3179,6 +3456,7 @@
             <div class="idx-row"><span class="nm">Blank pages</span><span class="pg">40</span></div>
             <div class="idx-row"><span class="nm">Canva covers</span><span class="pg">31</span></div>
             <div class="idx-row"><span class="nm">Choosing a book font</span><span class="pg">9</span></div>
+            <div class="idx-row"><span class="nm">Code blocks</span><span class="pg">61</span></div>
             <div class="idx-row"><span class="nm">Cover geometry</span><span class="pg">26</span></div>
             <div class="idx-row"><span class="nm">Cover size mismatch</span><span class="pg">39</span></div>
             <div class="idx-row"><span class="nm">Device testing</span><span class="pg">59</span></div>
@@ -3190,17 +3468,21 @@
             <div class="idx-row"><span class="nm">Footnotes or endnotes</span><span class="pg">56</span></div>
             <div class="idx-row"><span class="nm">Headers and footers</span><span class="pg">11</span></div>
             <div class="idx-row"><span class="nm">Heading levels</span><span class="pg">13</span></div>
+            <div class="idx-row"><span class="nm">Ingredient tables</span><span class="pg">64</span></div>
             <div class="idx-row"><span class="nm">Kindle Previewer</span><span class="pg">23</span></div>
             <div class="idx-row"><span class="nm">Linking the editions</span><span class="pg">49</span></div>
             <div class="idx-row"><span class="nm">Links that work</span><span class="pg">14</span></div>
             <div class="idx-row"><span class="nm">Low-resolution images</span><span class="pg">42</span></div>
             <div class="idx-row"><span class="nm">Manuscript hygiene</span><span class="pg">7</span></div>
+            <div class="idx-row"><span class="nm">Maths with MathML</span><span class="pg">62</span></div>
             <div class="idx-row"><span class="nm">Metadata mismatch</span><span class="pg">34</span></div>
             <div class="idx-row"><span class="nm">Missing images</span><span class="pg">22</span></div>
             <div class="idx-row"><span class="nm">MOBI is dead</span><span class="pg">51</span></div>
             <div class="idx-row"><span class="nm">Multi-level contents</span><span class="pg">58</span></div>
             <div class="idx-row"><span class="nm">Out of margin</span><span class="pg">41</span></div>
             <div class="idx-row"><span class="nm">Page breaks, not Enter</span><span class="pg">8</span></div>
+            <div class="idx-row"><span class="nm">Picture books</span><span class="pg">63</span></div>
+            <div class="idx-row"><span class="nm">Poetry line breaks</span><span class="pg">60</span></div>
             <div class="idx-row"><span class="nm">Pricing: 8.99 or 9.99</span><span class="pg">46</span></div>
             <div class="idx-row"><span class="nm">Prompting an AI cover</span><span class="pg">30</span></div>
             <div class="idx-row"><span class="nm">Reflowable or fixed</span><span class="pg">21</span></div>

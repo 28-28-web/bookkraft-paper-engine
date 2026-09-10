@@ -94,10 +94,10 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 77 | Phase 6 | MEDIUM | Tables that break on mobile | মোবাইল স্ক্রিনে টেবিল ভেঙে যাওয়া বন্ধ করুন: রেসপন্সিভ টেবিল কৌশল | responsive table epub mobile fix | "responsive table epub mobile fix" | 0–10/মাস (US) — GKP |
 | 78 | Phase 6 | HIGH | Embedding a custom font | কাস্টম ফন্ট এমবেড করার আইনি ও টেকনিক্যাল দুই দিক | embed custom font epub legally | "embed custom font epub legally" |  |
 | 79 | Phase 6 | MEDIUM | Poetry line breaks | কবিতা ও পদ্যের লাইন-ব্রেক সংরক্ষণ: ইপাবে কেন এলোমেলো হয়ে যায় | poetry formatting epub line breaks | "poetry formatting epub line breaks" | 0–10/মাস (US) — GKP |
-| 80 | Phase 6 | LOW | Code blocks and monospace | কোড ব্লক ও মনোস্পেস ফরম্যাটিং: টেকনিক্যাল বইয়ের জন্য বিশেষ যত্ন | code block formatting epub kindle | "code block formatting epub kindle" |  |
+| 80 | Phase 6 | LOW | Code blocks | কোড ব্লক ও মনোস্পেস ফরম্যাটিং: টেকনিক্যাল বইয়ের জন্য বিশেষ যত্ন | code block formatting epub kindle | "code block formatting epub kindle" |  |
 | 81 | Phase 6 | LOW | Maths with MathML | গণিতের সমীকরণ ইপাবে দেখাবেন কীভাবে? MathML-এর ব্যবহার | math equations epub kindle mathml | "math equations epub kindle mathml" |  |
-| 82 | Phase 6 | HIGH | Picture books, fixed layout | শিশুতোষ ছবির বই: কেন ফিক্সড লেআউট ইপাবই একমাত্র সমাধান | fixed layout epub childrens book | "fixed layout epub childrens book" |  |
-| 83 | Phase 6 | MEDIUM | Recipe books and ingredient tables | রেসিপি বই ফরম্যাটিং: ইনগ্রেডিয়েন্ট টেবিল যেন ভেঙে না যায় | cookbook epub formatting ingredients table | "cookbook epub formatting ingredients table" | 0–10/মাস (US) — GKP |
+| 82 | Phase 6 | HIGH | Picture books | শিশুতোষ ছবির বই: কেন ফিক্সড লেআউট ইপাবই একমাত্র সমাধান | fixed layout epub childrens book | "fixed layout epub childrens book" |  |
+| 83 | Phase 6 | MEDIUM | Ingredient tables | রেসিপি বই ফরম্যাটিং: ইনগ্রেডিয়েন্ট টেবিল যেন ভেঙে না যায় | cookbook epub formatting ingredients table | "cookbook epub formatting ingredients table" | 0–10/মাস (US) — GKP |
 | 84 | Phase 6 | MEDIUM | Interactive workbooks | ইন্টারঅ্যাক্টিভ ওয়ার্কবুক: পাঠক নিজেই ইপাবে লিখে রাখতে পারবে | interactive epub workbook fields | "interactive epub workbook fields" | 0–10/মাস (US) — GKP |
 | 85 | Phase 6 | HIGH | DRM: on or off | ডিআরএম চালু রাখবেন নাকি বন্ধ? কেডিপি-র দুই অপশনের পার্থক্য | kdp drm vs no drm ebook | "kdp drm vs no drm ebook" |  |
 | 86 | Phase 6 | MEDIUM | Updating a published book | পাবলিশ হওয়া বই আপডেট করবেন কীভাবে? পুরনো কাস্টমারদের কী হবে? | update published kindle book file | "update published kindle book file" | 0–10/মাস (US) — GKP |
@@ -197,10 +197,10 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **77. Tables that break on mobile** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **78. Embedding a custom font** — ব্লক ২৬-এর সাথে একই cluster।
 - **79. Poetry line breaks** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **80. Code blocks and monospace** — সরাসরি প্রমাণ পাওয়া যায়নি Kindle/KDP-নির্দিষ্ট প্রসঙ্গে — যা পাওয়া গেছে তা সাধারণ ওয়েব/মার্কডাউন প্রসঙ্গে, ইবুক-নির্দিষ্ট demand অস্পষ্ট।
+- **80. Code blocks** — সরাসরি প্রমাণ পাওয়া যায়নি Kindle/KDP-নির্দিষ্ট প্রসঙ্গে — যা পাওয়া গেছে তা সাধারণ ওয়েব/মার্কডাউন প্রসঙ্গে, ইবুক-নির্দিষ্ট demand অস্পষ্ট।
 - **81. Maths with MathML** — একই — MathML/সমীকরণ নিয়ে সরাসরি KDP লেখক ফোরাম আলোচনা পাওয়া যায়নি এই রাউন্ডে।
-- **82. Picture books, fixed layout** — একাধিক ২০২৬-এর গাইড (iLayoutBooks) নির্দিষ্টভাবে children's books-কে fixed-layout-এর ক্লাসিক use-case বলছে; ফাইল সাইজ বিস্ফোরণের বাস্তব সতর্কতাও আছে।
-- **83. Recipe books and ingredient tables** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **82. Picture books** — একাধিক ২০২৬-এর গাইড (iLayoutBooks) নির্দিষ্টভাবে children's books-কে fixed-layout-এর ক্লাসিক use-case বলছে; ফাইল সাইজ বিস্ফোরণের বাস্তব সতর্কতাও আছে।
+- **83. Ingredient tables** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **84. Interactive workbooks** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **85. DRM: on or off** — ২০ জানুয়ারি ২০২৬ থেকে Amazon-এর DRM পলিসি বদলেছে — এখন DRM-free EPUB/PDF ডাউনলোড অপশন চালু হয়েছে (আগে শুধু Kindle-লকড ছিল)। এটা এখনকার সবচেয়ে current সাব-টপিক, কন্টেন্টে এই পলিসি আপডেট নিয়ে লিখতে হবে।
 - **86. Updating a published book** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন

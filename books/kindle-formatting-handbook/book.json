@@ -110,7 +110,12 @@
         "Footnotes or endnotes",
         "Vellum or by hand",
         "Multi-level contents",
-        "Device testing"
+        "Device testing",
+        "Poetry line breaks",
+        "Code blocks",
+        "Maths with MathML",
+        "Picture books",
+        "Ingredient tables"
       ]
     }
   ],
@@ -195,10 +200,10 @@
       "Tables that break on mobile",
       "Embedding a custom font",
       "Poetry line breaks",
-      "Code blocks and monospace",
+      "Code blocks",
       "Maths with MathML",
-      "Picture books, fixed layout",
-      "Recipe books and ingredient tables",
+      "Picture books",
+      "Ingredient tables",
       "Interactive workbooks",
       "DRM: on or off",
       "Updating a published book",

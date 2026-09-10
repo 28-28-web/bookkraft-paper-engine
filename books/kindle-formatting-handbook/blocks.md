@@ -834,17 +834,17 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (stanza breaks preserved by CSS, and lost without it)
-- **Social:** <one-line hook>
+- **Social:** Where a line ends is the poem. A wrap that looks like a line break is a rewrite you did not make.
 - **Keyword:** poetry formatting epub line breaks
 - **Audio:** BOOKKRAFTAI.COM/B79
 
-#### Code blocks and monospace
+#### Code blocks
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (monospace with syntax highlighting, rendered on an e-reader)
-- **Social:** <one-line hook>
+- **Social:** A phone gives your code about forty characters. Past that the indentation starts lying.
 - **Keyword:** code block formatting epub kindle
 - **Audio:** BOOKKRAFTAI.COM/B80
 
@@ -854,27 +854,27 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (MathML source into a rendered equation)
-- **Social:** <one-line hook>
+- **Social:** Text where you can, MathML where you must, a picture only as a last resort with the equation in its alt text.
 - **Keyword:** math equations epub kindle mathml
 - **Audio:** BOOKKRAFTAI.COM/B81
 
-#### Picture books, fixed layout
+#### Picture books
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (reflowable against fixed layout, picture and text positions)
-- **Social:** <one-line hook>
+- **Social:** Fixed layout keeps your spread and takes the reader's font size. It is a trade, not an upgrade.
 - **Keyword:** fixed layout epub childrens book
 - **Audio:** BOOKKRAFTAI.COM/B82
 
-#### Recipe books and ingredient tables
+#### Ingredient tables
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a recipe card grid: ingredients column beside the steps)
-- **Social:** <one-line hook>
+- **Social:** A four-column recipe loses its method column on a phone, and strands 200 on a line away from the flour.
 - **Keyword:** cookbook epub formatting ingredients table
 - **Audio:** BOOKKRAFTAI.COM/B83
 
