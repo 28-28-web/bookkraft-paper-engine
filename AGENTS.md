@@ -55,3 +55,16 @@ Two more rules for those:
     `sheet bb roomy steps` for a sequence, `sheet bb roomy figure` for a single
     before-and-after, `sheet bb roomy` for a mechanism that needs prose. The rule,
     with what each looks like, is in the book's `VOICE.md`.
+12. Pages are reviewed in batches of five, and the PNGs for a batch go in
+    `review/batch-NN/`, one folder per five blocks:
+
+    ```bash
+    node engine/tools/review-shots.mjs books/<slug>/book.html --blocks 56-60
+    ```
+
+    That files each block as `review/batch-12/56-a-heavy-epub-file-DEFAULT.png`,
+    numbered by the page's own `No. N` eyebrow rather than by page order, so front
+    matter added later does not renumber anything. It rewrites only the batch folders
+    it touches; `--clean` rebuilds the lot. `review/` stays out of git: the PNGs are
+    a build product and one full set is about 12 MB.
+
