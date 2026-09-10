@@ -4106,6 +4106,330 @@
         <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
       </div>
     </section>
+    <section class="sheet bb plate">
+      <h2 class="sr">Media queries page: a media query can ask how wide the screen is, but not what type size the reader chose, so the layout has to hold at any size and the query is only there to stop a two-column figure from being two columns on a phone.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 29</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">Media queries</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same two-column figure on a wide screen and on a phone, where a max-width query stacks it into one column. Below, the thing a media query cannot see: the reader's chosen type size, which changes how much text fits without changing the width at all.">
+          <defs><filter id="mq" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">WHAT IT CAN ASK: HOW WIDE IS THE SCREEN</text>
+
+          <rect x="0" y="30" width="330" height="196" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#mq)"/>
+          <rect x="20" y="52" width="140" height="96" rx="7" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="170" y="52" width="140" height="96" rx="7" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="20" y="164" width="290" height="6" rx="3" fill="#E7E9EF"/>
+          <rect x="20" y="180" width="230" height="6" rx="3" fill="#E7E9EF"/>
+          <text x="20" y="212" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">a tablet: two columns fit</text>
+
+          <rect x="366" y="30" width="146" height="196" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#mq)"/>
+          <rect x="384" y="52" width="110" height="60" rx="7" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <rect x="384" y="120" width="110" height="60" rx="7" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="384" y="212" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">a phone: stacked</text>
+
+          <rect x="0" y="242" width="592" height="52" rx="10" fill="#F7F8FA" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="16" y="274" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">@media (max-width: 30em) { .cols { display: block } }</text>
+
+          <line x1="0" y1="326" x2="592" y2="326" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="358" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">WHAT IT CANNOT ASK: WHAT SIZE THEY SET THE TYPE TO</text>
+
+          <rect x="0" y="374" width="288" height="200" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#mq)"/>
+          <text x="20" y="404" style="font-family:'Inter',sans-serif;font-size:11px;fill:#1A1A2E">The tide went out at dawn and took</text>
+          <text x="20" y="424" style="font-family:'Inter',sans-serif;font-size:11px;fill:#1A1A2E">the boats with it, and the harbour</text>
+          <text x="20" y="444" style="font-family:'Inter',sans-serif;font-size:11px;fill:#1A1A2E">lay open like a hand, and nobody</text>
+          <text x="20" y="464" style="font-family:'Inter',sans-serif;font-size:11px;fill:#1A1A2E">came down to look.</text>
+          <text x="20" y="548" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">the size you designed at</text>
+
+          <rect x="304" y="374" width="288" height="200" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#mq)"/>
+          <text x="324" y="410" style="font-family:'Inter',sans-serif;font-size:17px;fill:#1A1A2E">The tide went out at</text>
+          <text x="324" y="440" style="font-family:'Inter',sans-serif;font-size:17px;fill:#1A1A2E">dawn and took the</text>
+          <text x="324" y="470" style="font-family:'Inter',sans-serif;font-size:17px;fill:#1A1A2E">boats with it, and the</text>
+          <text x="324" y="500" style="font-family:'Inter',sans-serif;font-size:17px;fill:#1A1A2E">harbour lay open like</text>
+          <text x="324" y="530" style="font-family:'Inter',sans-serif;font-size:17px;fill:#DC2626">a hand, and nobody…</text>
+          <text x="324" y="548" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626"> </text>
+          <text x="324" y="566" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">same width, half the words on screen</text>
+
+          <rect x="0" y="600" width="592" height="76" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="628" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#4F46E5">Set sizes in em, not px, and the query is a last resort</text>
+          <text x="20" y="652" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">A layout that only survives inside one width will meet a device you never tested,</text>
+          <text x="20" y="670" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">and some readers ignore the query altogether.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>A query sees the screen, <span class="bad">never the reader's type size</span>. <span class="hl">Build a layout that holds at any width.</span></p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">SIZE IN EM FIRST</span>
+          <p>Replace fixed pixel widths with em or per cent, then add a query only where a figure must stack.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+      </div>
+    </section>
+
+    <section class="sheet bb plate">
+      <h2 class="sr">Diagrams as SVG page: a diagram drawn as SVG is lines and text, so it stays sharp at any zoom and weighs almost nothing, while the same diagram saved as a picture is a fixed grid of pixels that blurs the moment a reader enlarges it.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 30</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">Diagrams as SVG</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same label enlarged from a picture and from an SVG. The picture's letters go soft and lose their edges; the SVG redraws them at any size. Below, what each one costs: a picture is a fixed grid of pixels weighing hundreds of kilobytes, an SVG is a few lines of text weighing a few kilobytes, and both still need alt text.">
+          <defs><filter id="sv" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter><filter id="blurry" x="-10%" y="-20%" width="120%" height="150%"><feGaussianBlur stdDeviation="2.6"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">A PICTURE, ENLARGED</text>
+          <rect x="0" y="28" width="288" height="180" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#sv)"/>
+          <text x="20" y="128" style="font-family:'Space Grotesk',sans-serif;font-size:46px;font-weight:600;fill:#1A1A2E" filter="url(#blurry)">step</text>
+          <g fill="#9AA1AE" opacity="0.5"><rect x="20" y="86" width="124" height="1"/><rect x="20" y="100" width="124" height="1"/><rect x="20" y="114" width="124" height="1"/><rect x="20" y="128" width="124" height="1"/><rect x="34" y="82" width="1" height="50"/><rect x="48" y="82" width="1" height="50"/><rect x="62" y="82" width="1" height="50"/><rect x="76" y="82" width="1" height="50"/><rect x="90" y="82" width="1" height="50"/><rect x="104" y="82" width="1" height="50"/><rect x="118" y="82" width="1" height="50"/><rect x="132" y="82" width="1" height="50"/></g>
+          <text x="20" y="180" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">enlarged past the pixels it was saved with</text>
+
+          <text x="304" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">THE SAME LABEL AS SVG</text>
+          <rect x="304" y="28" width="288" height="180" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#sv)"/>
+          <text x="324" y="128" style="font-family:'Space Grotesk',sans-serif;font-size:46px;font-weight:600;fill:#1A1A2E">step</text>
+          <text x="324" y="180" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">redrawn at whatever size it lands</text>
+
+          <line x1="0" y1="240" x2="592" y2="240" stroke="#E7E9EF" stroke-width="1"/>
+
+          <rect x="0" y="266" width="288" height="180" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="20" y="296" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#DC2626">A picture of a diagram</text>
+          <text x="20" y="328" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">a fixed grid of pixels</text>
+          <text x="20" y="356" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">hundreds of kilobytes each</text>
+          <text x="20" y="384" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">labels blur when enlarged</text>
+          <text x="20" y="412" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">nothing in it is searchable</text>
+
+          <rect x="304" y="266" width="288" height="180" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="324" y="296" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">The diagram as SVG</text>
+          <text x="324" y="328" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">lines and text, drawn on demand</text>
+          <text x="324" y="356" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">a few kilobytes</text>
+          <text x="324" y="384" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">sharp at any zoom</text>
+          <text x="324" y="412" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">the labels are real text</text>
+
+          <rect x="0" y="476" width="592" height="76" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="504" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#4F46E5">Photographs are the other way round</text>
+          <text x="20" y="528" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">A face or a plate of food has no lines to describe, so it stays a picture. SVG is for</text>
+          <text x="20" y="546" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">what you drew: boxes, arrows, labels, charts.</text>
+
+          <text x="0" y="600" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">An inline SVG has to be declared in the manifest as an svg property, or the file fails validation,</text>
+          <text x="0" y="622" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">and it still needs alt text: aria-label on the svg, not a caption underneath.</text>
+          <text x="0" y="662" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Older readers may rasterise it anyway. It costs nothing when they do.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>A diagram is lines and labels, not photography. <span class="hl">Ship it as lines</span> and it stays sharp on a screen you will never own.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">ZOOM ONE TO 400 PERCENT</span>
+          <p>Put your next diagram in as inline SVG, then enlarge it on a phone and read the smallest label.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+      </div>
+    </section>
+
+    <section class="sheet bb plate">
+      <h2 class="sr">The stylesheet page: a book stylesheet is mostly restraint. It names the structure, sets one gap, keeps images inside the screen and starts chapters on a new page, and it leaves the type size, the face and the colours to the reader's device.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 31</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">The stylesheet</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a short book stylesheet worth keeping, setting relative type on the body, a bottom margin on paragraphs, a page break before every chapter heading and images capped at full width, beside the list of declarations to delete, which are fixed pixel type sizes, fixed widths, absolute positioning, colour used as the only signal and blanket important flags.">
+          <defs><filter id="ss" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">WORTH KEEPING</text>
+          <rect x="0" y="28" width="592" height="320" rx="11" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#ss)"/>
+          <text x="20" y="58" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">body   { font-size: 1em; line-height: 1.5 }</text>
+          <text x="20" y="82" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">relative, so the reader's size still means something</text>
+
+          <text x="20" y="122" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">p      { margin: 0 0 0.8em; text-indent: 0 }</text>
+          <text x="20" y="146" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">one gap, on one side, so nothing collapses into anything</text>
+
+          <text x="20" y="186" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">h1     { page-break-before: always }</text>
+          <text x="20" y="210" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">every chapter opens a page, without a single empty paragraph</text>
+
+          <text x="20" y="250" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">img    { max-width: 100%; height: auto }</text>
+          <text x="20" y="274" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">nothing sticks out past the edge of a narrow screen</text>
+
+          <text x="20" y="314" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">blockquote { margin-left: 1.5em }</text>
+          <text x="20" y="338" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">a quote reads as a quote at any size</text>
+
+          <text x="0" y="392" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">WORTH DELETING</text>
+          <rect x="0" y="404" width="288" height="196" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="20" y="434" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#DC2626">font-size: 11px</text>
+          <text x="20" y="464" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#DC2626">width: 640px</text>
+          <text x="20" y="494" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#DC2626">position: absolute</text>
+          <text x="20" y="524" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#DC2626">color: #C00 (as the only signal)</text>
+          <text x="20" y="554" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#DC2626">!important, everywhere</text>
+          <text x="20" y="584" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">each one fights the reader's device</text>
+
+          <rect x="304" y="404" width="288" height="196" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="324" y="434" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#4F46E5">The test for any rule</text>
+          <text x="324" y="466" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">Does it describe what this is,</text>
+          <text x="324" y="490" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">or what it should look like on</text>
+          <text x="324" y="514" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">one particular screen?</text>
+          <text x="324" y="552" style="font-family:'Inter',sans-serif;font-size:13px;fill:#4F46E5">Keep the first kind.</text>
+          <text x="324" y="576" style="font-family:'Inter',sans-serif;font-size:13px;fill:#4F46E5">Delete the second.</text>
+
+          <text x="0" y="648" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Most exports arrive with hundreds of rules and lean on a handful. Yours can be short enough</text>
+          <text x="0" y="670" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">to read in a minute, which is the only way you will ever notice something wrong in it.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>A book stylesheet is mostly restraint. <span class="hl">Name the structure, set one gap</span>, and leave the rest alone.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">DELETE THE FIXED SIZES</span>
+          <p>Open your CSS and remove every pixel font size and every fixed width, then read a chapter again.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+      </div>
+    </section>
+
+    <section class="sheet bb plate">
+      <h2 class="sr">A perfect B5 page: on a 176 by 250 millimetre page the margins leave a text block, and how wide that block is decides how many characters land on a line. Much past seventy and the eye loses its way back to the start of the next one.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 32</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">A perfect B5 page</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a B5 page with its text block marked, then the same paragraph set two ways. At a wide measure the eye has to hunt for the start of the next line. At a narrower one the return is automatic.">
+          <defs><filter id="b5" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
+
+          <rect x="0" y="16" width="196" height="278" rx="4" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#b5)"/>
+          <rect x="30" y="52" width="136" height="206" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="98" y="150" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12px;fill:#4F46E5">the text block</text>
+          <text x="98" y="172" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">everything the</text>
+          <text x="98" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">margins left you</text>
+          <text x="0" y="316" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">B5: 176 × 250 mm</text>
+
+          <text x="232" y="34" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">TOO WIDE A MEASURE</text>
+          <rect x="232" y="46" width="360" height="106" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#b5)"/>
+          <text x="248" y="74" style="font-family:Georgia,'Times New Roman',serif;font-size:10.5px;fill:#1A1A2E">The tide went out at dawn and took the boats with it, and the harbour lay</text>
+          <text x="248" y="94" style="font-family:Georgia,'Times New Roman',serif;font-size:10.5px;fill:#1A1A2E">open like a hand, and nobody came down to look until the light had gone</text>
+          <text x="248" y="114" style="font-family:Georgia,'Times New Roman',serif;font-size:10.5px;fill:#1A1A2E">and the boats were somewhere out past the point, turning slowly.</text>
+          <text x="248" y="140" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">long enough that the eye has to hunt for the next line</text>
+
+          <text x="232" y="190" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">A MEASURE THAT READS</text>
+          <rect x="232" y="202" width="360" height="126" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#b5)"/>
+          <text x="248" y="230" style="font-family:Georgia,'Times New Roman',serif;font-size:12.5px;fill:#1A1A2E">The tide went out at dawn and took the boats</text>
+          <text x="248" y="254" style="font-family:Georgia,'Times New Roman',serif;font-size:12.5px;fill:#1A1A2E">with it, and the harbour lay open like a hand,</text>
+          <text x="248" y="278" style="font-family:Georgia,'Times New Roman',serif;font-size:12.5px;fill:#1A1A2E">and nobody came down to look.</text>
+          <text x="248" y="312" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">short enough that the return is automatic</text>
+
+          <line x1="0" y1="366" x2="592" y2="366" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="398" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">THREE NUMBERS, IN THIS ORDER</text>
+
+          <rect x="0" y="414" width="186" height="150" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="93" y="452" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">1 · the margins</text>
+          <text x="93" y="484" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">gutter first, and it</text>
+          <text x="93" y="506" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">grows with the page</text>
+          <text x="93" y="528" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">count</text>
+
+          <rect x="203" y="414" width="186" height="150" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="296" y="452" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">2 · the type size</text>
+          <text x="296" y="484" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">until a full line lands</text>
+          <text x="296" y="506" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">in the sixties</text>
+
+          <rect x="406" y="414" width="186" height="150" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="499" y="452" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">3 · the leading</text>
+          <text x="499" y="484" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">wider lines need</text>
+          <text x="499" y="506" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">more space between</text>
+          <text x="499" y="528" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">them, not less</text>
+
+          <text x="0" y="614" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">This is print only. On a reflowing screen the reader sets all three, and a good print page</text>
+          <text x="0" y="636" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">is no defence against a bad one there.</text>
+          <text x="0" y="674" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Count them on the proof, not on the screen. The paper is the only honest test.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>Margins decide the block, the block decides the line. <span class="hl">Set the type size until a full line lands in the sixties</span>, then stop.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">COUNT THREE LINES</span>
+          <p>Print a page, count the characters in three full lines, and change the type size until they land in the sixties.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+      </div>
+    </section>
+
+    <section class="sheet bb plate">
+      <h2 class="sr">The cleanup pass page: an export from a word processor arrives wrapped in spans and classes that record how the text looked in that app. Delete everything that describes appearance and keep everything that describes what the text is.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 33</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">The cleanup pass</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a paragraph as a word processor exported it, wrapped in numbered classes, a span for every few words and inline font rules, and the same paragraph cleaned down to a paragraph tag with one emphasis inside it. Below, what to delete and what to keep, and the reason: markup should say what the text is, not how it looked in the app you left.">
+          <defs><filter id="cp" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">AS EXPORTED</text>
+          <rect x="0" y="28" width="592" height="150" rx="10" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1" filter="url(#cp)"/>
+          <text x="18" y="56" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">&lt;p class="c12 MsoNormal" style="font-size:11pt;line-height:150%"&gt;</text>
+          <text x="18" y="80" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">  &lt;span class="c3"&gt;The tide &lt;/span&gt;&lt;span class="c3"&gt;went &lt;/span&gt;</text>
+          <text x="18" y="104" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">  &lt;span class="c7 c3"&gt;out&lt;/span&gt;&lt;span class="c3"&gt; at dawn.&lt;/span&gt;</text>
+          <text x="18" y="128" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">&lt;/p&gt;&lt;p class="c12"&gt;&lt;span&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;</text>
+          <text x="18" y="160" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">four spans for one sentence, and an empty paragraph doing the spacing</text>
+
+          <text x="0" y="212" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">AFTER THE PASS</text>
+          <rect x="0" y="224" width="592" height="96" rx="10" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1.5" filter="url(#cp)"/>
+          <text x="18" y="256" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">&lt;p&gt;The tide went &lt;em&gt;out&lt;/em&gt; at dawn.&lt;/p&gt;</text>
+          <text x="18" y="296" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">the emphasis survived, because it meant something. Nothing else did.</text>
+
+          <line x1="0" y1="352" x2="592" y2="352" stroke="#E7E9EF" stroke-width="1"/>
+
+          <rect x="0" y="380" width="288" height="220" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="20" y="410" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#DC2626">Delete</text>
+          <text x="20" y="442" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">spans that only carry a font</text>
+          <text x="20" y="472" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">numbered classes: c3, c12</text>
+          <text x="20" y="502" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">inline size, colour, spacing</text>
+          <text x="20" y="532" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">empty paragraphs</text>
+          <text x="20" y="562" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">anything named Mso</text>
+
+          <rect x="304" y="380" width="288" height="220" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="324" y="410" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">Keep</text>
+          <text x="324" y="442" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">headings, in their levels</text>
+          <text x="324" y="472" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">em and strong</text>
+          <text x="324" y="502" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">lists, quotes, tables</text>
+          <text x="324" y="532" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">links and their targets</text>
+          <text x="324" y="562" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">images and their alt text</text>
+
+          <text x="0" y="644" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Find and replace does most of it. A converter's cleanup option does the rest.</text>
+          <text x="0" y="668" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Either way, read one chapter of the markup afterwards: that is the part nobody does.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p><span class="hl">Markup should say what the text is</span>, never how it looked in the app you left. If a tag survives that test, keep it.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">SEARCH FOR class=</span>
+          <p>Open the exported XHTML, search for class=, and delete every span that only carries a font.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
+      </div>
+    </section>
   </main>
   <script src="../../engine/sheet-tools.js"></script>
 </body>

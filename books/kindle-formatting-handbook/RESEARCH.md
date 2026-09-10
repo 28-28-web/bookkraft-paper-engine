@@ -33,8 +33,8 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 16 | Phase 2 | MEDIUM | Inside an EPUB | ইপাব (EPUB) আর্কিটেকচার: জিপ ফাইলের ভেতরে আসলে কী থাকে? | epub file structure explained | "epub file structure explained" | 0–10/মাস (US) — GKP |
 | 17 | Phase 2 | HIGH | The NCX file | নেভিগেশনাল ডকস: এনসিএক্স (NCX) টেবিল অফ কন্টেন্টস কী? | kindle table of contents ncx file | "kindle table of contents ncx file" | 0–10/মাস (US) — GKP |
 | 18 | Phase 2 | MEDIUM | HTML TOC vs logical TOC | এইচটিএমএল টিওসি (HTML TOC) বনাম লজিক্যাল টিওসি | difference html toc and ncx toc | "difference html toc and ncx toc" | 0–10/মাস (US) — GKP |
-| 19 | Phase 2 | MEDIUM | Media queries for readers | মিডিয়া কোয়েরি ব্যবহার করে সিএসএস রেসপন্সিভ লেআউট | css media queries kindle epub devices | "css media queries kindle epub devices" | 0–10/মাস (US) — GKP |
-| 20 | Phase 2 | MEDIUM | SVG diagrams, not pictures | এআই-জেনারেটেড SVG ডায়াগ্রাম: কেন এটি ছবির চেয়ে সেরা? | ai svg diagram code generator | "ai svg diagram code generator" | 0–10/মাস (US) — GKP |
+| 19 | Phase 2 | MEDIUM | Media queries | মিডিয়া কোয়েরি ব্যবহার করে সিএসএস রেসপন্সিভ লেআউট | css media queries kindle epub devices | "css media queries kindle epub devices" | 0–10/মাস (US) — GKP |
+| 20 | Phase 2 | MEDIUM | Diagrams as SVG | এআই-জেনারেটেড SVG ডায়াগ্রাম: কেন এটি ছবির চেয়ে সেরা? | ai svg diagram code generator | "ai svg diagram code generator" | 0–10/মাস (US) — GKP |
 | 21 | Phase 2 | HIGH | EPUBCheck | ইপাব চেক (EPUBCheck) ভ্যালিডেশন: ১টি লাল এররও থাকা চলবে না | epubcheck online validator tutorial | "epubcheck online validator tutorial" |  |
 | 22 | Phase 2 | MEDIUM | The OPF metadata | কনটেন্ট ওপিএফ (OPF) মেটাডেটা এডিটিংয়ের ম্যাজিক | modify opf metadata file epub | "modify opf metadata file epub" | 0–10/মাস (US) — GKP |
 | 23 | Phase 2 | HIGH | Reflowable or fixed | কিন্ডল রিফলোয়েবল লেআউট বনাম ফিক্সড লেআউট: কোনটি ব্যবহার করবেন? | kindle reflowable vs fixed layout | "kindle reflowable vs fixed layout" |  |
@@ -42,14 +42,14 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 25 | Phase 2 | MEDIUM | Collapsing margins | সিএসএস মার্জিন কোলাপ্সিং: প্যারাগ্রাফ স্পেসিংয়ের বাগ ফিক্স | css margin collapsing epub fix | "css margin collapsing epub fix" | 0–10/মাস (US) — GKP |
 | 26 | Phase 2 | HIGH | Font licences | এমবেডেড ফন্ট লাইসেন্সিং: কিন্ডল ই-বুকে ফন্ট এমবেড করার নিয়ম | how to embed fonts in epub legally | "how to embed fonts in epub legally" |  |
 | 27 | Phase 2 | HIGH | Missing images | রিমোট ইমেজ লিঙ্কিং বনাম লোকাল সোর্সিং: ইপাব স্ট্যান্ডার্ড | images not showing in epub solution | "images not showing in epub solution" |  |
-| 28 | Phase 2 | MEDIUM | The BookKraft stylesheet | বুকক্রাফট অটোমেটেড সিএসএস স্টাইলশিট কাস্টমাইজেশন | bookkraftai css stylesheet kdp | "bookkraftai css stylesheet kdp" | 0–10/মাস (US) — GKP |
+| 28 | Phase 2 | MEDIUM | The stylesheet | বুকক্রাফট অটোমেটেড সিএসএস স্টাইলশিট কাস্টমাইজেশন | bookkraftai css stylesheet kdp | "bookkraftai css stylesheet kdp" | 0–10/মাস (US) — GKP |
 | 29 | Phase 2 | MEDIUM | The cover image | কভার ইমেজ ইনডেক্সিং: কভার ডিক্লেয়ার করার সঠিক এক্সএমএল ট্যাগ | kdp cover image xml entry epub | "kdp cover image xml entry epub" | 0–10/মাস (US) — GKP |
 | 30 | Phase 2 | HIGH | Kindle Previewer | কিন্ডল প্রিভিউয়ার টুলের সাহায্যে রিয়েল-实时 টেস্টিং | kindle previewer desktop tool guide | "kindle previewer desktop tool guide" |  |
 | 31 | Phase 2 | MEDIUM | Splitting chapters into files | সেকশন ভাগ করা: চ্যাপ্টার স্প্লিটিং এবং রিডার লোডিং টাইম | epub chapter splitting guidelines file size | "epub chapter splitting guidelines file size" | 0–10/মাস (US) — GKP |
 | 32 | Phase 2 | HIGH | Special characters | স্পেশাল ক্যারেক্টার ও ইউনিকোড এরর সমাধান করার কৌশল | utf-8 encoding epub kindle errors | "utf-8 encoding epub kindle errors" |  |
 | 33 | Phase 2 | MEDIUM | Reader settings | কিন্ডল রিডিং সেটিংস: ইউজার ফ্রন্ট-এন্ড কাস্টমাইজেশন বুঝতে পারা | kindle e-reader font settings user view | "kindle e-reader font settings user view" | 0–10/মাস (US) — GKP |
 | 34 | Phase 2 | MEDIUM | A perfect B5 page | বুকক্রাফট পেপার ইঞ্জিন দিয়ে B5 নিখুঁত পেজ লেআউট তৈরি | b5 book formatting css print | "b5 book formatting css print" | 0–10/মাস (US) — GKP |
-| 35 | Phase 2 | MEDIUM | The EPUB cleanup script | ইপাব ক্লিনআপ স্ক্রিপ্ট: ফালতু ট্যাগ এক ক্লিকে মুছে ফেলুন | remove span and class tags epub python | "remove span and class tags epub python" | 0–10/মাস (US) — GKP |
+| 35 | Phase 2 | MEDIUM | The cleanup pass | ইপাব ক্লিনআপ স্ক্রিপ্ট: ফালতু ট্যাগ এক ক্লিকে মুছে ফেলুন | remove span and class tags epub python | "remove span and class tags epub python" | 0–10/মাস (US) — GKP |
 | 36 | Phase 3 | MEDIUM | The thumbnail test | বুক কাভার থাম্বনেইল টেস্ট: মোবাইল স্ক্রিনে কি লেখা পড়া যায়? | kdp book cover thumbnail check | "kdp book cover thumbnail check" | 0–10/মাস (US) — GKP |
 | 37 | Phase 3 | HIGH | Cover geometry | কেডিপি কাভার সাইজ ক্যালকুলেটর ব্যবহার করার নিয়ম | kdp cover size calculator templates | "kdp cover size calculator templates" |  |
 | 38 | Phase 3 | HIGH | Spine thickness maths | স্পাইন থিকনেস ম্যাথমেটিক্স: পেইজ কাউন্ট ও কাগজের ধরণ নির্ধারণ | kdp spine width math calculation | "kdp spine width math calculation" |  |

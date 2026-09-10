@@ -212,23 +212,23 @@ EPUB & Kindle · diagram
 - **Keyword:** difference html toc and ncx toc
 - **Audio:** BOOKKRAFTAI.COM/B18
 
-#### Media queries for readers
+#### Media queries
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (one layout across phone, tablet and Kindle E Ink)
-- **Social:** <one-line hook>
+- **Social:** A media query sees the screen width. It never sees the size the reader picked.
 - **Keyword:** css media queries kindle epub devices
 - **Audio:** BOOKKRAFTAI.COM/B19
 
-#### SVG diagrams, not pictures
+#### Diagrams as SVG
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (code to image: the same diagram rendered at three scales)
-- **Social:** <one-line hook>
+- **Social:** A diagram is lines and labels, not photography. Ship it as lines and it stays sharp.
 - **Keyword:** ai svg diagram code generator
 - **Audio:** BOOKKRAFTAI.COM/B20
 
@@ -302,13 +302,13 @@ EPUB & Kindle · diagram
 - **Keyword:** images not showing in epub solution
 - **Audio:** BOOKKRAFTAI.COM/B27
 
-#### The BookKraft stylesheet
+#### The stylesheet
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (clean against minified CSS, as the reader renders it)
-- **Social:** <one-line hook>
+- **Social:** A book stylesheet is mostly restraint: name the structure, set one gap, stop.
 - **Keyword:** bookkraftai css stylesheet kdp
 - **Audio:** BOOKKRAFTAI.COM/B28
 
@@ -368,17 +368,17 @@ EPUB & Kindle · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the B5 grid: margins, footer, diagram band)
-- **Social:** <one-line hook>
+- **Social:** Margins decide the text block. The block decides how many characters land on a line.
 - **Keyword:** b5 book formatting css print
 - **Audio:** BOOKKRAFTAI.COM/B34
 
-#### The EPUB cleanup script
+#### The cleanup pass
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (regex search and replace, tags falling out of the markup)
-- **Social:** <one-line hook>
+- **Social:** Four spans for one sentence is what an export looks like. None of them mean anything.
 - **Keyword:** remove span and class tags epub python
 - **Audio:** BOOKKRAFTAI.COM/B35
 
