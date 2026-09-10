@@ -396,29 +396,12 @@ function buildEdition(editionName) {
       const id = `b${pad2(nth)}-${page.slug}`.slice(0, 60);
       const href = `text/${id}.xhtml`;
 
-      /* --- the band, and the alt text that is not optional --- */
+      /* --- the page, drawing by drawing and line by line ---------------
+         In printed order, because a steps page means nothing shuffled: the
+         caption under drawing two explains drawing two. A photo band is still
+         its own thing, above the words. */
       let band = '';
-      if (page.band === 'diagram') {
-        const alt = page.svgAlt || page.srSummary;
-        if (!alt)
-          die(`"${title}" has a diagram with no alt text.\n` +
-              `Add aria-label="Diagram: ..." to its <svg> (or an <h2 class="sr"> summary to the page).\n` +
-              `Every image in the EPUB needs one — stores check, and readers need it.`);
-        if (svgMode === 'png') {
-          const pngName = `${id}.png`;
-          rasterJobs.push({ svg: page.svg, out: `OEBPS/images/${pngName}`, title });
-          /* declared now, drawn later: the manifest is written before the
-             browser runs, and an undeclared resource is an epubcheck error. */
-          manifest.push({ id: `img-${id}`, href: `images/${pngName}`, type: 'image/png' });
-          band = `<figure class="band">
-    <img src="../images/${pngName}" alt="${escAttr(alt)}"/>
-  </figure>`;
-        } else {
-          band = `<figure class="band">
-    ${svgForEpub(page.svg, alt, id)}
-  </figure>`;
-        }
-      } else if (page.band === 'photo') {
+      if (page.band === 'photo') {
         if (!page.photoAlt)
           die(`"${title}" has a photo with no alt="". Every image in the EPUB needs alt text.`);
         const abs = path.resolve(dir, page.photoSrc);
@@ -427,16 +410,40 @@ function buildEdition(editionName) {
         band = `<figure class="band">
     <img src="${src}" alt="${escAttr(page.photoAlt)}"/>
   </figure>`;
-      } else {
+      } else if (page.band === 'none') {
         warn.push(`"${title}" has no diagram and no photo.`);
       }
 
-      const paras = page.paras.length
-        ? page.paras.map((par) => {
-            const cls = /class="close"/.test(par.attrs) ? ' class="close"' : '';
-            return `    <p${cls}>${toXhtml(par.html)}</p>`;
-          }).join('\n')
-        : '';
+      let nDiagram = 0;
+      const paras = page.body.map((item) => {
+        if (item.kind === 'text') {
+          const cls = /class="close"/.test(item.attrs) ? ' class="close"' : '';
+          return `    <p${cls}>${toXhtml(item.html)}</p>`;
+        }
+        nDiagram += 1;
+        /* The page summary can stand in for the first drawing's alt text, the
+           way it always has. A second or third drawing has to carry its own:
+           there is one summary and it cannot describe three pictures. */
+        const alt = item.alt || (nDiagram === 1 ? page.srSummary : null);
+        if (!alt)
+          die(`"${title}" has a diagram with no alt text (drawing ${nDiagram} on that page).\n` +
+              `Add aria-label="Diagram: ..." to its <svg> (or an <h2 class="sr"> summary to the page).\n` +
+              `Every image in the EPUB needs one — stores check, and readers need it.`);
+        const suffix = nDiagram === 1 ? '' : `-${nDiagram}`;
+        if (svgMode === 'png') {
+          const pngName = `${id}${suffix}.png`;
+          rasterJobs.push({ svg: item.svg, out: `OEBPS/images/${pngName}`, title });
+          /* declared now, drawn later: the manifest is written before the
+             browser runs, and an undeclared resource is an epubcheck error. */
+          manifest.push({ id: `img-${id}${suffix}`, href: `images/${pngName}`, type: 'image/png' });
+          return `    <figure class="band">
+    <img src="../images/${pngName}" alt="${escAttr(alt)}"/>
+  </figure>`;
+        }
+        return `    <figure class="band">
+    ${svgForEpub(item.svg, alt, `${id}${suffix}`)}
+  </figure>`;
+      }).join('\n');
 
       const body = `<section class="block" epub:type="chapter" role="doc-chapter" id="${id}">
   ${page.pill ? `<p class="kicker">${esc(page.pill)}</p>` : ''}

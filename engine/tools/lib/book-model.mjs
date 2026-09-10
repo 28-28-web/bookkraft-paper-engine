@@ -18,7 +18,18 @@ export const die = (msg) => { console.error('\n' + msg + '\n'); process.exit(1);
 export const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const escAttr = (s) => esc(s).replace(/"/g, '&quot;');
-export const stripTags = (s) => String(s ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+/* Plain text out of a slice of the interior. Entities are decoded, because
+   every caller treats the result as text: it gets escaped again on the way
+   into the EPUB, or written straight into a CSV. Leaving them encoded is how
+   a pill reading "EPUB & Kindle" reached the EPUB as "EPUB &amp; Kindle". */
+const ENTITY = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+export const decodeEntities = (s) => String(s ?? '')
+  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+  /* &amp; last, so "&amp;lt;" survives as the text "&lt;" and not as "<" */
+  .replace(/&(lt|gt|quot|apos|nbsp);/g, (_, n) => ENTITY[n])
+  .replace(/&amp;/g, '&');
+export const stripTags = (s) => decodeEntities(String(s ?? '').replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim();
 export const pad2 = (n) => String(n).padStart(2, '0');
 
 /** A title turned into a filename-safe slug: "The bloom" -> "the-bloom".
@@ -161,11 +172,26 @@ export function resolveOrder(book, pool, editionName, interiorPath, { quiet = fa
 /* ------------------------------------------------ what a page is made of
    Pull the printed parts back out of a page's HTML, so a tool that is not
    building a B5 sheet (EPUB, a caption list, an image export) does not have to
-   re-parse the markup itself. */
+   re-parse the markup itself.
+
+   `body` is the page read top to bottom: every drawing and every line of prose
+   in the order they are printed. That matters because only the DEFAULT page
+   shape keeps its words in one <div class="explain">. The other shapes spread
+   them around the picture instead:
+
+     roomy         .explain, three paragraphs and a closer
+     roomy steps   .lede, then one .cap under each of three drawings
+     roomy figure  .lede, one drawing, .closer
+     roomy plate   one drawing, .takeaway
+
+   Reading only .explain, which is what this did until now, meant a steps or
+   figure page reached the EPUB as a picture and an action box with nothing
+   between them, and only the first of a steps page's three drawings at that.
+   `paras` and `svg` are still here, and still mean what they meant, so the
+   caption and image exports did not have to change. */
 export function readPage(chunk, title) {
   const grab = (re) => { const m = chunk.match(re); return m ? m[1] : null; };
 
-  const svgM = chunk.match(/<svg[\s\S]*?<\/svg>/);
   const imgM = chunk.match(/<figure class="photo">[\s\S]*?<img\s([^>]*)>/);
   const imgAttrs = imgM ? imgM[1] : null;
   const attr = (src, name) => {
@@ -176,8 +202,40 @@ export function readPage(chunk, title) {
 
   const explainHtml = grab(/<div class="explain">([\s\S]*?)<\/div>\s*<div class="ask">/)
     ?? grab(/<div class="explain">([\s\S]*?)<\/div>\s*<div class="foot">/);
-  const paras = [...(explainHtml || '').matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)]
-    .map((m) => ({ attrs: m[1], html: m[2].trim(), text: stripTags(m[2]) }));
+
+  const textItem = (attrs, html) => ({
+    kind: 'text', attrs: attrs || '', html: html.trim(), text: stripTags(html),
+  });
+  const svgItem = (svg) => ({
+    kind: 'diagram', svg, alt: (svg.match(/aria-label="([^"]*)"/) || [])[1] || null,
+  });
+
+  /* Everything above the action box is the page's body. Stopping there keeps
+     the ask's own <p> out of the prose, on every shape: the plate page puts
+     its ask inside .base, but still after the words. */
+  const above = chunk.split(/<div class="ask">/)[0];
+
+  let body;
+  if (explainHtml !== null) {
+    /* The default shape: one drawing, then the explainer. */
+    body = [
+      ...[...above.matchAll(/<svg[\s\S]*?<\/svg>/g)].map((m) => svgItem(m[0])),
+      ...[...explainHtml.matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)].map((m) => textItem(m[1], m[2])),
+    ];
+  } else {
+    /* Every other shape, in printed order. A .closer or a .takeaway is the
+       page's last word, so it carries class="close" through, the same as the
+       default shape's closing paragraph. */
+    const token = /<svg[\s\S]*?<\/svg>|<p class="(lede|cap)"[^>]*>([\s\S]*?)<\/p>|<p class="closer"[^>]*>([\s\S]*?)<\/p>|<div class="takeaway">\s*<p[^>]*>([\s\S]*?)<\/p>/g;
+    body = [...above.matchAll(token)].map((m) => {
+      if (m[0].startsWith('<svg')) return svgItem(m[0]);
+      if (m[2] !== undefined) return textItem('', m[2]);
+      return textItem(' class="close"', m[3] !== undefined ? m[3] : m[4]);
+    });
+  }
+
+  const paras = body.filter((b) => b.kind === 'text');
+  const svgM = body.find((b) => b.kind === 'diagram');
 
   return {
     title,
@@ -187,8 +245,10 @@ export function readPage(chunk, title) {
     /* the screen-reader summary the engine puts at the top of every page */
     srSummary: stripTags(grab(/<h2 class="sr">([\s\S]*?)<\/h2>/)),
     band: svgM ? 'diagram' : imgM ? 'photo' : 'none',
-    svg: svgM ? svgM[0] : null,
-    svgAlt: svgM ? ((svgM[0].match(/aria-label="([^"]*)"/) || [])[1] || null) : null,
+    svg: svgM ? svgM.svg : null,
+    svgAlt: svgM ? svgM.alt : null,
+    /* the whole page, drawings and prose, in printed order */
+    body,
     photoSrc: attr(imgAttrs, 'src'),
     photoAlt: attr(imgAttrs, 'alt'),
     paras,
