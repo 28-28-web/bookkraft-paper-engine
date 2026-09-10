@@ -242,13 +242,13 @@ EPUB & Kindle · diagram
 - **Keyword:** epubcheck online validator tutorial
 - **Audio:** BOOKKRAFTAI.COM/B21
 
-#### Editing the OPF metadata
+#### The OPF metadata
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (book id and spine hierarchy inside the OPF)
-- **Social:** <one-line hook>
+- **Social:** The shop's form fills your listing. This file fills the reader's library.
 - **Keyword:** modify opf metadata file epub
 - **Audio:** BOOKKRAFTAI.COM/B22
 
@@ -268,7 +268,7 @@ EPUB & Kindle · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (colour against greyscale, the same page on E Ink)
-- **Social:** <one-line hook>
+- **Social:** If colour is the only difference, an E Ink screen loses the difference.
 - **Keyword:** color contrast rules for e-ink kindle
 - **Audio:** BOOKKRAFTAI.COM/B24
 
@@ -278,7 +278,7 @@ EPUB & Kindle · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (margin collapsing, two margins becoming one)
-- **Social:** <one-line hook>
+- **Social:** 24px below and 16px above does not make 40. It makes 24. Margins merge.
 - **Keyword:** css margin collapsing epub fix
 - **Audio:** BOOKKRAFTAI.COM/B25
 
@@ -312,13 +312,13 @@ EPUB & Kindle · diagram
 - **Keyword:** bookkraftai css stylesheet kdp
 - **Audio:** BOOKKRAFTAI.COM/B28
 
-#### Declaring the cover image
+#### The cover image
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (where the cover meta item sits in the OPF)
-- **Social:** <one-line hook>
+- **Social:** A cover sitting in the folder is not a cover. The manifest has to point at it.
 - **Keyword:** kdp cover image xml entry epub
 - **Audio:** BOOKKRAFTAI.COM/B29
 
@@ -352,13 +352,13 @@ EPUB & Kindle · diagram
 - **Keyword:** utf-8 encoding epub kindle errors
 - **Audio:** BOOKKRAFTAI.COM/B32
 
-#### What the reader can change
+#### Reader settings
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (what a reader's font-size change does to a reflowable page)
-- **Social:** <one-line hook>
+- **Social:** They set the size, the face and the theme. You set everything that matters.
 - **Keyword:** kindle e-reader font settings user view
 - **Audio:** BOOKKRAFTAI.COM/B33
 
