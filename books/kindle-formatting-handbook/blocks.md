@@ -620,7 +620,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the W-8BEN form, step by step, for an author outside the US)
-- **Social:** <one-line hook>
+- **Social:** The tax interview comes before the first sale. Skipped, it costs you the highest rate.
 - **Keyword:** kdp tax interview setup bangladesh
 - **Audio:** BOOKKRAFTAI.COM/B58
 
@@ -664,13 +664,13 @@ Publishing settings · diagram
 - **Keyword:** psychological pricing end in 99 cents
 - **Audio:** BOOKKRAFTAI.COM/B62
 
-#### Setting up a pre-order
+#### A pre-order
 Publishing settings · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (launch timeline: manuscript deadline against release date)
-- **Social:** <one-line hook>
+- **Social:** The date that binds you is the file deadline, not the release you announced.
 - **Keyword:** how to set up kindle ebook preorder
 - **Audio:** BOOKKRAFTAI.COM/B63
 
@@ -684,13 +684,13 @@ Publishing settings · diagram
 - **Keyword:** link kindle ebook and paperback kdp
 - **Audio:** BOOKKRAFTAI.COM/B64
 
-#### What printing costs you
+#### What printing costs
 Publishing settings · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (money flow: customer pays, print cost comes out, the rest is yours)
-- **Social:** <one-line hook>
+- **Social:** Royalty is a share of what is left after printing. Page count is the lever you control.
 - **Keyword:** kdp print cost calculator per book
 - **Audio:** BOOKKRAFTAI.COM/B65
 
@@ -898,13 +898,13 @@ Advanced formatting · diagram
 - **Keyword:** kdp drm vs no drm ebook
 - **Audio:** BOOKKRAFTAI.COM/B85
 
-#### Updating a published book
+#### Updating a book
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (an update uploaded, and what existing customers get)
-- **Social:** <one-line hook>
+- **Social:** You can replace the file. You cannot replace the copy already on somebody's shelf.
 - **Keyword:** update published kindle book file
 - **Audio:** BOOKKRAFTAI.COM/B86
 
@@ -948,13 +948,13 @@ Advanced formatting · diagram
 - **Keyword:** kdp trim size formatting guide
 - **Audio:** BOOKKRAFTAI.COM/B90
 
-#### Page numbers vs locations
+#### Pages and locations
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (static page numbers against dynamic locations)
-- **Social:** <one-line hook>
+- **Social:** A location is a position in your file. Only a paper edition has a page 112.
 - **Keyword:** print page numbers vs ebook location
 - **Audio:** BOOKKRAFTAI.COM/B91
 

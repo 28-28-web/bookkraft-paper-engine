@@ -77,9 +77,9 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 60 | Phase 5 | HIGH | Expanded distribution | রিসেলার ও ডিস্ট্রিবিউটর সেটিংস: এক্সপ্যান্ডেড ডিস্ট্রিবিউশন অন করার নিয়ম | kdp expanded distribution pros and cons | "kdp expanded distribution pros and cons" |  |
 | 61 | Phase 5 | HIGH | Pricing: 8.99 or 9.99 | প্রাইসিং স্ট্র্যাটেজি: ৮.৯৯ বনাম ৯.৯৯ ডলার—কোনটিতে বেশি প্রফিট? | kdp book pricing strategy 2026 | "kdp book pricing strategy 2026" |  |
 | 62 | Phase 5 | HIGH | The 99-cent ending | প্রাইস এন্ডিং ট্রিক: মার্কেটপ্লেসে ৯৯ সেন্টে প্রাইসিং রাউন্ড করবেন? | psychological pricing end in 99 cents | "psychological pricing end in 99 cents" |  |
-| 63 | Phase 5 | MEDIUM | Setting up a pre-order | কিন্ডল প্রি-অর্ডার সেটআপ: লঞ্চের আগে হাইপ তৈরির গাইডলাইন | how to set up kindle ebook preorder | "how to set up kindle ebook preorder" | 0–10/মাস (US) — GKP |
+| 63 | Phase 5 | MEDIUM | A pre-order | কিন্ডল প্রি-অর্ডার সেটআপ: লঞ্চের আগে হাইপ তৈরির গাইডলাইন | how to set up kindle ebook preorder | "how to set up kindle ebook preorder" | 0–10/মাস (US) — GKP |
 | 64 | Phase 5 | HIGH | Linking the editions | বुक লিঙ্কিং সিক্রেট: পেপারব্যাক ও ই-বুক স্বয়ংক্রিয়ভাবে লিঙ্ক করুন | link kindle ebook and paperback kdp | "link kindle ebook and paperback kdp" |  |
-| 65 | Phase 5 | MEDIUM | What printing costs you | প্রিন্টিং কস্ট ক্যালকুলেশন: আপনার লাভ কত দাঁড়াবে? | kdp print cost calculator per book | "kdp print cost calculator per book" | 0–10/মাস (US) — GKP |
+| 65 | Phase 5 | MEDIUM | What printing costs | প্রিন্টিং কস্ট ক্যালকুলেশন: আপনার লাভ কত দাঁড়াবে? | kdp print cost calculator per book | "kdp print cost calculator per book" | 0–10/মাস (US) — GKP |
 | 66 | Phase 6 | HIGH | Screen readers | স্ক্রিন রিডার এক্সেসিবিলিটি: দৃষ্টি প্রতিবন্ধী পাঠকদের জন্য ইপাব প্রস্তুত করুন | epub accessibility screen reader kindle | "epub accessibility screen reader kindle" |  |
 | 67 | Phase 6 | HIGH | The Accessibility Act | ইউরোপে বই বিক্রি করতে চান? ২০২৫-এর নতুন আইন যা সবার জানা দরকার | eu accessibility act ebook compliance | "eu accessibility act ebook compliance" |  |
 | 68 | Phase 6 | MEDIUM | Right-to-left books | ডানদিক থেকে বামে: আরবি ও হিব্রু ভাষার বই ফরম্যাটিং জটিলতা | rtl epub formatting arabic hebrew | "rtl epub formatting arabic hebrew" | 0–10/মাস (US) — GKP |
@@ -100,12 +100,12 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 83 | Phase 6 | MEDIUM | Ingredient tables | রেসিপি বই ফরম্যাটিং: ইনগ্রেডিয়েন্ট টেবিল যেন ভেঙে না যায় | cookbook epub formatting ingredients table | "cookbook epub formatting ingredients table" | 0–10/মাস (US) — GKP |
 | 84 | Phase 6 | MEDIUM | Interactive workbooks | ইন্টারঅ্যাক্টিভ ওয়ার্কবুক: পাঠক নিজেই ইপাবে লিখে রাখতে পারবে | interactive epub workbook fields | "interactive epub workbook fields" | 0–10/মাস (US) — GKP |
 | 85 | Phase 6 | HIGH | DRM: on or off | ডিআরএম চালু রাখবেন নাকি বন্ধ? কেডিপি-র দুই অপশনের পার্থক্য | kdp drm vs no drm ebook | "kdp drm vs no drm ebook" |  |
-| 86 | Phase 6 | MEDIUM | Updating a published book | পাবলিশ হওয়া বই আপডেট করবেন কীভাবে? পুরনো কাস্টমারদের কী হবে? | update published kindle book file | "update published kindle book file" | 0–10/মাস (US) — GKP |
+| 86 | Phase 6 | MEDIUM | Updating a book | পাবলিশ হওয়া বই আপডেট করবেন কীভাবে? পুরনো কাস্টমারদের কী হবে? | update published kindle book file | "update published kindle book file" | 0–10/মাস (US) — GKP |
 | 87 | Phase 6 | HIGH | A heavy EPUB file | বড় ম্যানুস্ক্রিপ্ট ধীরে লোড হচ্ছে? ফাইল সাইজ অপ্টিমাইজেশনের কৌশল | epub file size optimization large book | "epub file size optimization large book" |  |
 | 88 | Phase 6 | MEDIUM | ONIX metadata | ONIX মেটাডেটা: বড় ডিস্ট্রিবিউটরদের কাছে বই পাঠানোর ভাষা | onix metadata ebook explained | "onix metadata ebook explained" | 0–10/মাস (US) — GKP |
 | 89 | Phase 6 | MEDIUM | One ISBN per format | ১টা আইএসবিএন = ১টা ফরম্যাট: নিয়মটা যেভাবে ভুল বোঝা হয় | isbn per format ebook print rules | "isbn per format ebook print rules" | 0–10/মাস (US) — GKP |
 | 90 | Phase 6 | HIGH | Choosing a trim size | প্রিন্ট বইয়ের ট্রিম সাইজ বাছাই: কোনটা আপনার নিশের জন্য সেরা? | kdp trim size formatting guide | "kdp trim size formatting guide" |  |
-| 91 | Phase 6 | MEDIUM | Page numbers vs locations | প্রিন্ট পেজ নম্বর বনাম ই-বুক লোকেশন: রিডার কেন বিভ্রান্ত হয় | print page numbers vs ebook location | "print page numbers vs ebook location" | 0–10/মাস (US) — GKP |
+| 91 | Phase 6 | MEDIUM | Pages and locations | প্রিন্ট পেজ নম্বর বনাম ই-বুক লোকেশন: রিডার কেন বিভ্রান্ত হয় | print page numbers vs ebook location | "print page numbers vs ebook location" | 0–10/মাস (US) — GKP |
 | 92 | Phase 6 | HIGH | Front matter | জনরা অনুযায়ী ফ্রন্ট/ব্যাক-ম্যাটার টেমপ্লেট: ফিকশন বনাম নন-ফিকশন | front matter template ebook genre | "front matter template ebook genre" |  |
 | 93 | Phase 6 | MEDIUM | Names and spelling consistency | নাম ও বানান ধারাবাহিকতা: ম্যানুস্ক্রিপ্টে চুপচাপ ঢুকে পড়া ভুল ধরুন | manuscript consistency checker names | "manuscript consistency checker names" | 0–10/মাস (US) — GKP |
 | 94 | Phase 6 | MEDIUM | Formatting a whole series | সিরিজের সবগুলো বই একই স্টাইলে: ব্যাচ-ফরম্যাটিং কৌশল | format book series consistent style | "format book series consistent style" | 0–10/মাস (US) — GKP |
@@ -238,3 +238,9 @@ Bengali title is kept beside each one so nothing is lost in the move.
   **Multi-level contents**-এ আছে; ৩১ ইতিমধ্যে **A heavy EPUB file**-এ পড়ানো হয়েছে
   (chapter-per-file)। জোর করে নতুন কোণ খোঁজা হবে না — জায়গা দুটো RESEARCH.md-এর
   পরবর্তী priority ব্লক দিয়ে ভরা হয়েছে।
+- **89. One ISBN per format** — বাদ (স্কিপ)। ব্লক ২৯ **The ISBN already used** ইতিমধ্যেই
+  নিয়মটা পড়ায় এবং action-এ বলে দেয়: প্রতিটি প্রিন্ট ফরম্যাটে আলাদা ISBN, Kindle সংস্করণ
+  চলে ASIN-এ। আলাদা পেজ লিখলে সেটা একই কথার পুনরাবৃত্তি হতো।
+- **77. Tables that break on mobile** — ব্লক ১৪ **Smart table design**-এর সঙ্গে প্রায় এক
+  (ফোনে পাঁচ কলাম, কেটে দুই-তিন কলাম করা)। লেখার আগে সিদ্ধান্ত দরকার: বাদ, নাকি নতুন কোণ
+  (যেমন EPUB-এ টেবিল বনাম লিস্ট, বা টেবিলের বদলে ছবি দেওয়ার ফাঁদ)।

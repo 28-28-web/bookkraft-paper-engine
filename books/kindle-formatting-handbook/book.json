@@ -115,7 +115,10 @@
         "The KDP dashboard",
         "The 99-cent ending",
         "Linking the editions",
-        "The launch previewer"
+        "The launch previewer",
+        "Tax and bank setup",
+        "A pre-order",
+        "What printing costs"
       ]
     },
     {
@@ -143,7 +146,9 @@
         "Choosing a trim size",
         "Front matter",
         "Comics and manga",
-        "Google Docs"
+        "Google Docs",
+        "Updating a book",
+        "Pages and locations"
       ]
     }
   ],
@@ -211,9 +216,9 @@
       "Expanded distribution",
       "Pricing: 8.99 or 9.99",
       "The 99-cent ending",
-      "Setting up a pre-order",
+      "A pre-order",
       "Linking the editions",
-      "What printing costs you",
+      "What printing costs",
       "Screen readers",
       "The Accessibility Act",
       "Right-to-left books",
@@ -234,12 +239,12 @@
       "Ingredient tables",
       "Interactive workbooks",
       "DRM: on or off",
-      "Updating a published book",
+      "Updating a book",
       "A heavy EPUB file",
       "ONIX metadata",
       "One ISBN per format",
       "Choosing a trim size",
-      "Page numbers vs locations",
+      "Pages and locations",
       "Front matter",
       "Names and spelling consistency",
       "Formatting a whole series",
