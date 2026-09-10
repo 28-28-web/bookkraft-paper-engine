@@ -111,9 +111,9 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 94 | Phase 6 | MEDIUM | Formatting a whole series | সিরিজের সবগুলো বই একই স্টাইলে: ব্যাচ-ফরম্যাটিং কৌশল | format book series consistent style | "format book series consistent style" | 0–10/মাস (US) — GKP |
 | 95 | Phase 6 | MEDIUM | Read-aloud media overlays | ইপাব৩ মিডিয়া ওভারলে: পড়ার সময় লাইন হাইলাইট হবে নিজে থেকেই | epub3 media overlay read aloud | "epub3 media overlay read aloud" | 0–10/মাস (US) — GKP |
 | 96 | Phase 6 | MEDIUM | Glossary and index links | গ্লসারি ও ইনডেক্স: রেফারেন্স বইয়ে সঠিকভাবে লিংক করার নিয়ম | glossary index formatting epub | "glossary index formatting epub" | 0–10/মাস (US) — GKP |
-| 97 | Phase 6 | HIGH | Comics and manga panels | কমিক ও মাঙ্গা: ফিক্সড লেআউট প্যানেল ফরম্যাটিংয়ের বিশেষ নিয়ম | comic manga fixed layout epub kdp | "comic manga fixed layout epub kdp" |  |
+| 97 | Phase 6 | HIGH | Comics and manga | কমিক ও মাঙ্গা: ফিক্সড লেআউট প্যানেল ফরম্যাটিংয়ের বিশেষ নিয়ম | comic manga fixed layout epub kdp | "comic manga fixed layout epub kdp" |  |
 | 98 | Phase 6 | LOW | Dark mode | ডার্ক মোড রিডিং: রাতের পাঠকদের জন্য সিএসএস কনসিডারেশন | dark mode epub css kindle | "dark mode epub css kindle" |  |
-| 99 | Phase 6 | HIGH | Google Docs to clean EPUB | গুগল ডক্স থেকে সরাসরি ক্লিন ইপাব: হিডেন ফরম্যাটিং জাঞ্জাল সরান | google docs to epub kindle clean | "google docs to epub kindle clean" |  |
+| 99 | Phase 6 | HIGH | Google Docs | গুগল ডক্স থেকে সরাসরি ক্লিন ইপাব: হিডেন ফরম্যাটিং জাঞ্জাল সরান | google docs to epub kindle clean | "google docs to epub kindle clean" |  |
 | 100 | Phase 6 | MEDIUM | The pre-upload QA checklist | আপলোডের আগে শেষবার চেক: সম্পূর্ণ ফরম্যাটিং কিউএ চেকলিস্ট | ebook formatting qa checklist before kdp | "ebook formatting qa checklist before kdp" | 0–10/মাস (US) — GKP |
 
 ## Evidence notes

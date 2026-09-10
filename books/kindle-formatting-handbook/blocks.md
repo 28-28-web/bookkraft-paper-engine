@@ -1008,13 +1008,13 @@ Advanced formatting · diagram
 - **Keyword:** glossary index formatting epub
 - **Audio:** BOOKKRAFTAI.COM/B96
 
-#### Comics and manga panels
+#### Comics and manga
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (panel grid positioning in a fixed layout)
-- **Social:** <one-line hook>
+- **Social:** A comic page on a phone is six thumbnails. The panel has to become the page.
 - **Keyword:** comic manga fixed layout epub kdp
 - **Audio:** BOOKKRAFTAI.COM/B97
 
@@ -1028,13 +1028,13 @@ Advanced formatting · diagram
 - **Keyword:** dark mode epub css kindle
 - **Audio:** BOOKKRAFTAI.COM/B98
 
-#### Google Docs to clean EPUB
+#### Google Docs
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a Google Docs export, and the hidden markup cleaned out of it)
-- **Social:** <one-line hook>
+- **Social:** Docs makes a chapter title look like a chapter. A converter needs it to be one.
 - **Keyword:** google docs to epub kindle clean
 - **Audio:** BOOKKRAFTAI.COM/B99
 
