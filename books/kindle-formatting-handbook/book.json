@@ -81,7 +81,11 @@
         "The print cover PDF",
         "Prompting an AI cover",
         "Canva covers",
-        "Spine text"
+        "Spine text",
+        "The thumbnail test",
+        "Mockups",
+        "A cover series",
+        "Letter art"
       ]
     },
     {
@@ -110,7 +114,8 @@
         "Pricing: 8.99 or 9.99",
         "The KDP dashboard",
         "The 99-cent ending",
-        "Linking the editions"
+        "Linking the editions",
+        "The launch previewer"
       ]
     },
     {
@@ -184,10 +189,10 @@
       "Spine thickness maths",
       "The barcode safe zone",
       "The print cover PDF",
-      "Placeit mockups",
+      "Mockups",
       "Prompting an AI cover",
-      "A cover set that matches",
-      "Floral letter art",
+      "A cover series",
+      "Letter art",
       "Canva covers",
       "Metadata mismatch",
       "Out of margin",

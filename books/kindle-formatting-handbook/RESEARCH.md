@@ -55,10 +55,10 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 38 | Phase 3 | HIGH | Spine thickness maths | স্পাইন থিকনেস ম্যাথমেটিক্স: পেইজ কাউন্ট ও কাগজের ধরণ নির্ধারণ | kdp spine width math calculation | "kdp spine width math calculation" |  |
 | 39 | Phase 3 | HIGH | The barcode safe zone | অ্যামাজন বারকোড সেফটি: নিচের ডানদিকের হলুদ বক্স হ্যাক | amazon barcode placement safety zone | "amazon barcode placement safety zone" |  |
 | 40 | Phase 3 | HIGH | The print cover PDF | পিডিএফ কাস্টমাইজেশন: কেডিপি প্রিন্ট কাভারের সঠিক পিডিএফ ফরম্যাট | export pdf for kdp print cover cmyk | "export pdf for kdp print cover cmyk" |  |
-| 41 | Phase 3 | MEDIUM | Placeit mockups | প্লেসইট (Placeit) টুল হ্যাক: কপিরাইট ফ্রি কাস্টম গ্রাফিক্স খোঁজা | placeit mockups and graphics for kdp | "placeit mockups and graphics for kdp" |  |
+| 41 | Phase 3 | MEDIUM | Mockups | প্লেসইট (Placeit) টুল হ্যাক: কপিরাইট ফ্রি কাস্টম গ্রাফিক্স খোঁজা | placeit mockups and graphics for kdp | "placeit mockups and graphics for kdp" |  |
 | 42 | Phase 3 | HIGH | Prompting an AI cover | এআই কাভার ডিজাইন প্রম্পটিং: চ্যাটজিপিটি দিয়ে ইউনিক আর্ট | generate book cover using chatgpt prompt | "generate book cover using chatgpt prompt" |  |
-| 43 | Phase 3 | MEDIUM | A cover set that matches | ম্যাচিং কাভার সেট ডিজাইন: কীভাবে একটি ট্রাস্টেড সিরিজ গড়বেন? | design book series cover consistency | "design book series cover consistency" | 0–10/মাস (US) — GKP |
-| 44 | Phase 3 | MEDIUM | Floral letter art | পিএনজি ফ্লোরাল লেটার আর্ট: কাস্টম ক্যাচি বুক টাইটেল তৈরি | floral letter designs for book cover | "floral letter designs for book cover" |  |
+| 43 | Phase 3 | MEDIUM | A cover series | ম্যাচিং কাভার সেট ডিজাইন: কীভাবে একটি ট্রাস্টেড সিরিজ গড়বেন? | design book series cover consistency | "design book series cover consistency" | 0–10/মাস (US) — GKP |
+| 44 | Phase 3 | MEDIUM | Letter art | পিএনজি ফ্লোরাল লেটার আর্ট: কাস্টম ক্যাচি বুক টাইটেল তৈরি | floral letter designs for book cover | "floral letter designs for book cover" |  |
 | 45 | Phase 3 | HIGH | Canva covers | ক্যানভা কাভার কাস্টমাইজেশন: ফ্রি টেমপ্লেটকে প্রফেশনাল লুক দিন | canva book cover designer tutorial | "canva book cover designer tutorial" |  |
 | 46 | Phase 4 | HIGH | Metadata mismatch | মেটাডেটা মিসম্যাচ এরর: টাইটেল ও কভার আলাদা হলে কী করবেন? | kdp metadata mismatch rejection solution | "kdp metadata mismatch rejection solution" |  |
 | 47 | Phase 4 | MEDIUM | Out of margin | আউট অফ মার্জিন রিজেকশন: টেক্সট সেফ জোনের বাইরে গেলে সমাধান | fix out of margin errors kdp print | "fix out of margin errors kdp print" | 0–10/মাস (US) — GKP |

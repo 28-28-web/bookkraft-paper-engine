@@ -392,7 +392,7 @@ Cover design · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the full cover against its thumbnail, legibility tested)
-- **Social:** <one-line hook>
+- **Social:** A shop is a grid of thumbnails. If the title can't be read there, nothing else gets a turn.
 - **Keyword:** kdp book cover thumbnail check
 - **Audio:** BOOKKRAFTAI.COM/B36
 
@@ -436,13 +436,13 @@ Cover design · diagram
 - **Keyword:** export pdf for kdp print cover cmyk
 - **Audio:** BOOKKRAFTAI.COM/B40
 
-#### Placeit mockups
+#### Mockups
 Cover design · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (Placeit library search into a finished PNG)
-- **Social:** <one-line hook>
+- **Social:** A mockup sells the book. The flat file is the book. Never let the two swap places.
 - **Keyword:** placeit mockups and graphics for kdp
 - **Audio:** BOOKKRAFTAI.COM/B41
 
@@ -456,23 +456,23 @@ Cover design · diagram
 - **Keyword:** generate book cover using chatgpt prompt
 - **Audio:** BOOKKRAFTAI.COM/B42
 
-#### A cover set that matches
+#### A cover series
 Cover design · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a branded cover set: one font, one template, one palette)
-- **Social:** <one-line hook>
+- **Social:** A series is one design with a variable. Change that one thing, keep the rest.
 - **Keyword:** design book series cover consistency
 - **Audio:** BOOKKRAFTAI.COM/B43
 
-#### Floral letter art
+#### Letter art
 Cover design · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (letter PNG composition, layered on the canvas)
-- **Social:** <one-line hook>
+- **Social:** An ornamented letter has to be the whole picture, not decoration sprinkled round the type.
 - **Keyword:** floral letter designs for book cover
 - **Audio:** BOOKKRAFTAI.COM/B44
 
@@ -610,7 +610,7 @@ Publishing settings · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (margin warnings and the quality-check sidebar in the previewer)
-- **Social:** <one-line hook>
+- **Social:** The previewer measures geometry and judges nothing. Clear it, then order the proof.
 - **Keyword:** kdp book previewer before submit
 - **Audio:** BOOKKRAFTAI.COM/B57
 
