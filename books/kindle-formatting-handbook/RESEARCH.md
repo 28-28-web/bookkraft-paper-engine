@@ -21,12 +21,12 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 4 | Phase 1 | HIGH | Page breaks, not Enter | পেইজ ব্রেক বনাম এন্টার কী: ডেক্সটপ রিডারে ফাঁকা পৃষ্ঠা সমস্যা সমাধান | page break formatting errors epub | "page break formatting errors epub" | 0–10/মাস (US) — GKP |
 | 5 | Phase 1 | HIGH | Spacing and indents | লাইন স্পেসিং ও প্যারাগ্রাফ ইনডেন্টেশন: প্রফেশনাল লেআউটের রহস্য | book line spacing and indentation rules | "book line spacing and indentation rules" | 0–10/মাস (US) — GKP |
 | 6 | Phase 1 | HIGH | Headers and footers | হেডার ও ফুটার ডিজাইন: পৃষ্ঠা নম্বরিংয়ের জটিলতা কাটান | how to add page numbers in word for kdp | "how to add page numbers in word for kdp" | 0–10/মাস (US) — GKP |
-| 7 | Phase 1 | MEDIUM | Image resolution for print | ইমেজ রেজোলিউশন গাইড: প্রিন্ট কপি ঝাপসা হওয়া এড়াবেন কীভাবে? | kdp print book image resolution 300 dpi | "kdp print book image resolution 300 dpi" | 0–10/মাস (US) — GKP |
+| 7 | Phase 1 | MEDIUM | Print resolution | ইমেজ রেজোলিউশন গাইড: প্রিন্ট কপি ঝাপসা হওয়া এড়াবেন কীভাবে? | kdp print book image resolution 300 dpi | "kdp print book image resolution 300 dpi" | 0–10/মাস (US) — GKP |
 | 8 | Phase 1 | HIGH | Drop caps | ড্রপ ক্যাপ ও অর্নামেন্টাল সিএসএস: বইয়ের পাতায় শিল্পের ছোঁয়া | css drop caps epub standard | "css drop caps epub standard" | 0–10/মাস (US) — GKP |
 | 9 | Phase 1 | HIGH | Heading levels | এইচটিএমএল হেডিং ট্যাগস (H1-H6): ইপাব স্ট্রাকচার ঠিক রাখুন | html headings epub standards | "html headings epub standards" | 0–10/মাস (US) — GKP |
 | 10 | Phase 1 | HIGH | Links that work | হাইপারলিঙ্ক সেটআপ: ক্লিকেবল এক্সটার্নাল সোর্সিং গাইড | add hyperlinks to kindle book format | "add hyperlinks to kindle book format" | 0–10/মাস (US) — GKP |
 | 11 | Phase 1 | HIGH | Smart table design | স্মার্ট টেবিল ডিজাইন: মোবাইলে টেবিল ভেঙে যাওয়া বন্ধ করুন | responsive table css for epub | "responsive table css for epub" | 0–10/মাস (US) — GKP |
-| 12 | Phase 1 | MEDIUM | Custom bullets and lists | বুলিট পয়েন্ট ও লিস্টস: ইপাব সিএসএস দিয়ে কাস্টমাইজেশন | custom bullet points css kindle | "custom bullet points css kindle" | 0–10/মাস (US) — GKP |
+| 12 | Phase 1 | MEDIUM | Bullets and lists | বুলিট পয়েন্ট ও লিস্টস: ইপাব সিএসএস দিয়ে কাস্টমাইজেশন | custom bullet points css kindle | "custom bullet points css kindle" | 0–10/মাস (US) — GKP |
 | 13 | Phase 1 | MEDIUM | Editing the AI out | এআই ম্যানুস্ক্রিপ্ট এডিটিং: রোবটিক শব্দ কীভাবে বাদ দেবেন? | edit ai manuscript bypass ai detectors | "edit ai manuscript bypass ai detectors" | 0–10/মাস (US) — GKP |
 | 14 | Phase 1 | HIGH | Title and copyright | বইয়ের টাইটেল পেইজ ও কপিরাইট পেইজ সাজানোর নিয়ম | kindle title page copyright page template | "kindle title page copyright page template" | 0–10/মাস (US) — GKP |
 | 15 | Phase 1 | MEDIUM | The print test read | ম্যানুস্ক্রিপ্ট ড্রাফট রিভিউ: পেপার ইঞ্জিন প্রিন্ট টেস্টের গুরুত্ব | draft manuscript check for printing | "draft manuscript check for printing" | 0–10/মাস (US) — GKP |
@@ -218,3 +218,18 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **98. Dark mode** — সরাসরি প্রমাণ পাওয়া যায়নি — যা পাওয়া গেছে তা মূলত কমিক-সাইট থিম ফিচার, reflowable EPUB-নির্দিষ্ট dark-mode CSS আলোচনা না। সম্ভবত সত্যিই low-priority niche টপিক।
 - **99. Google Docs to clean EPUB** — প্রকাশিত বই আছে এই নির্দিষ্ট টপিকে; real bug pattern কনফার্ম (external font issue Apple Books vs Kindle)।
 - **100. The pre-upload QA checklist** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+
+## Scope decisions (locked)
+
+সিদ্ধান্তগুলো একবারই নেওয়া হয়েছে; পরের সেশনে আবার আলোচনা করার দরকার নেই।
+
+- **13. Editing the AI out** — ডিটেক্টর বাইপাসের কৌশল নয়। পেজটা AI-গদ্যের চিহ্ন সরানো নিয়ে:
+  একঘেয়ে বাক্যদৈর্ঘ্য, em dash, "not just X, it's Y", ফাঁপা সারাংশ-বাক্য। কীওয়ার্ড
+  `bypass ai detectors` হলেও কন্টেন্ট গুণমান নিয়ে, ছদ্মবেশ নিয়ে না।
+- **28. The BookKraft stylesheet** ও **35. The EPUB cleanup script** — কোনো ডাউনলোড লিংক
+  বা পাবলিক টুলের প্রতিশ্রুতি দেওয়া হবে না, কারণ সেটা এখনো নেই। পেজ দুটো নীতি আর
+  প্রক্রিয়া শেখাবে, যাতে পাঠক নিজেই বানাতে পারে।
+- **58. Tax and bank setup** — বাংলাদেশ-নির্দিষ্ট নয়। যেকোনো non-US লেখকের জন্য প্রযোজ্য
+  tax interview / W-8BEN প্রবাহ, কোনো নির্দিষ্ট দেশ, ট্রিটি বা রেট উল্লেখ ছাড়া।
+- **69. Bengali fonts on Kindle** — বইয়ের একমাত্র পেজ যেখানে বাংলা টেক্সট থাকবে, কারণ
+  পেজটাই বাংলা রেন্ডারিং নিয়ে।

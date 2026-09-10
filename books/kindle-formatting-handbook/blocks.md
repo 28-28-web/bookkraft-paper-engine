@@ -54,7 +54,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (bleed against no-bleed margin guides, line art)
-- **Social:** <one-line hook>
+- **Social:** The gutter is where the glue lives. A margin is not white space you're wasting.
 - **Keyword:** kdp print margin and bleed specs
 - **Audio:** BOOKKRAFTAI.COM/B3
 
@@ -88,13 +88,13 @@ Manuscript & typography · diagram
 - **Keyword:** how to add page numbers in word for kdp
 - **Audio:** BOOKKRAFTAI.COM/B6
 
-#### Image resolution for print
+#### Print resolution
 Manuscript & typography · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (72 DPI against 300 DPI, the same image printed)
-- **Social:** <one-line hook>
+- **Social:** Your photo was sharp. Then the document compressed it and the export did it again.
 - **Keyword:** kdp print book image resolution 300 dpi
 - **Audio:** BOOKKRAFTAI.COM/B7
 
@@ -138,13 +138,13 @@ Manuscript & typography · diagram
 - **Keyword:** responsive table css for epub
 - **Audio:** BOOKKRAFTAI.COM/B11
 
-#### Custom bullets and lists
+#### Bullets and lists
 Manuscript & typography · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (bullet spacing and the padding box model)
-- **Social:** <one-line hook>
+- **Social:** A line that starts with a typed dash is a paragraph wearing a bullet's coat.
 - **Keyword:** custom bullet points css kindle
 - **Audio:** BOOKKRAFTAI.COM/B12
 
@@ -154,7 +154,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (AI text refinement funnel: draft to humanised)
-- **Social:** <one-line hook>
+- **Social:** Same facts, same words, different rhythm. That is the whole edit.
 - **Keyword:** edit ai manuscript bypass ai detectors
 - **Audio:** BOOKKRAFTAI.COM/B13
 
@@ -174,7 +174,7 @@ Manuscript & typography · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (the author's loop: print the draft, mark it, edit, print again)
-- **Social:** <one-line hook>
+- **Social:** Three passes on paper, and the first one is not reading.
 - **Keyword:** draft manuscript check for printing
 - **Audio:** BOOKKRAFTAI.COM/B15
 
