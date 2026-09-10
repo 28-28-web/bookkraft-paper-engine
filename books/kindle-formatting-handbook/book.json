@@ -51,7 +51,8 @@
         "Reflowable or fixed",
         "Missing images",
         "Kindle Previewer",
-        "Special characters"
+        "Special characters",
+        "Inside an EPUB"
       ]
     },
     {
@@ -143,7 +144,7 @@
       "Editing the AI out",
       "Title and copyright",
       "The print test read",
-      "Inside an EPUB file",
+      "Inside an EPUB",
       "The NCX file",
       "HTML TOC vs logical TOC",
       "Media queries for readers",

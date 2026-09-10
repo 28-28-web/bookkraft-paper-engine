@@ -90,7 +90,8 @@ try {
         no: n ? Number(n[1]) : null,
         title: s.querySelector('h1.title')?.textContent?.trim() || '',
         shape: s.classList.contains('steps') ? 'STEPS'
-             : s.classList.contains('figure') ? 'FIGURE' : 'DEFAULT',
+             : s.classList.contains('figure') ? 'FIGURE'
+             : s.classList.contains('plate') ? 'PLATE' : 'DEFAULT',
       };
     })
   );
@@ -106,12 +107,16 @@ try {
     process.exit(1);
   }
 
-  // Rewrite whole batch folders, so a renamed block cannot leave its old PNG
-  // behind next to the new one.
+  // Clear out the blocks being re-shot, so a renamed block cannot leave its old
+  // PNG behind beside the new one. Only those: a --blocks run must not delete
+  // the neighbours that happen to share a batch folder with it.
+  const shooting = new Set(wanted.map((m) => m.no));
   for (const batch of new Set(wanted.map((m) => Math.floor((m.no - 1) / 5) + 1))) {
     const dir = path.join(outRoot, `batch-${String(batch).padStart(2, '0')}`);
-    if (fs.existsSync(dir)) fs.rmSync(dir, { recursive: true });
     fs.mkdirSync(dir, { recursive: true });
+    for (const f of fs.readdirSync(dir)) {
+      if (shooting.has(Number(f.slice(0, 2)))) fs.rmSync(path.join(dir, f));
+    }
   }
 
   const sheets = await page.$$('.sheet');

@@ -30,7 +30,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 13 | Phase 1 | MEDIUM | Editing the AI out | এআই ম্যানুস্ক্রিপ্ট এডিটিং: রোবটিক শব্দ কীভাবে বাদ দেবেন? | edit ai manuscript bypass ai detectors | "edit ai manuscript bypass ai detectors" | 0–10/মাস (US) — GKP |
 | 14 | Phase 1 | HIGH | Title and copyright | বইয়ের টাইটেল পেইজ ও কপিরাইট পেইজ সাজানোর নিয়ম | kindle title page copyright page template | "kindle title page copyright page template" | 0–10/মাস (US) — GKP |
 | 15 | Phase 1 | MEDIUM | The print test read | ম্যানুস্ক্রিপ্ট ড্রাফট রিভিউ: পেপার ইঞ্জিন প্রিন্ট টেস্টের গুরুত্ব | draft manuscript check for printing | "draft manuscript check for printing" | 0–10/মাস (US) — GKP |
-| 16 | Phase 2 | MEDIUM | Inside an EPUB file | ইপাব (EPUB) আর্কিটেকচার: জিপ ফাইলের ভেতরে আসলে কী থাকে? | epub file structure explained | "epub file structure explained" | 0–10/মাস (US) — GKP |
+| 16 | Phase 2 | MEDIUM | Inside an EPUB | ইপাব (EPUB) আর্কিটেকচার: জিপ ফাইলের ভেতরে আসলে কী থাকে? | epub file structure explained | "epub file structure explained" | 0–10/মাস (US) — GKP |
 | 17 | Phase 2 | HIGH | The NCX file | নেভিগেশনাল ডকস: এনসিএক্স (NCX) টেবিল অফ কন্টেন্টস কী? | kindle table of contents ncx file | "kindle table of contents ncx file" | 0–10/মাস (US) — GKP |
 | 18 | Phase 2 | MEDIUM | HTML TOC vs logical TOC | এইচটিএমএল টিওসি (HTML TOC) বনাম লজিক্যাল টিওসি | difference html toc and ncx toc | "difference html toc and ncx toc" | 0–10/মাস (US) — GKP |
 | 19 | Phase 2 | MEDIUM | Media queries for readers | মিডিয়া কোয়েরি ব্যবহার করে সিএসএস রেসপন্সিভ লেআউট | css media queries kindle epub devices | "css media queries kindle epub devices" | 0–10/মাস (US) — GKP |

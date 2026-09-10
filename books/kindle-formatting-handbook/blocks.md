@@ -182,13 +182,13 @@ Manuscript & typography · diagram
 
 ## Part 2 · EPUB & Kindle
 
-#### Inside an EPUB file
+#### Inside an EPUB
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (EPUB directory map (OEBPS, META-INF, mimetype))
-- **Social:** <one-line hook>
+- **Social:** An EPUB is a zip with rules about its first file. The manifest decides what exists.
 - **Keyword:** epub file structure explained
 - **Audio:** BOOKKRAFTAI.COM/B16
 
