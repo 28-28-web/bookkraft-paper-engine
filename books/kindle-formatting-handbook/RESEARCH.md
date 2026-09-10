@@ -233,3 +233,8 @@ Bengali title is kept beside each one so nothing is lost in the move.
   tax interview / W-8BEN প্রবাহ, কোনো নির্দিষ্ট দেশ, ট্রিটি বা রেট উল্লেখ ছাড়া।
 - **69. Bengali fonts on Kindle** — বইয়ের একমাত্র পেজ যেখানে বাংলা টেক্সট থাকবে, কারণ
   পেজটাই বাংলা রেন্ডারিং নিয়ে।
+- **18. HTML TOC vs logical TOC** এবং **31. Splitting chapters into files** — বাদ (স্কিপ)।
+  ১৮ প্রায় পুরোটাই **The NCX file** ("The contents menu, not the contents page") আর
+  **Multi-level contents**-এ আছে; ৩১ ইতিমধ্যে **A heavy EPUB file**-এ পড়ানো হয়েছে
+  (chapter-per-file)। জোর করে নতুন কোণ খোঁজা হবে না — জায়গা দুটো RESEARCH.md-এর
+  পরবর্তী priority ব্লক দিয়ে ভরা হয়েছে।
