@@ -159,107 +159,129 @@
     </section>
 
 
-    <section class="sheet bb">
-      <h2 class="sr">NCX table of contents explainer page: a contents page you typed is not the same as the contents menu a Kindle offers under Go To. That menu is built from a separate navigation file, written from your heading styles.</h2>
-      <div class="tab"></div>
-      <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 03</div>
-        <span class="pill">EPUB &amp; Kindle</span>
+    <section class="sheet bb plate">
+      <h2 class="sr">The NCX file page: a contents page you typed is a page, and the Go To menu on a device is built from a separate navigation file listing chapter titles and where each one starts. Your export tool writes that file from your Heading styles, which is why styling the headings is what makes the menu appear.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 16</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">The NCX file</h1>
       </div>
-      <h1 class="title">The NCX file</h1>
-      <div class="sub">The contents menu, not the contents page</div>
-      <hr class="rule">
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the navigation file on the left lists Chapter 1, a section under it, and Chapter 2. The Kindle's Go To menu on the right shows the same three entries, because it is built from that file.">
-          <defs>
-            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: two different things with the same name. A contents page typed into the book, which is a page like any other and can be read. And the navigation file, a list of chapter titles and where each starts, which is what the device's Go To menu is built from. Your Heading styles are what write that file.">
+          <defs><filter id="ncx" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+            <marker id="ancx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 1L9 5L0 9" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 
-          <text x="24" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT THE FILE SAYS</text>
-          <rect x="24" y="28" width="238" height="126" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="44" y="52" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#4F46E5">toc.ncx</text>
-          <text x="44" y="78" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">Chapter 1</text>
-          <text x="60" y="102" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">A first section</text>
-          <text x="44" y="126" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">Chapter 2</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">A CONTENTS PAGE, TYPED INTO THE BOOK</text>
+          <rect x="0" y="28" width="288" height="230" rx="4" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#ncx)"/>
+          <text x="24" y="64" style="font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:600;fill:#1A1A2E">Contents</text>
+          <text x="24" y="102" style="font-family:Georgia,'Times New Roman',serif;font-size:13px;fill:#1A1A2E">Chapter One</text>
+          <text x="24" y="130" style="font-family:Georgia,'Times New Roman',serif;font-size:13px;fill:#1A1A2E">Chapter Two</text>
+          <text x="24" y="158" style="font-family:Georgia,'Times New Roman',serif;font-size:13px;fill:#1A1A2E">Chapter Three</text>
+          <text x="24" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">a page in the book, which a reader scrolls to</text>
+          <text x="24" y="228" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">every link on it can work perfectly</text>
 
-          <text x="330" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT THE READER TAPS</text>
-          <rect x="330" y="28" width="238" height="126" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="350" y="52" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">Go To</text>
-          <text x="350" y="78" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">Chapter 1</text>
-          <text x="366" y="102" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">A first section</text>
-          <text x="350" y="126" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">Chapter 2</text>
+          <text x="304" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">THE NAVIGATION FILE, WHICH YOU NEVER SEE</text>
+          <rect x="304" y="28" width="288" height="230" rx="10" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1.5" filter="url(#ncx)"/>
+          <text x="324" y="60" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#4F46E5">nav.xhtml · toc.ncx</text>
+          <text x="324" y="96" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">Chapter One → ch01.xhtml</text>
+          <text x="324" y="124" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">Chapter Two → ch02.xhtml</text>
+          <text x="324" y="152" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#1A1A2E">Chapter Three → ch03.xhtml</text>
+          <text x="324" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">titles, and where each one starts</text>
+          <text x="324" y="228" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">written by your export tool, from your styles</text>
 
-          <line x1="262" y1="91" x2="330" y2="91" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-          <text x="296" y="184" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Same list. One is written, one is tapped.</text>
+          <line x1="448" y1="272" x2="448" y2="308" stroke="#C7CBD6" stroke-width="1.5" marker-end="url(#ancx)"/>
+
+          <text x="304" y="348" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">THE GO TO MENU ON THE DEVICE</text>
+          <rect x="304" y="360" width="288" height="190" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#ncx)"/>
+          <text x="324" y="392" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">Go To</text>
+          <text x="324" y="424" style="font-family:'Inter',sans-serif;font-size:13px;fill:#0D9488">Table of Contents</text>
+          <text x="324" y="452" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">Chapter One</text>
+          <text x="324" y="480" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">Chapter Two</text>
+          <text x="324" y="522" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">built from that file, not from your page</text>
+
+          <rect x="0" y="360" width="288" height="190" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="20" y="392" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#DC2626">If nothing wrote that file</text>
+          <text x="20" y="424" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the Go To menu still has a Table of</text>
+          <text x="20" y="446" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Contents item, and it does nothing.</text>
+          <text x="20" y="486" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Your typed page is untouched, which</text>
+          <text x="20" y="508" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">is why the fault is easy to miss.</text>
+
+          <text x="0" y="606" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Style the headings and the menu builds itself. Nothing else about it needs doing by hand.</text>
+          <text x="0" y="650" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Both are worth having: one for a reader browsing, one for a reader already ten chapters in.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say you typed a contents page, and every link works.</p>
-        <p>That's a page, not the menu. A Kindle builds its Go To list from a separate file, and if nothing wrote one the reader gets <span class="bad">a contents item that does nothing</span>.</p>
-        <p><span class="hl">That file is just chapter titles and where each starts.</span> Your export tool writes it from your Heading styles. <span class="good">Style the headings and the menu builds itself.</span></p>
-        <p class="close">One you can read. The other you can jump with.</p>
+      <div class="takeaway">
+        <p><span class="hl">One you can read. The other you can jump with.</span> Only the second one is built from your Heading styles.</p>
       </div>
-      <div class="ask">
-        <span class="lbl">CHECK THIS</span>
-        <p>Open the file in Kindle Previewer, tap Go To, and confirm Table of Contents is there and every chapter jumps.</p>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">CHECK THIS</span>
+          <p>Open the file in Kindle Previewer, tap Go To, and confirm Table of Contents is there and every chapter jumps.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
       </div>
-      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
     </section>
 
-    <section class="sheet bb">
-      <h2 class="sr">EPUBCheck explainer page: the official validator reads your EPUB against the spec and names the file and line of anything broken, so you fix it before Amazon finds it.</h2>
+    <section class="sheet bb roomy steps">
+      <h2 class="sr">EPUBCheck page, in three steps: run the same validator the shop runs, read the error code and the line number it gives you, then fix the file and run it again until there are no errors left. Warnings can wait; errors cannot.</h2>
       <div class="tab"></div>
       <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 04</div>
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 17</div>
         <span class="pill">EPUB &amp; Kindle</span>
       </div>
       <h1 class="title">EPUBCheck</h1>
       <div class="sub">Zero red errors before you upload</div>
       <hr class="rule">
-      <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: your EPUB goes into EPUBCheck, which splits two ways. A clean file passes and uploads. A file with one error stops with a code and a line number to fix.">
-          <defs>
-            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+      <p class="lede">Let's say the file opens fine on your laptop, so you upload it.</p>
+      <div class="steps">
 
-          <rect x="12" y="66" width="140" height="54" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="82" y="89" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">Your EPUB</text>
-          <text x="82" y="104" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">before you upload</text>
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step one: your reader app is forgiving and the shop is not, so the file goes through the same validator the shop uses before it is uploaded anywhere.">
+            <defs><filter id="ec1" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">1 · RUN THE SAME CHECK THE SHOP RUNS</text>
+            <rect x="0" y="26" width="170" height="56" rx="10" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#ec1)"/>
+            <text x="85" y="59" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">book.epub</text>
+            <text x="190" y="59" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:15px;fill:#5B6472">→</text>
+            <rect x="210" y="26" width="170" height="56" rx="10" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1.5" filter="url(#ec1)"/>
+            <text x="295" y="59" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#4F46E5">EPUBCheck</text>
+            <text x="400" y="46" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Your reader app is forgiving.</text>
+            <text x="400" y="68" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">The shop is not.</text>
+          </svg>
+          <p class="cap">A rejection rarely says which line. <b>This does.</b></p>
+        </div>
 
-          <rect x="200" y="66" width="150" height="54" rx="12" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#cs)"/>
-          <text x="275" y="89" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">EPUBCheck</text>
-          <text x="275" y="104" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#6366F1">the spec, as a command</text>
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step two: the output is a list of messages, each with a code, a file and a line number. Errors are the ones that stop the upload; warnings can wait.">
+            <defs><filter id="ec2" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">2 · READ THE CODE, NOT JUST THE COLOUR</text>
+            <rect x="0" y="26" width="380" height="56" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#ec2)"/>
+            <text x="16" y="48" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#DC2626">ERROR(RSC-005) ch04.xhtml(112,9): "b" not allowed</text>
+            <text x="16" y="70" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#B45309">WARNING(OPF-053) date value is not well formed</text>
+            <text x="398" y="48" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">errors stop the upload</text>
+            <text x="398" y="70" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#B45309">warnings can wait</text>
+          </svg>
+          <p class="cap">A code, a file and a line number. <b>That is the whole message.</b></p>
+        </div>
 
-          <line x1="152" y1="93" x2="200" y2="93" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
+        <div class="step">
+          <svg width="100%" viewBox="0 0 592 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step three: fix the file and run the check again, until the count of errors is zero. A clean result means the file is legal, not that the book is good.">
+            <defs><filter id="ec3" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+            <text x="0" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">3 · FIX, RUN IT AGAIN, THEN UPLOAD</text>
+            <rect x="0" y="26" width="288" height="56" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1.5" filter="url(#ec3)"/>
+            <text x="144" y="50" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#0D9488">0 errors / 0 fatals</text>
+            <text x="144" y="70" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the file is legal</text>
+            <rect x="304" y="26" width="288" height="56" rx="11" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#ec3)"/>
+            <text x="448" y="50" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">and the book may still be bad</text>
+            <text x="448" y="70" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">green is a floor, not a finish</text>
+          </svg>
+          <p class="cap">Clear every error first. <b>Then go and look at the pages.</b></p>
+        </div>
 
-          <path d="M350 93 L392 93 L392 44" fill="none" stroke="#94A3B8" stroke-width="1.75"/>
-          <path d="M350 93 L392 93 L392 142" fill="none" stroke="#DC2626" stroke-width="1.75"/>
-          <line x1="392" y1="44" x2="440" y2="44" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-          <line x1="392" y1="142" x2="440" y2="142" stroke="#DC2626" stroke-width="1.75" marker-end="url(#ar)"/>
-          <text x="436" y="36" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11px;font-style:italic;fill:#5B6472">clean</text>
-          <text x="436" y="134" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11px;font-style:italic;fill:#5B6472">one error</text>
-
-          <rect x="442" y="20" width="148" height="48" rx="12" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
-          <text x="516" y="41" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#0D9488">0 errors</text>
-          <text x="516" y="56" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">upload it</text>
-
-          <rect x="442" y="118" width="148" height="48" rx="12" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="516" y="139" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#DC2626">RSC-005</text>
-          <text x="516" y="154" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">file and line named</text>
-
-          <text x="296" y="192" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">It tells you where. Amazon only tells you no.</text>
-        </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say the file opens fine on your laptop, so you upload it.</p>
-        <p>Your reader app is forgiving. The store is not, and its rejection rarely says which line. EPUBCheck is the same standard run by you first, and one unclosed tag is <span class="bad">a chapter that quietly stops rendering</span>.</p>
-        <p><span class="hl">Green means the file is legal, not that the book is good.</span> Read the code, fix the file, run it again. <span class="good">Zero errors, then upload.</span></p>
-        <p class="close">Better a red line in your terminal than an email from Amazon.</p>
-      </div>
+      <p class="closer">Better a red line in your terminal than an email from Amazon.</p>
       <div class="ask">
         <span class="lbl">RUN THIS FIRST</span>
         <p>Put the EPUB through EPUBCheck and clear every ERROR before you upload. Warnings can wait. Errors cannot.</p>
@@ -371,58 +393,60 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
     </section>
 
-    <section class="sheet bb">
-      <h2 class="sr">Font embedding explainer page: buying or downloading a font does not always include the right to ship the file inside a book you sell. Check the licence for embedding rights before you embed anything.</h2>
+    <section class="sheet bb roomy figure">
+      <h2 class="sr">Font licences page: paying for a font does not always buy the right to put the file inside something you sell. A licence that grants embedding lets the font ship inside the book; a desktop-only licence does not, and the book falls back to whatever face the reader's device has.</h2>
       <div class="tab"></div>
       <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 07</div>
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 18</div>
         <span class="pill">EPUB &amp; Kindle</span>
       </div>
       <h1 class="title">Font licences</h1>
       <div class="sub">Not every font is yours to ship</div>
       <hr class="rule">
+      <p class="lede">Let's say you found the perfect font for the whole book.</p>
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a font file goes to its licence, which splits two ways. A licence that grants embedding lets the font ship inside the book. A desktop-only licence does not, and the book falls back to a reader font.">
-          <defs>
-            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: one font file goes to its licence, which splits two ways. A licence granting embedding lets the font travel inside the book, on every copy sold. A desktop-only licence does not, and the book falls back to a face the device already has. Below, the word to search a licence for, and the open families that answer it in writing.">
+          <defs><filter id="fl" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+            <marker id="afl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 1L9 5L0 9" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 
-          <rect x="12" y="66" width="140" height="54" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="82" y="89" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">brand.otf</text>
-          <text x="82" y="104" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the font you bought</text>
+          <rect x="0" y="96" width="150" height="80" rx="10" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1" filter="url(#fl)"/>
+          <text x="75" y="130" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">Serif.woff2</text>
+          <text x="75" y="152" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">bought and paid for</text>
 
-          <rect x="200" y="66" width="150" height="54" rx="12" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#cs)"/>
-          <text x="275" y="89" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">Its licence</text>
-          <text x="275" y="104" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#6366F1">does it allow embedding?</text>
+          <line x1="164" y1="136" x2="204" y2="136" stroke="#C7CBD6" stroke-width="1.5" marker-end="url(#afl)"/>
+          <rect x="216" y="96" width="150" height="80" rx="10" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1.5" filter="url(#fl)"/>
+          <text x="291" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#4F46E5">its licence</text>
+          <text x="291" y="152" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the file nobody opens</text>
 
-          <line x1="152" y1="93" x2="200" y2="93" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
+          <line x1="380" y1="120" x2="420" y2="76" stroke="#0D9488" stroke-width="1.5" marker-end="url(#afl)"/>
+          <line x1="380" y1="152" x2="420" y2="196" stroke="#DC2626" stroke-width="1.5" marker-end="url(#afl)"/>
 
-          <path d="M350 93 L392 93 L392 44" fill="none" stroke="#94A3B8" stroke-width="1.75"/>
-          <path d="M350 93 L392 93 L392 142" fill="none" stroke="#DC2626" stroke-width="1.75"/>
-          <line x1="392" y1="44" x2="440" y2="44" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-          <line x1="392" y1="142" x2="440" y2="142" stroke="#DC2626" stroke-width="1.75" marker-end="url(#ar)"/>
-          <text x="436" y="36" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11px;font-style:italic;fill:#5B6472">it says yes</text>
-          <text x="436" y="134" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11px;font-style:italic;fill:#5B6472">desktop only</text>
+          <rect x="432" y="28" width="160" height="80" rx="10" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1.5" filter="url(#fl)"/>
+          <text x="512" y="58" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:600;fill:#0D9488">embedding granted</text>
+          <text x="512" y="82" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#1A1A2E">it ships inside the book</text>
 
-          <rect x="442" y="20" width="148" height="48" rx="12" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
-          <text x="516" y="41" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#0D9488">Embed it</text>
-          <text x="516" y="56" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">ships in the book</text>
+          <rect x="432" y="164" width="160" height="80" rx="10" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1" filter="url(#fl)"/>
+          <text x="512" y="194" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:600;fill:#DC2626">desktop only</text>
+          <text x="512" y="218" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#1A1A2E">the device picks its own</text>
 
-          <rect x="442" y="118" width="148" height="48" rx="12" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="516" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#DC2626">Leave it out</text>
-          <text x="516" y="154" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">use a reader font</text>
+          <text x="0" y="212" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">The font is the same file either way.</text>
+          <text x="0" y="232" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">Only the paperwork differs.</text>
 
-          <text x="296" y="192" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Free to use is not the same as free to ship.</text>
+          <rect x="0" y="278" width="288" height="100" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="308" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#4F46E5">Search the licence for one word</text>
+          <text x="20" y="338" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#1A1A2E">embedding</text>
+          <text x="20" y="362" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">if it is not there, assume the answer is no</text>
+
+          <rect x="304" y="278" width="288" height="100" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="324" y="308" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Open families say yes in writing</text>
+          <text x="324" y="338" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the SIL Open Font License, for one</text>
+          <text x="324" y="362" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">free, and settled before you start</text>
+
+          <text x="0" y="418" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">Ship it without the right and every copy sold hands out somebody else's font.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say you found the perfect font for the whole book.</p>
-        <p>Paying for a font doesn't always buy the right to put the file inside something you sell. Ship it anyway and <span class="bad">every copy hands out someone's font</span>.</p>
-        <p><span class="hl">Search the licence for the word embedding first.</span> Open families like the SIL Open Font License say yes in writing. <span class="good">Then embed it.</span></p>
-        <p class="close">A font you can use isn't always a font you can send.</p>
-      </div>
+      <p class="closer">A font you can use isn't always a font you can send.</p>
       <div class="ask">
         <span class="lbl">CHECK THE LICENCE</span>
         <p>Open the font's licence file and look for embedding rights. If it doesn't grant them, pick a family under the SIL Open Font License instead.</p>
@@ -987,57 +1011,72 @@
       </div>
     </section>
 
-    <section class="sheet bb">
-      <h2 class="sr">Reflowable or fixed explainer page: reflowable text rebuilds itself for the reader's screen and font size, while a fixed layout keeps the page exactly as designed and takes that control away. Text books want the first, picture books the second.</h2>
+    <section class="sheet bb roomy figure">
+      <h2 class="sr">Reflowable or fixed page: reflowable text rebuilds itself for every screen and every font size, which is why it reads well and why a page you designed stops existing. A fixed layout keeps the page exactly as drawn and takes the reader's font control away with it.</h2>
       <div class="tab"></div>
       <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 16</div>
+        <div class="eyebrow"><b>One Page, One Fix</b> · No. 19</div>
         <span class="pill">EPUB &amp; Kindle</span>
       </div>
       <h1 class="title">Reflowable or fixed</h1>
       <div class="sub">Which one your book actually is</div>
       <hr class="rule">
+      <p class="lede">Let's say your book has a layout you spent a week on.</p>
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: reflowable text shown at a small and a large font size, rebuilding itself both times, beside a fixed layout page that only scales down and keeps its type the same size.">
-          <defs>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same chapter twice. Reflowable, it rebuilds itself at a small and a large font size, with the lines falling differently each time. Fixed, the page keeps its design and simply scales down, so the type gets smaller instead of the text rewrapping.">
+          <defs><filter id="rf" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
 
-          <text x="24" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#0D9488">REFLOWABLE</text>
-          <rect x="24" y="26" width="128" height="128" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
-          <rect x="40" y="46" width="96" height="4" rx="2" fill="#CBD2DC"/>
-          <rect x="40" y="58" width="96" height="4" rx="2" fill="#CBD2DC"/>
-          <rect x="40" y="70" width="96" height="4" rx="2" fill="#CBD2DC"/>
-          <rect x="40" y="82" width="96" height="4" rx="2" fill="#CBD2DC"/>
-          <rect x="40" y="94" width="60" height="4" rx="2" fill="#CBD2DC"/>
-          <text x="88" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">small type</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">REFLOWABLE</text>
+          <rect x="0" y="28" width="150" height="230" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#rf)"/>
+          <g fill="#CDEFE8">
+            <rect x="16" y="52" width="118" height="4" rx="2"/><rect x="16" y="66" width="118" height="4" rx="2"/>
+            <rect x="16" y="80" width="118" height="4" rx="2"/><rect x="16" y="94" width="90" height="4" rx="2"/>
+            <rect x="16" y="116" width="118" height="4" rx="2"/><rect x="16" y="130" width="118" height="4" rx="2"/>
+            <rect x="16" y="144" width="74" height="4" rx="2"/>
+          </g>
+          <text x="16" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">small type</text>
+          <text x="16" y="224" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">seven lines, this time</text>
 
-          <rect x="164" y="26" width="128" height="128" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
-          <rect x="180" y="46" width="96" height="7" rx="3" fill="#CBD2DC"/>
-          <rect x="180" y="62" width="96" height="7" rx="3" fill="#CBD2DC"/>
-          <rect x="180" y="78" width="96" height="7" rx="3" fill="#CBD2DC"/>
-          <rect x="180" y="94" width="70" height="7" rx="3" fill="#CBD2DC"/>
-          <text x="228" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#0D9488">the reader's choice</text>
+          <rect x="166" y="28" width="150" height="230" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#rf)"/>
+          <g fill="#CDEFE8">
+            <rect x="182" y="52" width="118" height="7" rx="3.5"/><rect x="182" y="70" width="118" height="7" rx="3.5"/>
+            <rect x="182" y="88" width="96" height="7" rx="3.5"/><rect x="182" y="112" width="118" height="7" rx="3.5"/>
+            <rect x="182" y="130" width="118" height="7" rx="3.5"/><rect x="182" y="148" width="118" height="7" rx="3.5"/>
+            <rect x="182" y="166" width="60" height="7" rx="3.5"/>
+          </g>
+          <text x="182" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">the reader's type</text>
+          <text x="182" y="224" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">same words, rebuilt</text>
 
-          <text x="330" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#B45309">FIXED LAYOUT</text>
-          <rect x="330" y="26" width="238" height="128" rx="10" fill="#FDF6E8" stroke="#EFDCB6" stroke-width="1" filter="url(#cs)"/>
-          <rect x="352" y="46" width="90" height="60" rx="6" fill="#FFFFFF" stroke="#EFDCB6" stroke-width="1"/>
-          <text x="397" y="82" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#B45309">picture</text>
-          <rect x="456" y="46" width="90" height="6" rx="3" fill="#CBD2DC"/>
-          <rect x="456" y="60" width="90" height="6" rx="3" fill="#CBD2DC"/>
-          <rect x="456" y="74" width="66" height="6" rx="3" fill="#CBD2DC"/>
-          <text x="449" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#B45309">the page never changes shape</text>
+          <text x="342" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">FIXED LAYOUT</text>
+          <rect x="342" y="28" width="120" height="160" rx="6" fill="#FFFFFF" stroke="#DDD8FE" stroke-width="1.5" filter="url(#rf)"/>
+          <rect x="358" y="48" width="88" height="52" rx="4" fill="#EEF0FE"/>
+          <g fill="#D5DBE4">
+            <rect x="358" y="112" width="88" height="4" rx="2"/><rect x="358" y="124" width="88" height="4" rx="2"/>
+            <rect x="358" y="136" width="60" height="4" rx="2"/>
+          </g>
+          <rect x="478" y="60" width="90" height="120" rx="5" fill="#FFFFFF" stroke="#DDD8FE" stroke-width="1.5" filter="url(#rf)"/>
+          <rect x="490" y="75" width="66" height="39" rx="3" fill="#EEF0FE"/>
+          <g fill="#D5DBE4">
+            <rect x="490" y="123" width="66" height="3" rx="1.5"/><rect x="490" y="132" width="66" height="3" rx="1.5"/>
+            <rect x="490" y="141" width="45" height="3" rx="1.5"/>
+          </g>
+          <text x="342" y="216" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">the page keeps its design and scales down</text>
+          <text x="342" y="238" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">the type gets smaller, and stays where it is</text>
 
-          <text x="296" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Text bends to the reader. A picture book cannot.</text>
+          <rect x="0" y="292" width="288" height="86" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="20" y="322" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#0D9488">Words reflow</text>
+          <text x="20" y="348" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Which is why they read well on any screen,</text>
+          <text x="20" y="368" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">and why your careful page stops existing.</text>
+
+          <rect x="304" y="292" width="288" height="86" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="324" y="322" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#4F46E5">Pictures on a page do not</text>
+          <text x="324" y="348" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Fixed suits picture books and comics.</text>
+          <text x="324" y="368" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Everything else reads better reflowable.</text>
+
+          <text x="0" y="418" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">Fixed layout also takes the reader's font size away, which is the setting they bought the device for.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say your book has a layout you spent a week on.</p>
-        <p>Reflowable text rebuilds itself for every screen and font size, which is why it reads well and why <span class="bad">your careful page stops existing</span>. Fixed layout keeps the page exactly as drawn, and takes the reader's font control with it.</p>
-        <p><span class="hl">Words reflow. Pictures on a page do not.</span> Fixed suits picture books and comics. <span class="good">Everything else reads better reflowable.</span></p>
-        <p class="close">Choose for the content, not for the design you liked.</p>
-      </div>
+      <p class="closer">Choose for the content, not for the design you liked.</p>
       <div class="ask">
         <span class="lbl">DECIDE FIRST</span>
         <p>Ask whether the page has to look like that, or only has to read well. Only the first answer justifies a fixed layout.</p>
@@ -1045,56 +1084,66 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
     </section>
 
-    <section class="sheet bb">
-      <h2 class="sr">Missing images explainer page: a grey box in place of a picture is almost always a path that does not match the file, a difference in capital letters, or an image that was never declared in the package file.</h2>
-      <div class="tab"></div>
-      <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 17</div>
-        <span class="pill">EPUB &amp; Kindle</span>
+    <section class="sheet bb plate">
+      <h2 class="sr">Missing images page: an EPUB is a sealed folder, so a picture only shows if the file is inside it and the path matches exactly. A desktop path, a changed capital letter and a picture still living on a website all end the same way, as a grey box, and EPUBCheck lists every one it cannot find.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 20</div>
+          <span class="pill">EPUB &amp; Kindle</span>
+        </div>
+        <h1 class="title">Missing images</h1>
       </div>
-      <h1 class="title">Missing images</h1>
-      <div class="sub">Why the picture is a grey box</div>
-      <hr class="rule">
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three image paths checked against the file in the book. One matches and shows. One differs only by a capital letter and fails. One points at a web address and fails.">
-          <defs>
-            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three image paths checked against the files sealed inside the book. One matches exactly and the picture shows. One differs by a single capital letter and comes out as a grey box. One points at a web address, which is not in the book at all, and comes out as a grey box too. EPUBCheck lists both failures by name.">
+          <defs><filter id="mi" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
 
-          <text x="24" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT THE PAGE ASKS FOR</text>
-          <text x="380" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT THE READER FINDS</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT IS SEALED INSIDE THE BOOK</text>
+          <rect x="0" y="28" width="592" height="58" rx="10" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="20" y="63" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">OEBPS/images/harbour.jpg</text>
+          <text x="320" y="63" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">one file, spelled exactly like that</text>
 
-          <rect x="24" y="26" width="300" height="42" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="44" y="52" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">images/map.jpg</text>
-          <line x1="324" y1="47" x2="372" y2="47" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-          <text x="380" y="52" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">shows up</text>
+          <text x="0" y="126" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">WHAT THE THREE PAGES ASK FOR</text>
 
-          <rect x="24" y="80" width="300" height="42" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="44" y="106" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">images/<tspan fill="#DC2626">M</tspan>ap.jpg</text>
-          <line x1="324" y1="101" x2="372" y2="101" stroke="#DC2626" stroke-width="1.75" marker-end="url(#ar)"/>
-          <text x="380" y="106" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">one capital letter out</text>
+          <rect x="0" y="140" width="592" height="96" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1.5" filter="url(#mi)"/>
+          <text x="20" y="172" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">images/harbour.jpg</text>
+          <text x="20" y="200" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">matches, letter for letter</text>
+          <rect x="470" y="156" width="104" height="64" rx="6" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <circle cx="500" cy="180" r="9" fill="#9BD9CE"/>
+          <path d="M482 208 L508 186 L528 204 L544 194 L562 208 Z" fill="#9BD9CE"/>
+          <text x="320" y="200" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the picture shows</text>
 
-          <rect x="24" y="134" width="300" height="42" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="44" y="160" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E"><tspan fill="#DC2626">https://</tspan>yoursite.com/map.jpg</text>
-          <line x1="324" y1="155" x2="372" y2="155" stroke="#DC2626" stroke-width="1.75" marker-end="url(#ar)"/>
-          <text x="380" y="160" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">not in the book at all</text>
+          <rect x="0" y="252" width="592" height="96" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1" filter="url(#mi)"/>
+          <text x="20" y="284" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">images/<tspan fill="#DC2626">H</tspan>arbour.jpg</text>
+          <text x="20" y="312" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">one capital letter different</text>
+          <rect x="470" y="268" width="104" height="64" rx="6" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="522" y="306" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#9AA1AE">grey box</text>
+          <text x="320" y="312" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">case-sensitive device</text>
 
-          <text x="296" y="194" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">The file has to be inside, and spelled the same.</text>
+          <rect x="0" y="364" width="592" height="96" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1" filter="url(#mi)"/>
+          <text x="20" y="396" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">https://mysite.com/harbour.jpg</text>
+          <text x="20" y="424" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">not in the book at all</text>
+          <rect x="470" y="380" width="104" height="64" rx="6" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="522" y="418" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#9AA1AE">grey box</text>
+          <text x="320" y="424" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">and offline, always</text>
+
+          <rect x="0" y="492" width="592" height="96" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="522" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#4F46E5">EPUBCheck lists every one it cannot find</text>
+          <text x="20" y="550" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;fill:#DC2626">ERROR(RSC-007): referenced resource could not be found</text>
+          <text x="20" y="574" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">Fix those and the boxes fill in. It is the same list, every time.</text>
+
+          <text x="0" y="646" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">A desktop path is the third way to get here: it works on your machine and nowhere else.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say the pictures showed on your machine only.</p>
-        <p>An EPUB is a sealed folder. A desktop path, a changed capital, or a picture still on your website all end the same way: <span class="bad">a grey box</span>.</p>
-        <p><span class="hl">Keep every image inside the book, spelled exactly.</span> EPUBCheck lists what it cannot find. <span class="good">Fix those and the boxes fill in.</span></p>
-        <p class="close">If it isn't in the file, it isn't in the book.</p>
+      <div class="takeaway">
+        <p><span class="hl">If it isn't in the file, it isn't in the book.</span> Keep every picture inside, spelled exactly as the page asks for it.</p>
       </div>
-      <div class="ask">
-        <span class="lbl">RUN THE CHECK</span>
-        <p>Run EPUBCheck and fix every missing-resource error, then confirm no image points at a web address.</p>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">RUN THE CHECK</span>
+          <p>Run EPUBCheck and fix every missing-resource error, then confirm no image points at a web address.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
       </div>
-      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">One Page, One Fix</span></div>
     </section>
 
     <section class="sheet bb">
