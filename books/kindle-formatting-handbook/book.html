@@ -405,8 +405,8 @@
       </div>
     </section>
 
-<section class="sheet bb">
-      <h2 class="sr">Manuscript hygiene explainer page: a Word file can look tidy while it is held together by tabs, double spaces and empty paragraphs; turning on formatting marks shows them, and deleting them is what makes the layout survive an EPUB export.</h2>
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Manuscript hygiene page: the same line of a manuscript looks like a neat indented sentence on screen, and with formatting marks turned on shows a tab, two spaces and three empty paragraphs. An e-reader keeps every one of them, so the indents come out ragged and blank screens appear mid-chapter.</h2>
       <div class="tab"></div>
       <div class="top">
         <div class="eyebrow"><b>One Page, One Fix</b> · No. 01</div>
@@ -415,31 +415,46 @@
       <h1 class="title">Manuscript hygiene</h1>
       <div class="sub">Clean the file before you format it</div>
       <hr class="rule">
+      <p class="lede">Let's say the manuscript is done and it looks fine on screen.</p>
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same line of a manuscript shown twice. On screen it looks like a neatly indented sentence. With formatting marks turned on, the same line shows a tab arrow, two space dots and three paragraph marks, the ones that break an EPUB.">
-          <defs>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same line of a manuscript three ways. On screen it is a neatly indented sentence. With formatting marks turned on, the same line shows a tab arrow, two space dots and three paragraph marks. On a reader that reflows the text, those marks become a ragged indent and a blank screen in the middle of a chapter.">
+          <defs><filter id="mh" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
 
-          <text x="24" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT YOU SEE IN WORD</text>
-          <rect x="24" y="26" width="544" height="52" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="48" y="57" xml:space="preserve" style="font-family:'Inter',sans-serif;font-size:14px;fill:#1A1A2E">        The night was cold.</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT YOU SEE IN WORD</text>
+          <rect x="0" y="28" width="592" height="56" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#mh)"/>
+          <text x="24" y="62" xml:space="preserve" style="font-family:'Inter',sans-serif;font-size:14px;fill:#1A1A2E">        The night was cold.</text>
 
-          <text x="24" y="102" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHAT IS ACTUALLY IN THE FILE</text>
-          <rect x="24" y="114" width="544" height="52" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="48" y="145" style="font-family:'JetBrains Mono',monospace;font-size:14px;fill:#DC2626">→<tspan fill="#DC2626">··</tspan><tspan fill="#1A1A2E">The night was cold.</tspan><tspan fill="#DC2626">¶¶¶</tspan></text>
-          <text x="486" y="145" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">tab · spaces · empty paragraphs</text>
+          <text x="0" y="122" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WITH THE MARKS TURNED ON</text>
+          <rect x="0" y="134" width="592" height="56" rx="12" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#mh)"/>
+          <text x="24" y="168" style="font-family:'JetBrains Mono',monospace;font-size:14px;fill:#DC2626">→<tspan fill="#DC2626">··</tspan><tspan fill="#1A1A2E">The night was cold.</tspan><tspan fill="#DC2626">¶¶¶</tspan></text>
+          <text x="568" y="168" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">tab · spaces · empty paragraphs</text>
 
-          <text x="296" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Same line. Only one of them is what Kindle reads.</text>
+          <text x="0" y="230" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">AND WHAT THE READER GETS</text>
+          <rect x="0" y="242" width="180" height="148" rx="10" fill="#F7F8FA" stroke="#E7E9EF" stroke-width="1" filter="url(#mh)"/>
+          <rect x="36" y="264" width="126" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="18" y="280" width="144" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="92" y="296" width="70" height="5" rx="2.5" fill="#DC2626"/>
+          <rect x="18" y="312" width="144" height="5" rx="2.5" fill="#E7E9EF"/>
+          <text x="18" y="360" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">the indent lands wherever</text>
+          <text x="18" y="378" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">the tab happens to fall</text>
+
+          <rect x="196" y="242" width="180" height="148" rx="10" fill="#F7F8FA" stroke="#E7E9EF" stroke-width="1" filter="url(#mh)"/>
+          <text x="286" y="322" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">nothing here at all</text>
+          <text x="214" y="360" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">twelve empty paragraphs,</text>
+          <text x="214" y="378" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">halfway through a chapter</text>
+
+          <rect x="392" y="242" width="200" height="148" rx="10" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1.5" filter="url(#mh)"/>
+          <rect x="410" y="264" width="164" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="410" y="280" width="164" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="410" y="296" width="120" height="5" rx="2.5" fill="#CDEFE8"/>
+          <text x="410" y="342" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">marks deleted, spacing</text>
+          <text x="410" y="360" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">set on the style instead</text>
+          <text x="410" y="378" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">the same on every screen</text>
+
+          <text x="0" y="420" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">Same line, three times. Only the last one survives an export.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say the manuscript is done and it looks fine on screen.</p>
-        <p>Word hides how you got there. That indent might be a tab or five spaces. The gap above a chapter might be twelve empty paragraphs, and an e-reader keeps every one, so you get <span class="bad">ragged indents and blank screens</span>.</p>
-        <p><span class="hl">Turn the marks on and they stop hiding.</span> Delete what you didn't mean to type, then style the spacing. <span class="good">It exports clean.</span></p>
-        <p class="close">You can't clean what you can't see.</p>
-      </div>
+      <p class="closer">You can't clean what you can't see.</p>
       <div class="ask">
         <span class="lbl">TURN THIS ON</span>
         <p>Press Ctrl+Shift+8, read one chapter with the marks on, and delete every tab, double space and empty paragraph you find.</p>
@@ -447,8 +462,8 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
     </section>
 
-<section class="sheet bb">
-      <h2 class="sr">Page breaks explainer page: tapping Enter until the text reaches a new page leaves empty paragraphs behind, and because a Kindle reflows text those empty paragraphs turn into blank screens in the middle of a chapter. One page break does the same job on any device.</h2>
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Page breaks page: pressing Enter until the text drops onto a fresh page leaves empty paragraphs behind, and a reader that reflows the text turns them into blank screens in the middle of a chapter. A page break says the same thing in a way that survives, because it starts the next thing on a new page wherever the last one ends.</h2>
       <div class="tab"></div>
       <div class="top">
         <div class="eyebrow"><b>One Page, One Fix</b> · No. 02</div>
@@ -457,55 +472,56 @@
       <h1 class="title">Page breaks, not Enter</h1>
       <div class="sub">Why blank screens show up mid-chapter</div>
       <hr class="rule">
+      <p class="lede">Let's say chapter four ends halfway down the page, so you tap Enter until the cursor drops onto a fresh one.</p>
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: two rows. In the first, twelve presses of Enter go through the reader, which reflows the text, and end in blank pages in the middle of a chapter. In the second, one page break goes through the same reader and ends with the chapter starting clean.">
-          <defs>
-            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: two rows. In the first, a run of empty paragraphs goes through a reader that reflows the text and comes out as a blank screen in the middle of a chapter. In the second, a single page break goes through the same reader and comes out as a chapter that opens at the top of a page, at any font size.">
+          <defs><filter id="pb" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+            <marker id="apb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 1L9 5L0 9" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 
-          <text x="24" y="14" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">TAPPING ENTER</text>
-          <rect x="24" y="26" width="150" height="54" rx="12" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="99" y="49" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#DC2626">Enter × 12</text>
-          <text x="99" y="64" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">to reach a new page</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">TWELVE TAPS OF ENTER</text>
+          <rect x="0" y="28" width="196" height="150" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#pb)"/>
+          <text x="18" y="56" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#1A1A2E">…and the boats were gone.</text>
+          <text x="18" y="84" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#DC2626">¶ ¶ ¶ ¶ ¶ ¶</text>
+          <text x="18" y="106" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#DC2626">¶ ¶ ¶ ¶ ¶ ¶</text>
+          <text x="18" y="140" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#1A1A2E">Chapter Five</text>
+          <text x="18" y="166" style="font-family:'Inter',sans-serif;font-size:11px;fill:#DC2626">empty paragraphs, not a break</text>
 
-          <rect x="220" y="26" width="150" height="54" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="295" y="49" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">The Kindle</text>
-          <text x="295" y="64" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">reflows the text</text>
+          <line x1="212" y1="104" x2="252" y2="104" stroke="#C7CBD6" stroke-width="1.5" marker-end="url(#apb)"/>
+          <rect x="262" y="60" width="68" height="88" rx="8" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="296" y="100" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the reader</text>
+          <text x="296" y="116" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">reflows it</text>
+          <line x1="340" y1="104" x2="380" y2="104" stroke="#C7CBD6" stroke-width="1.5" marker-end="url(#apb)"/>
 
-          <rect x="416" y="26" width="150" height="54" rx="12" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="491" y="49" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#DC2626">Blank screens</text>
-          <text x="491" y="64" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">inside the chapter</text>
+          <rect x="392" y="28" width="200" height="150" rx="10" fill="#F7F8FA" stroke="#F8D6D6" stroke-width="1" filter="url(#pb)"/>
+          <text x="492" y="108" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">a blank screen,</text>
+          <text x="492" y="128" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">mid-chapter</text>
 
-          <line x1="174" y1="53" x2="220" y2="53" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-          <line x1="370" y1="53" x2="416" y2="53" stroke="#DC2626" stroke-width="1.75" marker-end="url(#ar)"/>
+          <text x="0" y="232" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">ONE PAGE BREAK</text>
+          <rect x="0" y="244" width="196" height="150" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#pb)"/>
+          <text x="18" y="272" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#1A1A2E">…and the boats were gone.</text>
+          <rect x="18" y="292" width="160" height="24" rx="6" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="98" y="308" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">page break before</text>
+          <text x="18" y="344" style="font-family:'JetBrains Mono',monospace;font-size:13px;fill:#1A1A2E">Chapter Five</text>
+          <text x="18" y="372" style="font-family:'Inter',sans-serif;font-size:11px;fill:#0D9488">set once, on the heading style</text>
 
-          <text x="24" y="104" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">ONE PAGE BREAK</text>
-          <rect x="24" y="116" width="150" height="54" rx="12" fill="#EEF0FE" stroke="#D5D8FA" stroke-width="1" filter="url(#cs)"/>
-          <text x="99" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#4F46E5">Page break</text>
-          <text x="99" y="154" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:11px;fill:#6366F1">Ctrl + Enter</text>
+          <line x1="212" y1="320" x2="252" y2="320" stroke="#C7CBD6" stroke-width="1.5" marker-end="url(#apb)"/>
+          <rect x="262" y="276" width="68" height="88" rx="8" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="296" y="316" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">the reader</text>
+          <text x="296" y="332" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">reflows it</text>
+          <line x1="340" y1="320" x2="380" y2="320" stroke="#C7CBD6" stroke-width="1.5" marker-end="url(#apb)"/>
 
-          <rect x="220" y="116" width="150" height="54" rx="12" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="295" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">The Kindle</text>
-          <text x="295" y="154" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">reflows the text</text>
+          <rect x="392" y="244" width="200" height="150" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#pb)"/>
+          <text x="412" y="278" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#1A1A2E">Chapter Five</text>
+          <rect x="412" y="298" width="160" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="412" y="314" width="160" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="412" y="330" width="112" height="5" rx="2.5" fill="#CDEFE8"/>
+          <text x="412" y="372" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">opens at the top, at any size</text>
 
-          <rect x="416" y="116" width="150" height="54" rx="12" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
-          <text x="491" y="139" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;fill:#0D9488">Chapter opens</text>
-          <text x="491" y="154" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#5B6472">on a fresh screen</text>
-
-          <line x1="174" y1="143" x2="220" y2="143" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-          <line x1="370" y1="143" x2="416" y2="143" stroke="#94A3B8" stroke-width="1.75" marker-end="url(#ar)"/>
-
-          <text x="296" y="192" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Same reader, same file. One of them survives it.</text>
+          <text x="0" y="422" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">The taps only look like a break on the screen you typed them on.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say chapter four ends halfway down the page, so you tap Enter until the cursor drops onto a fresh one.</p>
-        <p>Those taps are empty paragraphs. A Kindle rebuilds the text for the reader's font size, so the chapter stops ending where it did for you, and they land <span class="bad">as blank screens mid-chapter</span>.</p>
-        <p>A page break says it differently. <span class="hl">Start the next thing on a new page, wherever this one finishes.</span> <span class="good">Every chapter opens clean.</span></p>
-        <p class="close">Enter moves the text. A break moves the page.</p>
-      </div>
+      <p class="closer">Enter moves the text. A break moves the page.</p>
       <div class="ask">
         <span class="lbl">SWAP THEM OUT</span>
         <p>Delete the runs of empty paragraphs, then set "page break before" on your Heading 1 style once.</p>
@@ -513,49 +529,73 @@
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
     </section>
 
-<section class="sheet bb">
-      <h2 class="sr">Font choice explainer page: a book needs one face for the body and one for headings, and on a Kindle the reader can swap the body font anyway, so the choice matters most in print.</h2>
-      <div class="tab"></div>
-      <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 03</div>
-        <span class="pill">Manuscript &amp; typography</span>
+<section class="sheet bb plate">
+      <h2 class="sr">Choosing a book font page: a book needs one face for the body and one for headings, doing different jobs. In print both are exactly what prints; on most screens the reader can replace the body face with one of their own, so the face chosen for the body may never reach them.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 03</div>
+          <span class="pill">Manuscript &amp; typography</span>
+        </div>
+        <h1 class="title">Choosing a book font</h1>
       </div>
-      <h1 class="title">Choosing a book font</h1>
-      <div class="sub">One for the body, one for headings</div>
-      <hr class="rule">
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the same sentence set twice, once in a serif face and once in a sans-serif face, above a note that a Kindle reader can override the body font with their own.">
-          <defs>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: two faces doing two jobs. A serif face set as body text, in long lines meant to be read for an hour, and a display face set as a chapter heading, meant to be seen once. Below, the same body paragraph as the reader may see it after swapping the font on their device, and a note that print keeps exactly what was set.">
+          <defs><filter id="cbf" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
 
-          <text x="24" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">SERIF, FOR A LONG READ ON PAPER</text>
-          <rect x="24" y="26" width="544" height="52" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="48" y="58" style="font-family:Georgia,'Times New Roman',serif;font-size:17px;fill:#1A1A2E">She read the whole chapter without noticing the type.</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">TWO FACES, TWO JOBS</text>
 
-          <text x="24" y="102" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">SANS, FOR HEADINGS AND SCREENS</text>
-          <rect x="24" y="112" width="544" height="52" rx="13" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="48" y="144" style="font-family:'Inter',sans-serif;font-size:17px;fill:#1A1A2E">She read the whole chapter without noticing the type.</text>
+          <rect x="0" y="28" width="288" height="210" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cbf)"/>
+          <text x="20" y="58" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">THE BODY FACE</text>
+          <text x="20" y="92" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">The tide went out at dawn and</text>
+          <text x="20" y="114" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">took the boats with it, and the</text>
+          <text x="20" y="136" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">harbour lay open like a hand.</text>
+          <text x="20" y="180" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">read for an hour at a time</text>
+          <text x="20" y="204" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">so it has to disappear</text>
 
-          <text x="296" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Print keeps your choice. A Kindle reader can keep theirs.</text>
+          <rect x="304" y="28" width="288" height="210" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cbf)"/>
+          <text x="324" y="58" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">THE HEADING FACE</text>
+          <text x="324" y="112" style="font-family:'Space Grotesk',sans-serif;font-size:27px;font-weight:600;fill:#1A1A2E">Chapter Five</text>
+          <text x="324" y="180" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">seen once, for a second</text>
+          <text x="324" y="204" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">so it can have a voice</text>
+
+          <line x1="0" y1="278" x2="592" y2="278" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="310" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">AND ON MOST SCREENS, THE BODY FACE IS A SUGGESTION</text>
+
+          <rect x="0" y="326" width="288" height="180" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cbf)"/>
+          <text x="20" y="358" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">what you set</text>
+          <text x="20" y="392" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">The tide went out at dawn</text>
+          <text x="20" y="414" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#1A1A2E">and took the boats with it.</text>
+          <text x="20" y="470" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">the face you chose</text>
+
+          <rect x="304" y="326" width="288" height="180" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1" filter="url(#cbf)"/>
+          <text x="324" y="358" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">what they read</text>
+          <text x="324" y="392" style="font-family:'Inter',sans-serif;font-size:14px;fill:#1A1A2E">The tide went out at dawn</text>
+          <text x="324" y="414" style="font-family:'Inter',sans-serif;font-size:14px;fill:#1A1A2E">and took the boats with it.</text>
+          <text x="324" y="470" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">their own, one tap away</text>
+
+          <rect x="0" y="536" width="592" height="76" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="20" y="564" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">Print keeps exactly what you set</text>
+          <text x="20" y="588" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Which is where the choice earns its afternoon. On screen, two faces used consistently</text>
+          <text x="20" y="606" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">still look designed, whichever one survives.</text>
+
+          <text x="0" y="664" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">A third face is where a book starts to look assembled rather than made.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say you pick a font because the title looks good in it.</p>
-        <p>A body face and a display face do different jobs, and on a Kindle the reader can swap your body font for their own, so <span class="bad">the face you agonised over may never reach them</span>.</p>
-        <p><span class="hl">Pick one face for the body, one for headings, then stop.</span> Print keeps exactly what you set. <span class="good">Two faces used consistently look designed.</span></p>
-        <p class="close">The font that always survives is the printed one.</p>
+      <div class="takeaway">
+        <p><span class="hl">One face for the body, one for headings, then stop.</span> The font that always survives is the printed one.</p>
       </div>
-      <div class="ask">
-        <span class="lbl">PICK TWO</span>
-        <p>Choose one body face and one heading face, set them in your styles, and don't add a third anywhere in the book.</p>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">PICK TWO</span>
+          <p>Choose one body face and one heading face, set them in your styles, and don't add a third anywhere in the book.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
       </div>
-      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
     </section>
 
-<section class="sheet bb">
-      <h2 class="sr">Spacing and indents explainer page: a first-line indent and a blank line between paragraphs both say the same thing, so using both reads as amateur. Pick one and set it on the paragraph style.</h2>
+<section class="sheet bb roomy figure">
+      <h2 class="sr">Spacing and indents page: an indent and a blank line both say the same thing, that a new paragraph starts here, so using both says it twice. Pick one, set it on the paragraph style rather than with the Tab key, and every paragraph in the book behaves the same way.</h2>
       <div class="tab"></div>
       <div class="top">
         <div class="eyebrow"><b>One Page, One Fix</b> · No. 04</div>
@@ -564,95 +604,138 @@
       <h1 class="title">Spacing and indents</h1>
       <div class="sub">Indent or space, never both</div>
       <hr class="rule">
+      <p class="lede">Let's say you indent every paragraph and add a blank line.</p>
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: two blocks of paragraph lines. The first uses an indent and a blank line together and is marked as wrong. The second uses one indent only, with no gap, and is marked as right.">
-          <defs>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three blocks of paragraphs. The first uses an indent and a blank line together, which says the same thing twice and leaves gaps that stack up on a reflowing screen. The second uses indents alone, the way fiction is set. The third uses space between paragraphs alone, the way non-fiction is set.">
+          <defs><filter id="si" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
 
-          <rect x="24" y="26" width="262" height="128" rx="13" fill="#FEF1F1" stroke="#F8D6D6" stroke-width="1" filter="url(#cs)"/>
-          <text x="44" y="48" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#DC2626">INDENT AND A GAP</text>
-          <rect x="66" y="60" width="200" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="44" y="72" width="222" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="66" y="100" width="200" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="44" y="112" width="222" height="5" rx="2.5" fill="#CBD2DC"/>
-          <text x="155" y="140" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#DC2626">the same thing, said twice</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">BOTH AT ONCE</text>
+          <rect x="0" y="28" width="186" height="240" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#si)"/>
+          <rect x="40" y="52" width="128" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="18" y="68" width="150" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="18" y="84" width="96" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="40" y="124" width="128" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="18" y="140" width="150" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="18" y="156" width="112" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="40" y="196" width="128" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="18" y="212" width="150" height="5" rx="2.5" fill="#E7E9EF"/>
+          <path d="M24 96 L24 116" stroke="#DC2626" stroke-width="1.5"/>
+          <path d="M24 168 L24 188" stroke="#DC2626" stroke-width="1.5"/>
+          <text x="18" y="252" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">indent and a gap: said twice</text>
 
-          <rect x="306" y="26" width="262" height="128" rx="13" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1" filter="url(#cs)"/>
-          <text x="326" y="48" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#0D9488">INDENT ONLY</text>
-          <rect x="348" y="60" width="200" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="326" y="72" width="222" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="348" y="84" width="200" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="326" y="96" width="222" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="348" y="108" width="160" height="5" rx="2.5" fill="#CBD2DC"/>
-          <text x="437" y="140" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#0D9488">one signal, every time</text>
+          <text x="203" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">INDENTS ONLY</text>
+          <rect x="203" y="28" width="186" height="240" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#si)"/>
+          <rect x="243" y="52" width="128" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="221" y="68" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="221" y="84" width="96" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="243" y="100" width="128" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="221" y="116" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="221" y="132" width="112" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="243" y="148" width="128" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="221" y="164" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="221" y="180" width="86" height="5" rx="2.5" fill="#CDEFE8"/>
+          <text x="221" y="230" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">how fiction is set</text>
+          <text x="221" y="252" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">no gaps to stack up</text>
 
-          <text x="296" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">A new paragraph only needs announcing once.</text>
+          <text x="406" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">SPACE ONLY</text>
+          <rect x="406" y="28" width="186" height="240" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#si)"/>
+          <rect x="424" y="52" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="68" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="84" width="96" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="116" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="132" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="148" width="112" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="180" width="150" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="424" y="196" width="128" height="5" rx="2.5" fill="#CDEFE8"/>
+          <text x="424" y="230" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">how non-fiction is set</text>
+          <text x="424" y="252" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">one signal, once</text>
+
+          <rect x="0" y="300" width="592" height="76" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="328" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#4F46E5">Set it on the style, never with the Tab key</text>
+          <text x="20" y="352" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">A tab is a character in the file. An indent set on the paragraph style is a rule, and a rule can</text>
+          <text x="20" y="370" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">be changed for the whole book in one place.</text>
+
+          <text x="0" y="418" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">On a reflowing screen the doubled gaps stack up, and the book starts to look homemade.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say you indent every paragraph and add a blank line.</p>
-        <p>Both say the same thing: a new paragraph starts here. Doing both reads as homemade, and on a reflowing screen <span class="bad">the gaps stack up</span>.</p>
-        <p><span class="hl">Pick one. Indents suit fiction, space suits non-fiction.</span> Set it on the style, never with the Tab key. <span class="good">Then every paragraph behaves.</span></p>
-        <p class="close">Two signals for one thing is one too many.</p>
-      </div>
+      <p class="closer">Two signals for one thing is one too many.</p>
       <div class="ask">
         <span class="lbl">SET THE STYLE</span>
-        <p>Open your body paragraph style and pick one: a first-line indent, or space after. Then delete the tabs and blank lines doing the other job.</p>
+        <p>Open your body paragraph style and pick one: a first-line indent, or space after. Then delete the tabs and blank lines doing the same job by hand.</p>
       </div>
       <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
     </section>
 
-<section class="sheet bb">
-      <h2 class="sr">Headers and footers explainer page: running heads and page numbers belong to print and are dropped by a reflowing e-reader, which counts progress instead. Section breaks are what keep the front matter unnumbered.</h2>
-      <div class="tab"></div>
-      <div class="top">
-        <div class="eyebrow"><b>One Page, One Fix</b> · No. 05</div>
-        <span class="pill">Manuscript &amp; typography</span>
+<section class="sheet bb plate">
+      <h2 class="sr">Headers and footers page: a printed page carries a running head and a page number, and an e-reader carries neither because the text reflows and there are no fixed pages to number. Section breaks are what let the front matter opt out of the numbering, so the body can start at its own page one.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 05</div>
+          <span class="pill">Manuscript &amp; typography</span>
+        </div>
+        <h1 class="title">Headers and footers</h1>
       </div>
-      <h1 class="title">Headers and footers</h1>
-      <div class="sub">Print has them. The ebook doesn't.</div>
-      <hr class="rule">
       <div class="diagram">
-        <svg width="100%" viewBox="0 0 592 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a printed page with a running head at the top and a page number at the foot, beside an e-reader screen that has neither and shows a progress reading instead.">
-          <defs>
-            <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
-          </defs>
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a printed page with a running head at the top and a page number at the foot, beside an e-reader screen carrying neither and showing a progress reading instead. Below, the front matter numbered as its own section so the body can start at page one, which is what section breaks are for.">
+          <defs><filter id="hf" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter></defs>
 
-          <text x="24" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">ON PAPER</text>
-          <rect x="24" y="26" width="238" height="132" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <text x="143" y="46" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#B45309">Chapter Four</text>
-          <line x1="44" y1="54" x2="242" y2="54" stroke="#EFDCB6" stroke-width="1"/>
-          <rect x="44" y="68" width="198" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="44" y="82" width="198" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="44" y="96" width="160" height="5" rx="2.5" fill="#CBD2DC"/>
-          <line x1="44" y1="120" x2="242" y2="120" stroke="#EFDCB6" stroke-width="1"/>
-          <text x="143" y="138" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#B45309">61</text>
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">PAPER</text>
+          <rect x="0" y="28" width="288" height="250" rx="4" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#hf)"/>
+          <text x="24" y="56" style="font-family:Georgia,'Times New Roman',serif;font-size:11px;letter-spacing:1px;fill:#5B6472">THE HARBOUR BOOK</text>
+          <text x="264" y="56" text-anchor="end" style="font-family:Georgia,'Times New Roman',serif;font-size:11px;letter-spacing:1px;fill:#5B6472">CHAPTER FIVE</text>
+          <line x1="24" y1="68" x2="264" y2="68" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="24" y="92" width="240" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="24" y="110" width="240" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="24" y="128" width="240" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="24" y="146" width="184" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="24" y="176" width="240" height="5" rx="2.5" fill="#E7E9EF"/>
+          <rect x="24" y="194" width="212" height="5" rx="2.5" fill="#E7E9EF"/>
+          <text x="144" y="252" text-anchor="middle" style="font-family:Georgia,'Times New Roman',serif;font-size:12px;fill:#5B6472">112</text>
 
-          <text x="330" y="16" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">ON A SCREEN</text>
-          <rect x="330" y="26" width="238" height="132" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#cs)"/>
-          <rect x="350" y="50" width="198" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="350" y="64" width="198" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="350" y="78" width="198" height="5" rx="2.5" fill="#CBD2DC"/>
-          <rect x="350" y="92" width="130" height="5" rx="2.5" fill="#CBD2DC"/>
-          <text x="449" y="136" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11px;fill:#0D9488">42% · Location 1204</text>
+          <text x="304" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">A SCREEN</text>
+          <rect x="304" y="28" width="288" height="250" rx="12" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#hf)"/>
+          <rect x="328" y="92" width="240" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="328" y="110" width="240" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="328" y="128" width="240" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="328" y="146" width="184" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="328" y="176" width="240" height="5" rx="2.5" fill="#CDEFE8"/>
+          <rect x="328" y="194" width="212" height="5" rx="2.5" fill="#CDEFE8"/>
+          <text x="328" y="252" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">62% · 14 minutes left in this chapter</text>
+          <text x="328" y="60" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">nothing at the top, and nothing at the foot</text>
 
-          <text x="296" y="188" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#0D9488">Paper counts pages. A screen counts progress.</text>
+          <line x1="0" y1="316" x2="592" y2="316" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="348" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">WHAT THE SECTION BREAK IS FOR</text>
+
+          <rect x="0" y="364" width="186" height="150" rx="10" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="93" y="404" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#1A1A2E">Front matter</text>
+          <text x="93" y="436" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">title, copyright,</text>
+          <text x="93" y="458" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">contents</text>
+          <text x="93" y="490" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12px;fill:#4F46E5">no number at all</text>
+
+          <text x="196" y="444" style="font-family:'Inter',sans-serif;font-size:15px;fill:#C7CBD6">→</text>
+
+          <rect x="222" y="364" width="370" height="150" rx="10" fill="#FFFFFF" stroke="#DDD8FE" stroke-width="1.5"/>
+          <text x="407" y="404" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#4F46E5">The body, numbered from its own page one</text>
+          <text x="407" y="440" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">A section break is what lets the two halves disagree.</text>
+          <text x="407" y="462" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">Unlink the header and footer from the section before,</text>
+          <text x="407" y="484" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">or Word numbers your title page as page one.</text>
+
+          <text x="0" y="570" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">The ebook drops headers and footers by itself. Nothing you do in Word survives into it,</text>
+          <text x="0" y="590" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">which is why a page number typed into the text reads as a stray number on a screen.</text>
+          <text x="0" y="634" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">So this is a print job. Do it once, in the print file, and leave the EPUB alone.</text>
         </svg>
       </div>
-      <hr class="rule">
-      <div class="explain">
-        <p>Let's say you number every page in Word, title page included.</p>
-        <p>Print wants most of that, but not on the title or copyright pages. An ebook wants none of it: once the text reflows to the reader's font size <span class="bad">there are no fixed pages left to number</span>.</p>
-        <p><span class="hl">Section breaks are what let the front matter opt out.</span> Number the body from its own page one. <span class="good">The ebook drops headers and footers by itself.</span></p>
-        <p class="close">Paper counts pages. A screen counts progress.</p>
+      <div class="takeaway">
+        <p><span class="hl">Paper counts pages. A screen counts progress.</span> Number the body from its own page one, and let the ebook drop the rest.</p>
       </div>
-      <div class="ask">
-        <span class="lbl">SPLIT THE SECTIONS</span>
-        <p>Put a section break after the front matter, unlink its header and footer from the section before, and start the numbering at chapter one.</p>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">SPLIT THE SECTIONS</span>
+          <p>Put a section break after the front matter, unlink its header and footer from the section before, and start the numbering at the first chapter.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
       </div>
-      <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Manuscript &amp; typography</span></div>
     </section>
 
 <section class="sheet bb">
