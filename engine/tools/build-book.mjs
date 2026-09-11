@@ -125,16 +125,29 @@ const copyCfg = book.copyright || {};
 const TOC_MAX_ROWS = 25;              // rows that fit one contents sheet
 const INDEX_MAX_PER_PAGE = 91;        // names that fit one index sheet (3 columns)
 
-const partRows = (p) => p.titles.length + 1;   // a header row + one row per page
+/* A bin is one contents sheet: a list of {part, titles, continued}. Packing whole
+   parts was enough until a part grew past a sheet on its own, and then that sheet
+   just overflowed. Parts split across sheets now, and the header is repeated on
+   the continuation so a reader landing there knows where they are. */
 const tocBins = [];
 if (B.wantContents) {
   let cur = [], rows = 0;
+  const newSheet = () => { if (cur.length) tocBins.push(cur); cur = []; rows = 0; };
   for (const p of parts) {
-    const r = partRows(p);
-    if (cur.length && rows + r > TOC_MAX_ROWS) { tocBins.push(cur); cur = []; rows = 0; }
-    cur.push(p); rows += r;
+    let rest = p.titles;
+    let continued = false;
+    while (rest.length) {
+      if (rows + 2 > TOC_MAX_ROWS) newSheet();      // a header alone at the foot helps nobody
+      const room = TOC_MAX_ROWS - rows - 1;         // minus the header row
+      const take = rest.slice(0, room);
+      cur.push({ part: p, titles: take, continued });
+      rows += take.length + 1;
+      rest = rest.slice(room);
+      continued = true;
+      if (rest.length) newSheet();
+    }
   }
-  if (cur.length) tocBins.push(cur);
+  newSheet();
 }
 const contentsPages = tocBins.length;
 const indexPages = B.wantIndex ? Math.max(1, Math.ceil(allTitles.length / INDEX_MAX_PER_PAGE)) : 0;
@@ -213,11 +226,13 @@ const dividerSection = (p, i) => {
     </section>`;
 };
 
-const tocPart = (p, i) => {
-  const rows = p.titles.map((t) =>
+const tocPart = ({ part: p, titles, continued }) => {
+  const i = parts.indexOf(p);
+  const rows = titles.map((t) =>
     `<div class="toc-row"><span class="nm">${esc(t)}</span><span class="pg">${pageOf[t]}</span></div>`).join('\n            ');
+  const name = `Part ${i + 1} · ${esc(p.name)}` + (continued ? ' <span class="cont">continued</span>' : '');
   return `<div class="toc-part">
-            <div class="toc-ph"><span class="pn">Part ${i + 1} · ${esc(p.name)}</span><span class="pg">${partPageOf.get(i)}</span></div>
+            <div class="toc-ph"><span class="pn">${name}</span>${continued ? '' : `<span class="pg">${partPageOf.get(i)}</span>`}</div>
             ${rows}
           </div>`;
 };
@@ -237,7 +252,7 @@ const listPage = (cls, label, inner, withTitle) => `    <section class="sheet gp
 
 const contentsSections = tocBins.map((bin, i) =>
   listPage('toc', 'Contents',
-    `<div class="toc-list">\n          ${bin.map((p) => tocPart(p, parts.indexOf(p))).join('\n          ')}\n        </div>`,
+    `<div class="toc-list">\n          ${bin.map(tocPart).join('\n          ')}\n        </div>`,
     i === 0));
 
 const alpha = allTitles.slice().sort((a, b) =>
@@ -364,6 +379,7 @@ const genCss = `    /* =========================================================
     .gp.toc .toc-part:first-child{ margin-top:2px; }
     .gp.toc .toc-ph{ display:flex; align-items:baseline; gap:10px; line-height:1.4; }
     .gp.toc .toc-ph .pn{ flex:1; font-family:"Space Grotesk",sans-serif; font-size:14.5px; font-weight:600; color:var(--ink); }
+    .gp.toc .toc-ph .cont{ font-family:"Inter",sans-serif; font-size:11.5px; font-weight:400; color:var(--muted); }
     .gp.toc .toc-row{ display:flex; align-items:baseline; gap:12px; margin-top:6px; padding-left:3px; line-height:1.4; }
     .gp.toc .toc-row .nm{ flex:1; font-size:13.5px; color:var(--ink); }
     .gp .pg{ font-variant-numeric:tabular-nums; font-size:13px; color:var(--muted); }

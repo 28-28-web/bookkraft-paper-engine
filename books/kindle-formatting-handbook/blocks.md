@@ -978,33 +978,33 @@ Advanced formatting · diagram
 - **Keyword:** manuscript consistency checker names
 - **Audio:** BOOKKRAFTAI.COM/B93
 
-#### Formatting a whole series
+#### Series formatting
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (one series template applied across every book in the set)
-- **Social:** <one-line hook>
+- **Social:** Book two is book one with the words swapped. Everything else belongs in a template.
 - **Keyword:** format book series consistent style
 - **Audio:** BOOKKRAFTAI.COM/B94
 
-#### Read-aloud media overlays
+#### Read-aloud
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (text and audio synced, the line highlighting itself)
-- **Social:** <one-line hook>
+- **Social:** A device reads any book for free. An overlay is your voice, and it has to be made.
 - **Keyword:** epub3 media overlay read aloud
 - **Audio:** BOOKKRAFTAI.COM/B95
 
-#### Glossary and index links
+#### Glossary and index
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (an index term jumping to its place in the text)
-- **Social:** <one-line hook>
+- **Social:** An index entry that still says page 112 is a dead end. Point it at the text instead.
 - **Keyword:** glossary index formatting epub
 - **Audio:** BOOKKRAFTAI.COM/B96
 
@@ -1024,7 +1024,7 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (light against dark mode, contrast compared)
-- **Social:** <one-line hook>
+- **Social:** A white box on a dark page is a lamp. Set only the colours you actually mean.
 - **Keyword:** dark mode epub css kindle
 - **Audio:** BOOKKRAFTAI.COM/B98
 
@@ -1038,13 +1038,13 @@ Advanced formatting · diagram
 - **Keyword:** google docs to epub kindle clean
 - **Audio:** BOOKKRAFTAI.COM/B99
 
-#### The pre-upload QA checklist
+#### Before you upload
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a 15-point pre-submission QA checklist)
-- **Social:** <one-line hook>
+- **Social:** None of it is new. It is the book you already made, checked in the order that finds things.
 - **Keyword:** ebook formatting qa checklist before kdp
 - **Audio:** BOOKKRAFTAI.COM/B100
 

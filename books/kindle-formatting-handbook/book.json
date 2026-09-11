@@ -153,7 +153,12 @@
         "Bengali on Kindle",
         "Workbooks",
         "ONIX metadata",
-        "Names and spelling"
+        "Names and spelling",
+        "Series formatting",
+        "Read-aloud",
+        "Glossary and index",
+        "Dark mode",
+        "Before you upload"
       ]
     }
   ],
@@ -176,7 +181,6 @@
       "The print test read",
       "Inside an EPUB",
       "The NCX file",
-      "HTML TOC vs logical TOC",
       "Media queries",
       "Diagrams as SVG",
       "EPUBCheck",
@@ -189,7 +193,6 @@
       "The stylesheet",
       "The cover image",
       "Kindle Previewer",
-      "Splitting chapters into files",
       "Special characters",
       "Reader settings",
       "A perfect B5 page",
@@ -235,7 +238,6 @@
       "Device testing",
       "Error codes",
       "MOBI is dead",
-      "Tables that break on mobile",
       "Embedding a font",
       "Poetry line breaks",
       "Code blocks",
@@ -247,18 +249,17 @@
       "Updating a book",
       "A heavy EPUB file",
       "ONIX metadata",
-      "One ISBN per format",
       "Choosing a trim size",
       "Pages and locations",
       "Front matter",
       "Names and spelling",
-      "Formatting a whole series",
-      "Read-aloud media overlays",
-      "Glossary and index links",
+      "Series formatting",
+      "Read-aloud",
+      "Glossary and index",
       "Comics and manga",
       "Dark mode",
       "Google Docs",
-      "The pre-upload QA checklist"
+      "Before you upload"
     ],
     "sampler": [
       "Manuscript hygiene",
