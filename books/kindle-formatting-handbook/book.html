@@ -153,7 +153,7 @@
           <hr class="gp-rule">
           <div class="cv-meta">
             <span class="cv-author">Fateh</span>
-            <span class="cv-count">86 blocks</span>
+            <span class="cv-count">91 blocks</span>
           </div>
           <p class="cv-note">One concept per page. One diagram per concept.</p>
         </div>
@@ -341,6 +341,11 @@
             <div class="toc-row"><span class="nm">Google Docs</span><span class="pg">97</span></div>
             <div class="toc-row"><span class="nm">Updating a book</span><span class="pg">98</span></div>
             <div class="toc-row"><span class="nm">Pages and locations</span><span class="pg">99</span></div>
+            <div class="toc-row"><span class="nm">Right-to-left books</span><span class="pg">100</span></div>
+            <div class="toc-row"><span class="nm">Bengali on Kindle</span><span class="pg">101</span></div>
+            <div class="toc-row"><span class="nm">Workbooks</span><span class="pg">102</span></div>
+            <div class="toc-row"><span class="nm">ONIX metadata</span><span class="pg">103</span></div>
+            <div class="toc-row"><span class="nm">Names and spelling</span><span class="pg">104</span></div>
           </div>
         </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>One Page, One Fix: The Kindle Formatting Handbook</span></div>
@@ -4386,6 +4391,11 @@
             <li><span class="n">21</span><span class="nm">Google Docs</span></li>
             <li><span class="n">22</span><span class="nm">Updating a book</span></li>
             <li><span class="n">23</span><span class="nm">Pages and locations</span></li>
+            <li><span class="n">24</span><span class="nm">Right-to-left books</span></li>
+            <li><span class="n">25</span><span class="nm">Bengali on Kindle</span></li>
+            <li><span class="n">26</span><span class="nm">Workbooks</span></li>
+            <li><span class="n">27</span><span class="nm">ONIX metadata</span></li>
+            <li><span class="n">28</span><span class="nm">Names and spelling</span></li>
           </ol>
         </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>Edition 1.0</span></div>
@@ -5734,6 +5744,367 @@
       </div>
     </section>
 
+<section class="sheet bb plate">
+      <h2 class="sr">Right-to-left books page: a right-to-left book turns the other way, which is set on the spine as page-progression-direction and on the html element as dir. Numbers and Latin words inside the text stay left to right on their own, and no amount of right-aligned text makes a left-to-right book into a right-to-left one.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 87</div>
+          <span class="pill">Advanced formatting</span>
+        </div>
+        <h1 class="title">Right-to-left books</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a left-to-right book opens at the left and its pages advance to the right; a right-to-left book opens at the other edge and advances the other way. Two declarations set it: page-progression-direction on the spine and dir on the html element. Below, a line of right-to-left text containing a Latin title and a number, both of which run left to right inside it without being forced.">
+          <defs><filter id="rl" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1A1A2E" flood-opacity="0.08"/></filter>
+            <marker id="arl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 1L9 5L0 9" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#5B6472">WHICH WAY THE BOOK RUNS</text>
+
+          <rect x="0" y="30" width="288" height="180" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#rl)"/>
+          <rect x="20" y="52" width="60" height="120" rx="2" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="86" y="52" width="60" height="120" rx="2" fill="#F1F2F6" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="152" y="52" width="60" height="120" rx="2" fill="#F7F8FA" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="14" y="46" width="6" height="132" fill="#5B6472"/>
+          <line x1="30" y1="192" x2="210" y2="192" stroke="#5B6472" stroke-width="1.5" marker-end="url(#arl)"/>
+          <text x="20" y="30" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">left to right</text>
+
+          <rect x="304" y="30" width="288" height="180" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#rl)"/>
+          <rect x="380" y="52" width="60" height="120" rx="2" fill="#F7F8FA" stroke="#E7E9EF" stroke-width="1"/>
+          <rect x="446" y="52" width="60" height="120" rx="2" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <rect x="512" y="52" width="60" height="120" rx="2" fill="#ECFBF7" stroke="#CDEFE8" stroke-width="1"/>
+          <rect x="572" y="46" width="6" height="132" fill="#0D9488"/>
+          <line x1="562" y1="192" x2="382" y2="192" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arl)"/>
+          <text x="504" y="30" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">right to left</text>
+
+          <text x="0" y="252" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">TWO DECLARATIONS, AND THEY ARE NOT THE SAME ONE</text>
+          <rect x="0" y="266" width="592" height="52" rx="10" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="18" y="288" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">&lt;spine <tspan fill="#4F46E5">page-progression-direction="rtl"</tspan>&gt;</text>
+          <text x="18" y="308" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">in the OPF: which way the pages advance</text>
+
+          <rect x="0" y="326" width="592" height="52" rx="10" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="18" y="348" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">&lt;html <tspan fill="#4F46E5">dir="rtl" lang="ar"</tspan>&gt;</text>
+          <text x="18" y="368" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">in every chapter: which way the words run</text>
+
+          <line x1="0" y1="410" x2="592" y2="410" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="442" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">MIXED TEXT SORTS ITSELF OUT</text>
+          <rect x="0" y="456" width="592" height="112" rx="10" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#rl)"/>
+          <text x="572" y="492" text-anchor="end" style="font-family:'Inter',sans-serif;font-size:15px;fill:#1A1A2E">مرحبا Moby-Dick 1851 نهاية</text>
+          <text x="18" y="528" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">The line runs right to left, and "Moby-Dick" and "1851" keep their own direction inside it.</text>
+          <text x="18" y="548" style="font-family:'Inter',sans-serif;font-size:12px;fill:#5B6472">That is the bidi algorithm: never reverse anything by hand, and never fake it with spaces.</text>
+
+          <rect x="0" y="588" width="592" height="76" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="20" y="616" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#DC2626">Right-aligned text is not a right-to-left book</text>
+          <text x="20" y="640" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Without the two declarations the cover opens on the wrong edge, the contents lists</text>
+          <text x="20" y="658" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">backwards, and every page turn goes the way the reader does not expect.</text>
+
+                  </svg>
+      </div>
+      <div class="takeaway">
+        <p>Direction is <span class="hl">a property of the book and of the text</span>, declared twice. It is not a paragraph you aligned to the right.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">DECLARE IT IN BOTH PLACES</span>
+          <p>Set page-progression-direction on the spine and dir on every chapter's html, then open the book and see which edge it starts at.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+      </div>
+    </section>
+
+<section class="sheet bb plate">
+      <h2 class="sr">Bengali on Kindle page: Bengali letters combine into conjunct forms and the vowel signs sit around the consonant, and all of that shaping lives in the font's own tables. With the right font embedded the line is correct; with no Bengali font on the device the reader gets empty boxes; with a font stripped of its layout tables the conjuncts fall apart into separate letters.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 88</div>
+          <span class="pill">Advanced formatting</span>
+        </div>
+        <h1 class="title">Bengali on Kindle</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: one Bengali sentence shown three ways. Correct, with the conjuncts joined and the vowel signs in place. As empty boxes, when the device has no Bengali font at all. And broken, when a font is present but its shaping tables were stripped, so the conjuncts split into separate letters.">
+          <defs><filter id="bn" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">WITH THE FONT EMBEDDED</text>
+          <rect x="0" y="28" width="592" height="96" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#bn)"/>
+          <text x="20" y="70" style="font-family:'Nirmala UI','Noto Sans Bengali','Shonar Bangla',sans-serif;font-size:23px;fill:#1A1A2E">ক্ষুদ্র বইটি দ্রুত ছাপা হলো।</text>
+          <text x="20" y="102" style="font-family:'Inter',sans-serif;font-size:12px;fill:#0D9488">the conjuncts hold together and the vowel signs sit where they belong</text>
+
+          <text x="0" y="164" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">NO BENGALI FONT ON THE DEVICE</text>
+          <rect x="0" y="176" width="592" height="96" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#bn)"/>
+          <g fill="none" stroke="#9AA1AE" stroke-width="1.5">
+            <rect x="22" y="196" width="16" height="22"/><rect x="42" y="196" width="16" height="22"/>
+            <rect x="62" y="196" width="16" height="22"/><rect x="82" y="196" width="16" height="22"/>
+            <rect x="110" y="196" width="16" height="22"/><rect x="130" y="196" width="16" height="22"/>
+            <rect x="150" y="196" width="16" height="22"/><rect x="178" y="196" width="16" height="22"/>
+            <rect x="198" y="196" width="16" height="22"/><rect x="218" y="196" width="16" height="22"/>
+            <rect x="246" y="196" width="16" height="22"/><rect x="266" y="196" width="16" height="22"/>
+          </g>
+          <text x="20" y="250" style="font-family:'Inter',sans-serif;font-size:12px;fill:#DC2626">every letter is a box: the file asked for a script the device cannot draw</text>
+
+          <text x="0" y="312" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#B45309">A FONT WITH ITS SHAPING STRIPPED</text>
+          <rect x="0" y="324" width="592" height="96" rx="10" fill="#FFFFFF" stroke="#EFDCB6" stroke-width="1" filter="url(#bn)"/>
+          <text x="20" y="366" style="font-family:'Nirmala UI','Noto Sans Bengali','Shonar Bangla',sans-serif;font-size:23px;fill:#1A1A2E">ক ্ ষ ু দ ্ র  ব ই ট ি</text>
+          <text x="20" y="398" style="font-family:'Inter',sans-serif;font-size:12px;fill:#B45309">the letters are all there, in order, and the word is gone</text>
+
+          <rect x="0" y="450" width="592" height="120" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="480" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#4F46E5">The shaping is in the font, not in the text</text>
+          <text x="20" y="508" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Bengali is stored as plain letters and joiners. Which pairs become one conjunct form, and</text>
+          <text x="20" y="528" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">where each vowel sign lands, is decided by tables inside the font file. Subset a font with a</text>
+          <text x="20" y="548" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">tool that throws those tables away and you get the third line.</text>
+
+          <text x="0" y="608" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Embed a Bengali font, keep its layout tables, and read a real chapter on the device itself.</text>
+          <text x="0" y="630" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Turn publisher fonts off while you are there: that is the setting that exposes the second line.</text>
+          <text x="0" y="668" style="font-family:'Inter',sans-serif;font-size:12px;fill:#9AA1AE">This page is printed with whatever Bengali font the machine that built it had, which is the</text>
+          <text x="0" y="686" style="font-family:'Inter',sans-serif;font-size:12px;fill:#9AA1AE">whole problem in one line.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>A Bengali line is not letters in a row. <span class="hl">The shaping lives in the font</span>, so the font has to travel with the book.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">READ IT ON THE DEVICE</span>
+          <p>Open a Bengali chapter on the device itself, switch the publisher font off, and look at the conjuncts.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+      </div>
+    </section>
+
+<section class="sheet bb plate">
+      <h2 class="sr">Workbooks page: an ebook has nowhere for a reader to write. Ruled lines in a reflowable file are decoration, form fields are unreliable and save nothing, so the exercise belongs in the print edition or in a sheet the reader can print, with the ebook linking to it.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 89</div>
+          <span class="pill">Advanced formatting</span>
+        </div>
+        <h1 class="title">Workbooks</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three places an exercise can live. Ruled lines inside a reflowing ebook, which the reader cannot write on. The print edition, where the lines are real paper. And a printable sheet the ebook links to. Below, what a reader can actually do inside an ebook: highlight, note and bookmark.">
+          <defs><filter id="wb" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">LINES IN AN EBOOK</text>
+          <rect x="0" y="28" width="186" height="220" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#wb)"/>
+          <text x="18" y="56" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">What would you keep?</text>
+          <line x1="18" y1="86" x2="168" y2="86" stroke="#E7E9EF" stroke-width="1"/>
+          <line x1="18" y1="112" x2="168" y2="112" stroke="#E7E9EF" stroke-width="1"/>
+          <line x1="18" y1="138" x2="168" y2="138" stroke="#E7E9EF" stroke-width="1"/>
+          <line x1="18" y1="164" x2="168" y2="164" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="18" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">nothing to write with,</text>
+          <text x="18" y="218" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">and the lines move when</text>
+          <text x="18" y="236" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">the type size changes</text>
+
+          <text x="203" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">THE PRINT EDITION</text>
+          <rect x="203" y="28" width="186" height="220" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#wb)"/>
+          <text x="221" y="56" style="font-family:'Inter',sans-serif;font-size:12px;fill:#1A1A2E">What would you keep?</text>
+          <line x1="221" y1="86" x2="371" y2="86" stroke="#B8C0CC" stroke-width="1"/>
+          <line x1="221" y1="112" x2="371" y2="112" stroke="#B8C0CC" stroke-width="1"/>
+          <line x1="221" y1="138" x2="371" y2="138" stroke="#B8C0CC" stroke-width="1"/>
+          <path d="M232 104 C250 96, 262 116, 286 104 S318 92, 340 100" fill="none" stroke="#4F46E5" stroke-width="1.6"/>
+          <text x="221" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">real paper, a real pen,</text>
+          <text x="221" y="218" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">and the page stays put</text>
+
+          <text x="406" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">A SHEET TO PRINT</text>
+          <rect x="406" y="28" width="186" height="220" rx="10" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1" filter="url(#wb)"/>
+          <rect x="440" y="52" width="118" height="120" rx="3" fill="#FFFFFF" stroke="#DDD8FE" stroke-width="1"/>
+          <line x1="454" y1="86" x2="544" y2="86" stroke="#D5DBE4" stroke-width="1"/>
+          <line x1="454" y1="108" x2="544" y2="108" stroke="#D5DBE4" stroke-width="1"/>
+          <line x1="454" y1="130" x2="544" y2="130" stroke="#D5DBE4" stroke-width="1"/>
+          <text x="424" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">one link in the ebook,</text>
+          <text x="424" y="218" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">one page they can print</text>
+          <text x="424" y="236" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">as many times as they like</text>
+
+          <rect x="0" y="286" width="592" height="98" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="20" y="314" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#DC2626">Form fields are not the answer either</text>
+          <text x="20" y="340" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Support for them differs from reader to reader, and where they do appear, nothing keeps</text>
+          <text x="20" y="360" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">what was typed. A workbook whose answers vanish is worse than one that never asked.</text>
+
+          <text x="0" y="428" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">WHAT A READER CAN ACTUALLY DO IN AN EBOOK</text>
+
+          <rect x="0" y="444" width="186" height="120" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="93" y="490" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">Highlight</text>
+          <text x="93" y="518" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">a line worth keeping</text>
+
+          <rect x="203" y="444" width="186" height="120" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="296" y="490" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">Note</text>
+          <text x="296" y="518" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">a few words, saved</text>
+
+          <rect x="406" y="444" width="186" height="120" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="499" y="490" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">Bookmark</text>
+          <text x="499" y="518" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">a place to come back to</text>
+
+          <text x="0" y="608" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Write the exercises so those three are enough: "mark the sentence you disagree with" works</text>
+          <text x="0" y="628" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">in an ebook. "Fill in the table below" does not.</text>
+          <text x="0" y="672" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Decide the surface before you write the exercise, not after.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>An ebook has nowhere to write. <span class="hl">Put the exercise on paper</span>, or write it so a highlight and a note are enough.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">PICK THE SURFACE FIRST</span>
+          <p>Decide where the reader writes before designing the exercise: the print edition, or a sheet they can print.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+      </div>
+    </section>
+
+<section class="sheet bb plate">
+      <h2 class="sr">ONIX metadata page: a book's description lives in three places, the OPF inside the file, the shop's own form, and ONIX, which is the record the book trade passes around. Most self-publishers never write ONIX by hand, but the form they fill in becomes one, so consistency in the form is what reaches libraries and wholesalers.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 90</div>
+          <span class="pill">Advanced formatting</span>
+        </div>
+        <h1 class="title">ONIX metadata</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: three homes for the same facts about a book. The OPF inside the file, which the reader's device reads. The shop's form, which builds the listing. And ONIX, the trade record that reaches wholesalers, libraries and other shops. Below, the fields that travel furthest: title and subtitle, contributors and their roles, the subject codes, the audience and the series.">
+          <defs><filter id="on" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">THE SAME FACTS, IN THREE PLACES</text>
+
+          <rect x="0" y="30" width="186" height="176" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#on)"/>
+          <text x="93" y="62" text-anchor="middle" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">content.opf</text>
+          <text x="93" y="94" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">inside the file</text>
+          <text x="93" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">read by the device</text>
+          <text x="93" y="152" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the reader is holding</text>
+          <text x="93" y="186" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">you, or your tool</text>
+
+          <rect x="203" y="30" width="186" height="176" rx="11" fill="#FFFFFF" stroke="#E7E9EF" stroke-width="1" filter="url(#on)"/>
+          <text x="296" y="62" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#1A1A2E">The shop's form</text>
+          <text x="296" y="94" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">what you typed at upload</text>
+          <text x="296" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">builds the listing</text>
+          <text x="296" y="152" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">people actually see</text>
+          <text x="296" y="186" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">you, every time</text>
+
+          <rect x="406" y="30" width="186" height="176" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1.5" filter="url(#on)"/>
+          <text x="499" y="62" text-anchor="middle" style="font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;fill:#4F46E5">ONIX</text>
+          <text x="499" y="94" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">the trade's own record</text>
+          <text x="499" y="130" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">wholesalers, libraries,</text>
+          <text x="499" y="152" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">other shops</text>
+          <text x="499" y="186" text-anchor="middle" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#4F46E5">built for you, from the form</text>
+
+          <line x1="196" y1="118" x2="196" y2="118" stroke="#E7E9EF" stroke-width="1"/>
+          <text x="0" y="240" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">Publish through a shop and you never open an ONIX file. Go through a distributor or an</text>
+          <text x="0" y="260" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">aggregator and someone will ask you for these fields by their ONIX names.</text>
+
+          <line x1="0" y1="292" x2="592" y2="292" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="324" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">THE FIELDS THAT TRAVEL FURTHEST</text>
+
+          <rect x="0" y="340" width="288" height="210" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="20" y="372" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">title, and the subtitle as its own field</text>
+          <text x="20" y="404" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">every contributor, with a role:</text>
+          <text x="20" y="424" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">author, editor, illustrator, translator</text>
+          <text x="20" y="456" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">subject codes, the trade's categories</text>
+          <text x="20" y="488" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">audience: adult, young adult, children</text>
+          <text x="20" y="520" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">series name and number</text>
+
+          <rect x="304" y="340" width="288" height="210" rx="11" fill="#FEF9F9" stroke="#F8D6D6" stroke-width="1"/>
+          <text x="324" y="372" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#DC2626">Where it goes wrong</text>
+          <text x="324" y="404" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">the subtitle typed into the title box</text>
+          <text x="324" y="436" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">a name spelled two ways across</text>
+          <text x="324" y="456" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">two books, so the shelf splits</text>
+          <text x="324" y="488" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">a series named differently each time</text>
+          <text x="324" y="520" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">categories picked at random</text>
+
+          <text x="0" y="602" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">None of that is fixable downstream by you. It is copied onwards exactly as you typed it,</text>
+          <text x="0" y="622" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">into systems you have no login for.</text>
+          <text x="0" y="664" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">Keep one text file with the exact strings, and paste from it into every form, every time.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>You rarely write ONIX by hand. <span class="hl">You do decide what goes into it</span>, in the form you already filled.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">KEEP ONE SOURCE FILE</span>
+          <p>Write the title, subtitle, contributors, series and categories once in a text file, and paste from it into every form.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+      </div>
+    </section>
+
+<section class="sheet bb plate">
+      <h2 class="sr">Names and spelling page: a style sheet is a list of the choices a book has already made, names, place names, hyphenation, capitals and dialect spellings, kept while writing rather than reconstructed afterwards, and every variant is searched before the file is exported.</h2>
+      <div class="head">
+        <div class="top">
+          <div class="eyebrow"><b>One Page, One Fix</b> · No. 91</div>
+          <span class="pill">Advanced formatting</span>
+        </div>
+        <h1 class="title">Names and spelling</h1>
+      </div>
+      <div class="diagram">
+        <svg width="100%" viewBox="0 0 592 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a style sheet, listing the choices a book has made about names, places, hyphenation, capitals and dialect. Beside it, the same words as a reader meets them scattered through a manuscript in two spellings each. Below, the pairs worth searching for before export.">
+          <defs><filter id="ns" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1A1A2E" flood-opacity="0.07"/></filter></defs>
+
+          <text x="0" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#0D9488">THE STYLE SHEET</text>
+          <rect x="0" y="28" width="288" height="286" rx="10" fill="#FFFFFF" stroke="#CDEFE8" stroke-width="1.5" filter="url(#ns)"/>
+          <text x="20" y="58" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">NAMES</text>
+          <text x="20" y="84" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">MacKenzie Roe</text>
+          <text x="20" y="106" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">Aunt Bel (never Belle)</text>
+          <text x="20" y="140" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">PLACES</text>
+          <text x="20" y="166" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">Ash Point, the harbour</text>
+          <text x="20" y="200" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3px;fill:#5B6472">SPELLING</text>
+          <text x="20" y="226" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">harbour, grey, realise</text>
+          <text x="20" y="248" style="font-family:'JetBrains Mono',monospace;font-size:12px;fill:#1A1A2E">half-light (hyphen)</text>
+          <text x="20" y="282" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#0D9488">one file, updated the moment a choice is made</text>
+
+          <text x="304" y="16" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#DC2626">THE MANUSCRIPT WITHOUT ONE</text>
+          <rect x="304" y="28" width="288" height="286" rx="10" fill="#FFFFFF" stroke="#F8D6D6" stroke-width="1" filter="url(#ns)"/>
+          <text x="324" y="62" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">ch. 2</text>
+          <text x="376" y="62" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">MacKenzie came back at dusk</text>
+          <text x="324" y="98" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">ch. 9</text>
+          <text x="376" y="98" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">Mackenzie</text>
+          <text x="452" y="98" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">said nothing</text>
+          <text x="324" y="134" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">ch. 14</text>
+          <text x="376" y="134" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">McKenzie</text>
+          <text x="448" y="134" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">turned the light off</text>
+          <text x="324" y="182" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">ch. 3</text>
+          <text x="376" y="182" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#1A1A2E">the grey harbour</text>
+          <text x="324" y="218" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#5B6472">ch. 11</text>
+          <text x="376" y="218" style="font-family:'Inter',sans-serif;font-size:12.5px;fill:#DC2626">the gray harbor</text>
+          <text x="324" y="266" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">a reader notices this. They just cannot say why</text>
+          <text x="324" y="286" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#DC2626">the book feels careless.</text>
+
+          <line x1="0" y1="346" x2="592" y2="346" stroke="#E7E9EF" stroke-width="1"/>
+
+          <text x="0" y="378" style="font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;fill:#4F46E5">SEARCH FOR BOTH, NOT FOR THE RIGHT ONE</text>
+
+          <rect x="0" y="394" width="288" height="180" rx="11" fill="#F7F8FE" stroke="#DDD8FE" stroke-width="1"/>
+          <text x="20" y="426" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">Mackenzie / MacKenzie</text>
+          <text x="20" y="456" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">grey / gray</text>
+          <text x="20" y="486" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">half-light / halflight</text>
+          <text x="20" y="516" style="font-family:'JetBrains Mono',monospace;font-size:12.5px;fill:#1A1A2E">OK / okay</text>
+          <text x="20" y="548" style="font-family:'Inter',sans-serif;font-size:11.5px;fill:#5B6472">turn case-sensitive search on</text>
+
+          <rect x="304" y="394" width="288" height="180" rx="11" fill="#F5FCFA" stroke="#CDEFE8" stroke-width="1"/>
+          <text x="324" y="426" style="font-family:'Space Grotesk',sans-serif;font-size:13.5px;font-weight:600;fill:#0D9488">Where they hide</text>
+          <text x="324" y="458" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">chapter titles and the contents</text>
+          <text x="324" y="488" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">the blurb and the listing</text>
+          <text x="324" y="518" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">captions, and the index</text>
+          <text x="324" y="548" style="font-family:'Inter',sans-serif;font-size:13px;fill:#1A1A2E">the cover, which nobody re-reads</text>
+
+          <text x="0" y="630" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">A spellchecker will not help: both spellings are words, and both names are names.</text>
+          <text x="0" y="672" style="font-family:'Inter',sans-serif;font-size:13px;fill:#5B6472">The list takes a minute a day to keep and an afternoon to reconstruct at the end.</text>
+        </svg>
+      </div>
+      <div class="takeaway">
+        <p>Consistency is <span class="hl">a list, not a memory</span>. Keep it while you write, and search both spellings before you export.</p>
+      </div>
+      <div class="base">
+        <div class="ask">
+          <span class="lbl">START THE LIST TODAY</span>
+          <p>Open a file called style sheet, write every name and choice you have already made, and search both spellings of each.</p>
+        </div>
+        <div class="foot"><span class="brand">bookkraftai.com</span><span class="pg"></span><span class="series">Advanced formatting</span></div>
+      </div>
+    </section>
+
     <section class="sheet gp index">
       <div class="in">
         <div class="gp-top">
@@ -5747,6 +6118,7 @@
             <div class="idx-row"><span class="nm">A heavy EPUB file</span><span class="pg">93</span></div>
             <div class="idx-row"><span class="nm">A perfect B5 page</span><span class="pg">41</span></div>
             <div class="idx-row"><span class="nm">A pre-order</span><span class="pg">74</span></div>
+            <div class="idx-row"><span class="nm">Bengali on Kindle</span><span class="pg">101</span></div>
             <div class="idx-row"><span class="nm">Blank pages</span><span class="pg">62</span></div>
             <div class="idx-row"><span class="nm">Bullets and lists</span><span class="pg">21</span></div>
             <div class="idx-row"><span class="nm">Canva covers</span><span class="pg">49</span></div>
@@ -5789,6 +6161,8 @@
             <div class="idx-row"><span class="nm">MOBI is dead</span><span class="pg">77</span></div>
             <div class="idx-row"><span class="nm">Mockups</span><span class="pg">52</span></div>
             <div class="idx-row"><span class="nm">Multi-level contents</span><span class="pg">84</span></div>
+            <div class="idx-row"><span class="nm">Names and spelling</span><span class="pg">104</span></div>
+            <div class="idx-row"><span class="nm">ONIX metadata</span><span class="pg">103</span></div>
             <div class="idx-row"><span class="nm">Out of margin</span><span class="pg">63</span></div>
             <div class="idx-row"><span class="nm">Page breaks, not Enter</span><span class="pg">10</span></div>
             <div class="idx-row"><span class="nm">Pages and locations</span><span class="pg">99</span></div>
@@ -5799,6 +6173,7 @@
             <div class="idx-row"><span class="nm">Prompting an AI cover</span><span class="pg">48</span></div>
             <div class="idx-row"><span class="nm">Reader settings</span><span class="pg">37</span></div>
             <div class="idx-row"><span class="nm">Reflowable or fixed</span><span class="pg">28</span></div>
+            <div class="idx-row"><span class="nm">Right-to-left books</span><span class="pg">100</span></div>
             <div class="idx-row"><span class="nm">Screen readers</span><span class="pg">78</span></div>
             <div class="idx-row"><span class="nm">Scrivener exports</span><span class="pg">80</span></div>
             <div class="idx-row"><span class="nm">Smart table design</span><span class="pg">17</span></div>
@@ -5828,6 +6203,7 @@
             <div class="idx-row"><span class="nm">Updating a book</span><span class="pg">98</span></div>
             <div class="idx-row"><span class="nm">Vellum or by hand</span><span class="pg">83</span></div>
             <div class="idx-row"><span class="nm">What printing costs</span><span class="pg">75</span></div>
+            <div class="idx-row"><span class="nm">Workbooks</span><span class="pg">102</span></div>
             <div class="idx-row"><span class="nm">Wrong bleed settings</span><span class="pg">59</span></div>
           </div>
         <div class="gp-foot"><span>bookkraftai.com</span><span>One Page, One Fix: The Kindle Formatting Handbook</span></div>

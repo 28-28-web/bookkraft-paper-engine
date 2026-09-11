@@ -83,7 +83,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 66 | Phase 6 | HIGH | Screen readers | স্ক্রিন রিডার এক্সেসিবিলিটি: দৃষ্টি প্রতিবন্ধী পাঠকদের জন্য ইপাব প্রস্তুত করুন | epub accessibility screen reader kindle | "epub accessibility screen reader kindle" |  |
 | 67 | Phase 6 | HIGH | The Accessibility Act | ইউরোপে বই বিক্রি করতে চান? ২০২৫-এর নতুন আইন যা সবার জানা দরকার | eu accessibility act ebook compliance | "eu accessibility act ebook compliance" |  |
 | 68 | Phase 6 | MEDIUM | Right-to-left books | ডানদিক থেকে বামে: আরবি ও হিব্রু ভাষার বই ফরম্যাটিং জটিলতা | rtl epub formatting arabic hebrew | "rtl epub formatting arabic hebrew" | 0–10/মাস (US) — GKP |
-| 69 | Phase 6 | MEDIUM | Bengali fonts on Kindle | বাংলা ফন্ট কিন্ডলে ভেঙে যায় কেন? ইউনিকোড রেন্ডারিং সমাধান | bangla font kindle epub rendering | "bangla font kindle epub rendering" | 0–10/মাস (US) — GKP |
+| 69 | Phase 6 | MEDIUM | Bengali on Kindle | বাংলা ফন্ট কিন্ডলে ভেঙে যায় কেন? ইউনিকোড রেন্ডারিং সমাধান | bangla font kindle epub rendering | "bangla font kindle epub rendering" | 0–10/মাস (US) — GKP |
 | 70 | Phase 6 | HIGH | Scrivener exports | স্ক্রিভেনার থেকে সরাসরি ক্লিন ইপাব: এক্সপোর্ট সেটিংসের গোপন রহস্য | scrivener to epub kindle export | "scrivener to epub kindle export" |  |
 | 71 | Phase 6 | HIGH | Vellum or by hand | ভেলাম বনাম ম্যানুয়াল ফরম্যাটিং: কোনটায় সময় ও টাকা বাঁচে? | vellum ebook formatting review | "vellum ebook formatting review" |  |
 | 72 | Phase 6 | HIGH | Footnotes or endnotes | ফুটনোট বনাম এন্ডনোট: ইপাব রূপান্তরে কোনটা ভালো কাজ করে? | footnotes to endnotes epub conversion | "footnotes to endnotes epub conversion" |  |
@@ -98,7 +98,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 81 | Phase 6 | LOW | Maths with MathML | গণিতের সমীকরণ ইপাবে দেখাবেন কীভাবে? MathML-এর ব্যবহার | math equations epub kindle mathml | "math equations epub kindle mathml" |  |
 | 82 | Phase 6 | HIGH | Picture books | শিশুতোষ ছবির বই: কেন ফিক্সড লেআউট ইপাবই একমাত্র সমাধান | fixed layout epub childrens book | "fixed layout epub childrens book" |  |
 | 83 | Phase 6 | MEDIUM | Ingredient tables | রেসিপি বই ফরম্যাটিং: ইনগ্রেডিয়েন্ট টেবিল যেন ভেঙে না যায় | cookbook epub formatting ingredients table | "cookbook epub formatting ingredients table" | 0–10/মাস (US) — GKP |
-| 84 | Phase 6 | MEDIUM | Interactive workbooks | ইন্টারঅ্যাক্টিভ ওয়ার্কবুক: পাঠক নিজেই ইপাবে লিখে রাখতে পারবে | interactive epub workbook fields | "interactive epub workbook fields" | 0–10/মাস (US) — GKP |
+| 84 | Phase 6 | MEDIUM | Workbooks | ইন্টারঅ্যাক্টিভ ওয়ার্কবুক: পাঠক নিজেই ইপাবে লিখে রাখতে পারবে | interactive epub workbook fields | "interactive epub workbook fields" | 0–10/মাস (US) — GKP |
 | 85 | Phase 6 | HIGH | DRM: on or off | ডিআরএম চালু রাখবেন নাকি বন্ধ? কেডিপি-র দুই অপশনের পার্থক্য | kdp drm vs no drm ebook | "kdp drm vs no drm ebook" |  |
 | 86 | Phase 6 | MEDIUM | Updating a book | পাবলিশ হওয়া বই আপডেট করবেন কীভাবে? পুরনো কাস্টমারদের কী হবে? | update published kindle book file | "update published kindle book file" | 0–10/মাস (US) — GKP |
 | 87 | Phase 6 | HIGH | A heavy EPUB file | বড় ম্যানুস্ক্রিপ্ট ধীরে লোড হচ্ছে? ফাইল সাইজ অপ্টিমাইজেশনের কৌশল | epub file size optimization large book | "epub file size optimization large book" |  |
@@ -107,7 +107,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 90 | Phase 6 | HIGH | Choosing a trim size | প্রিন্ট বইয়ের ট্রিম সাইজ বাছাই: কোনটা আপনার নিশের জন্য সেরা? | kdp trim size formatting guide | "kdp trim size formatting guide" |  |
 | 91 | Phase 6 | MEDIUM | Pages and locations | প্রিন্ট পেজ নম্বর বনাম ই-বুক লোকেশন: রিডার কেন বিভ্রান্ত হয় | print page numbers vs ebook location | "print page numbers vs ebook location" | 0–10/মাস (US) — GKP |
 | 92 | Phase 6 | HIGH | Front matter | জনরা অনুযায়ী ফ্রন্ট/ব্যাক-ম্যাটার টেমপ্লেট: ফিকশন বনাম নন-ফিকশন | front matter template ebook genre | "front matter template ebook genre" |  |
-| 93 | Phase 6 | MEDIUM | Names and spelling consistency | নাম ও বানান ধারাবাহিকতা: ম্যানুস্ক্রিপ্টে চুপচাপ ঢুকে পড়া ভুল ধরুন | manuscript consistency checker names | "manuscript consistency checker names" | 0–10/মাস (US) — GKP |
+| 93 | Phase 6 | MEDIUM | Names and spelling | নাম ও বানান ধারাবাহিকতা: ম্যানুস্ক্রিপ্টে চুপচাপ ঢুকে পড়া ভুল ধরুন | manuscript consistency checker names | "manuscript consistency checker names" | 0–10/মাস (US) — GKP |
 | 94 | Phase 6 | MEDIUM | Formatting a whole series | সিরিজের সবগুলো বই একই স্টাইলে: ব্যাচ-ফরম্যাটিং কৌশল | format book series consistent style | "format book series consistent style" | 0–10/মাস (US) — GKP |
 | 95 | Phase 6 | MEDIUM | Read-aloud media overlays | ইপাব৩ মিডিয়া ওভারলে: পড়ার সময় লাইন হাইলাইট হবে নিজে থেকেই | epub3 media overlay read aloud | "epub3 media overlay read aloud" | 0–10/মাস (US) — GKP |
 | 96 | Phase 6 | MEDIUM | Glossary and index links | গ্লসারি ও ইনডেক্স: রেফারেন্স বইয়ে সঠিকভাবে লিংক করার নিয়ম | glossary index formatting epub | "glossary index formatting epub" | 0–10/মাস (US) — GKP |
@@ -241,6 +241,8 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **89. One ISBN per format** — বাদ (স্কিপ)। ব্লক ২৯ **The ISBN already used** ইতিমধ্যেই
   নিয়মটা পড়ায় এবং action-এ বলে দেয়: প্রতিটি প্রিন্ট ফরম্যাটে আলাদা ISBN, Kindle সংস্করণ
   চলে ASIN-এ। আলাদা পেজ লিখলে সেটা একই কথার পুনরাবৃত্তি হতো।
-- **77. Tables that break on mobile** — ব্লক ১৪ **Smart table design**-এর সঙ্গে প্রায় এক
-  (ফোনে পাঁচ কলাম, কেটে দুই-তিন কলাম করা)। লেখার আগে সিদ্ধান্ত দরকার: বাদ, নাকি নতুন কোণ
-  (যেমন EPUB-এ টেবিল বনাম লিস্ট, বা টেবিলের বদলে ছবি দেওয়ার ফাঁদ)।
+- **77. Tables that break on mobile** — বাদ (স্কিপ), ৮৯-এর মতোই কারণে। ব্লক ১৪
+  **Smart table design** ঠিক এই সমস্যা ও এই সমাধানই পড়ায়: ফোনের প্রস্থে পাঁচ কলাম ভেঙে
+  পড়ে, তাই দুই-তিন কলামে কেটে ফেলো বা টেবিল ভাগ করো। রেসিপির টেবিল নিয়ে আলাদা কোণটাও
+  ইতিমধ্যে **Ingredient tables**-এ লেখা হয়ে গেছে। তৃতীয় পেজের জায়গা নেই — জায়গাটা
+  RESEARCH.md-এর পরবর্তী priority ব্লক পাবে।

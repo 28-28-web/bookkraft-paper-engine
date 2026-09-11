@@ -724,17 +724,17 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (right-to-left against left-to-right text flow)
-- **Social:** <one-line hook>
+- **Social:** Right-aligned text is not a right-to-left book. Direction is declared twice, in the file.
 - **Keyword:** rtl epub formatting arabic hebrew
 - **Audio:** BOOKKRAFTAI.COM/B68
 
-#### Bengali fonts on Kindle
+#### Bengali on Kindle
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a broken conjunct beside a correctly rendered Bengali ligature)
-- **Social:** <one-line hook>
+- **Social:** A Bengali line is not letters in a row. The shaping lives in the font, so ship the font.
 - **Keyword:** bangla font kindle epub rendering
 - **Audio:** BOOKKRAFTAI.COM/B69
 
@@ -878,13 +878,13 @@ Advanced formatting · diagram
 - **Keyword:** cookbook epub formatting ingredients table
 - **Audio:** BOOKKRAFTAI.COM/B83
 
-#### Interactive workbooks
+#### Workbooks
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (a fill-in field, and what the reader's typing does)
-- **Social:** <one-line hook>
+- **Social:** An ebook has nowhere to write. Put the exercise on paper, or on a sheet they can print.
 - **Keyword:** interactive epub workbook fields
 - **Audio:** BOOKKRAFTAI.COM/B84
 
@@ -924,7 +924,7 @@ Advanced formatting · diagram
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (ONIX field mapping: title, author, BISAC)
-- **Social:** <one-line hook>
+- **Social:** You rarely write ONIX by hand. You do decide what goes in it, in the form you already filled.
 - **Keyword:** onix metadata ebook explained
 - **Audio:** BOOKKRAFTAI.COM/B88
 
@@ -968,13 +968,13 @@ Advanced formatting · diagram
 - **Keyword:** front matter template ebook genre
 - **Audio:** BOOKKRAFTAI.COM/B92
 
-#### Names and spelling consistency
+#### Names and spelling
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
 - **Band:** diagram (name and spelling drift, caught by a scan)
-- **Social:** <one-line hook>
+- **Social:** Consistency is a list, not a memory. Keep it while you write, and search both spellings.
 - **Keyword:** manuscript consistency checker names
 - **Audio:** BOOKKRAFTAI.COM/B93
 

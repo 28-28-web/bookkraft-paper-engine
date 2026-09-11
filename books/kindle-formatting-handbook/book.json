@@ -148,7 +148,12 @@
         "Comics and manga",
         "Google Docs",
         "Updating a book",
-        "Pages and locations"
+        "Pages and locations",
+        "Right-to-left books",
+        "Bengali on Kindle",
+        "Workbooks",
+        "ONIX metadata",
+        "Names and spelling"
       ]
     }
   ],
@@ -222,7 +227,7 @@
       "Screen readers",
       "The Accessibility Act",
       "Right-to-left books",
-      "Bengali fonts on Kindle",
+      "Bengali on Kindle",
       "Scrivener exports",
       "Vellum or by hand",
       "Footnotes or endnotes",
@@ -237,7 +242,7 @@
       "Maths with MathML",
       "Picture books",
       "Ingredient tables",
-      "Interactive workbooks",
+      "Workbooks",
       "DRM: on or off",
       "Updating a book",
       "A heavy EPUB file",
@@ -246,7 +251,7 @@
       "Choosing a trim size",
       "Pages and locations",
       "Front matter",
-      "Names and spelling consistency",
+      "Names and spelling",
       "Formatting a whole series",
       "Read-aloud media overlays",
       "Glossary and index links",
