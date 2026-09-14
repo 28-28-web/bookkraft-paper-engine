@@ -1,16 +1,18 @@
 # Blocks — One Page, One Fix
 
-The backlog: 100 planned pages in six phases. Nothing here is printed. A page is written
-FROM an entry, and only then does its title go into `book.json` under its part.
+The backlog: 100 pages in six phases, all of them now written. A page is written FROM an
+entry, and only then does its title go into `book.json` under its part. Four entries were
+dropped as duplicates along the way and their slots hold four later blocks instead, which
+is why a few `Audio` numbers sit beside a different topic than the sheet first planned.
 
 Source: `kdp-100-blocks-MICRONICHE-SESSION-FINAL.xlsx`. The diagram ideas are the sheet's,
 translated. The titles are English rewrites of the sheet's Bengali ones — the concept and
 the target keyword are kept, the wording is not literal. `RESEARCH.md` carries the
 original Bengali title beside each one, with its keyword, tier and Trends phrase.
 
-**No page has been written yet.** `What`, `Use when`, `Action` and `Social` are empty in
-every entry on purpose — fill one in when you sit down to write that page, never from
-memory. `Band` holds the diagram idea from the sheet.
+`What`, `Use when` and `Action` stayed empty through the writing: the pages were written
+from `Band` and the research note, and the finished page is now the record of what it
+says. `Band` holds the diagram idea from the sheet, and `Social` the post hook.
 
 The five lines map onto the page:
 
@@ -202,14 +204,14 @@ EPUB & Kindle · diagram
 - **Keyword:** kindle table of contents ncx file
 - **Audio:** BOOKKRAFTAI.COM/B17
 
-#### HTML TOC vs logical TOC
+#### Justified or ragged
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
-- **Band:** diagram (where each kind of contents shows up on a device screen)
-- **Social:** <one-line hook>
-- **Keyword:** difference html toc and ncx toc
+- **Band:** diagram (the same sentence in a narrow column, set justified without hyphens, ragged right, and justified with hyphens)
+- **Social:** Kindle justifies reflowable text by default. In a narrow column with no hyphenation, that is where the rivers come from.
+- **Keyword:** kindle ebook justified or left aligned text
 - **Audio:** BOOKKRAFTAI.COM/B18
 
 #### Media queries
@@ -332,14 +334,14 @@ EPUB & Kindle · diagram
 - **Keyword:** kindle previewer desktop tool guide
 - **Audio:** BOOKKRAFTAI.COM/B30
 
-#### Splitting chapters into files
+#### Writing alt text
 EPUB & Kindle · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
-- **Band:** diagram (one big file against chapter files, load speed)
-- **Social:** <one-line hook>
-- **Keyword:** epub chapter splitting guidelines file size
+- **Band:** diagram (one chart with three attempts at its alt text, a decorative flourish with an empty alt, and the openings to drop)
+- **Social:** Decorative images take an empty alt. Everything else takes one sentence saying what it tells you.
+- **Keyword:** how to write alt text for ebook images
 - **Audio:** BOOKKRAFTAI.COM/B31
 
 #### Special characters
@@ -808,14 +810,14 @@ Advanced formatting · diagram
 - **Keyword:** convert mobi to epub3 kindle 2025
 - **Audio:** BOOKKRAFTAI.COM/B76
 
-#### Tables that break on mobile
+#### Back matter
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
-- **Band:** diagram (a fixed table breaking on a phone, beside one that does not)
-- **Social:** <one-line hook>
-- **Keyword:** responsive table epub mobile fix
+- **Band:** diagram (the page after the last line: the next book, then one ask, then the housekeeping)
+- **Social:** Front matter is spent out of the free sample. The back of the book is the only free space you have.
+- **Keyword:** book back matter order self published
 - **Audio:** BOOKKRAFTAI.COM/B77
 
 #### Embedding a font
@@ -928,14 +930,14 @@ Advanced formatting · diagram
 - **Keyword:** onix metadata ebook explained
 - **Audio:** BOOKKRAFTAI.COM/B88
 
-#### One ISBN per format
+#### Large print
 Advanced formatting · diagram
 - **What:**
 - **Use when:**  ... **Skip when:**
 - **Action:**
-- **Band:** diagram (separate ISBNs for ebook, paperback and hardcover)
-- **Social:** <one-line hook>
-- **Keyword:** isbn per format ebook print rules
+- **Band:** diagram (one manuscript into two paperbacks, the type set at 16 point and up, and the page count that follows)
+- **Social:** Large print is a second paperback with its own ISBN, not a bigger font in the same file.
+- **Keyword:** kdp large print book font size
 - **Audio:** BOOKKRAFTAI.COM/B89
 
 #### Choosing a trim size

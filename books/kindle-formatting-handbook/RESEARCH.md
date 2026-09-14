@@ -32,7 +32,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 15 | Phase 1 | MEDIUM | The print test read | ম্যানুস্ক্রিপ্ট ড্রাফট রিভিউ: পেপার ইঞ্জিন প্রিন্ট টেস্টের গুরুত্ব | draft manuscript check for printing | "draft manuscript check for printing" | 0–10/মাস (US) — GKP |
 | 16 | Phase 2 | MEDIUM | Inside an EPUB | ইপাব (EPUB) আর্কিটেকচার: জিপ ফাইলের ভেতরে আসলে কী থাকে? | epub file structure explained | "epub file structure explained" | 0–10/মাস (US) — GKP |
 | 17 | Phase 2 | HIGH | The NCX file | নেভিগেশনাল ডকস: এনসিএক্স (NCX) টেবিল অফ কন্টেন্টস কী? | kindle table of contents ncx file | "kindle table of contents ncx file" | 0–10/মাস (US) — GKP |
-| 18 | Phase 2 | MEDIUM | HTML TOC vs logical TOC | এইচটিএমএল টিওসি (HTML TOC) বনাম লজিক্যাল টিওসি | difference html toc and ncx toc | "difference html toc and ncx toc" | 0–10/মাস (US) — GKP |
+| 18 | Phase 2 | MEDIUM | Justified or ragged | — (শিটে নেই; আগের স্লট: HTML TOC vs logical TOC, বাদ) | kindle ebook justified or left aligned text | "kindle ebook justified or left aligned text" | যাচাই হয়নি — শিটের বাইরে, GKP রিডিং নেই |
 | 19 | Phase 2 | MEDIUM | Media queries | মিডিয়া কোয়েরি ব্যবহার করে সিএসএস রেসপন্সিভ লেআউট | css media queries kindle epub devices | "css media queries kindle epub devices" | 0–10/মাস (US) — GKP |
 | 20 | Phase 2 | MEDIUM | Diagrams as SVG | এআই-জেনারেটেড SVG ডায়াগ্রাম: কেন এটি ছবির চেয়ে সেরা? | ai svg diagram code generator | "ai svg diagram code generator" | 0–10/মাস (US) — GKP |
 | 21 | Phase 2 | HIGH | EPUBCheck | ইপাব চেক (EPUBCheck) ভ্যালিডেশন: ১টি লাল এররও থাকা চলবে না | epubcheck online validator tutorial | "epubcheck online validator tutorial" |  |
@@ -45,7 +45,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 28 | Phase 2 | MEDIUM | The stylesheet | বুকক্রাফট অটোমেটেড সিএসএস স্টাইলশিট কাস্টমাইজেশন | bookkraftai css stylesheet kdp | "bookkraftai css stylesheet kdp" | 0–10/মাস (US) — GKP |
 | 29 | Phase 2 | MEDIUM | The cover image | কভার ইমেজ ইনডেক্সিং: কভার ডিক্লেয়ার করার সঠিক এক্সএমএল ট্যাগ | kdp cover image xml entry epub | "kdp cover image xml entry epub" | 0–10/মাস (US) — GKP |
 | 30 | Phase 2 | HIGH | Kindle Previewer | কিন্ডল প্রিভিউয়ার টুলের সাহায্যে রিয়েল-实时 টেস্টিং | kindle previewer desktop tool guide | "kindle previewer desktop tool guide" |  |
-| 31 | Phase 2 | MEDIUM | Splitting chapters into files | সেকশন ভাগ করা: চ্যাপ্টার স্প্লিটিং এবং রিডার লোডিং টাইম | epub chapter splitting guidelines file size | "epub chapter splitting guidelines file size" | 0–10/মাস (US) — GKP |
+| 31 | Phase 2 | MEDIUM | Writing alt text | — (শিটে নেই; আগের স্লট: Splitting chapters into files, বাদ) | how to write alt text for ebook images | "how to write alt text for ebook images" | যাচাই হয়নি — শিটের বাইরে, GKP রিডিং নেই |
 | 32 | Phase 2 | HIGH | Special characters | স্পেশাল ক্যারেক্টার ও ইউনিকোড এরর সমাধান করার কৌশল | utf-8 encoding epub kindle errors | "utf-8 encoding epub kindle errors" |  |
 | 33 | Phase 2 | MEDIUM | Reader settings | কিন্ডল রিডিং সেটিংস: ইউজার ফ্রন্ট-এন্ড কাস্টমাইজেশন বুঝতে পারা | kindle e-reader font settings user view | "kindle e-reader font settings user view" | 0–10/মাস (US) — GKP |
 | 34 | Phase 2 | MEDIUM | A perfect B5 page | বুকক্রাফট পেপার ইঞ্জিন দিয়ে B5 নিখুঁত পেজ লেআউট তৈরি | b5 book formatting css print | "b5 book formatting css print" | 0–10/মাস (US) — GKP |
@@ -91,7 +91,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 74 | Phase 6 | MEDIUM | Device testing | পেপারহোয়াইট, ফায়ার, অ্যাপ — তিন ডিভাইসেই টেস্ট করার চেকলিস্ট | kindle previewer device testing checklist | "kindle previewer device testing checklist" | 0–10/মাস (US) — GKP |
 | 75 | Phase 6 | HIGH | Error codes | ইপাবচেক এরর কোড ডিকোড করুন: RSC, OPF, HTM এররের আসল মানে | epubcheck error codes explained | "epubcheck error codes explained" |  |
 | 76 | Phase 6 | HIGH | MOBI is dead | মোবি ফাইল এখন অচল: পুরনো বই ইপাব৩-এ রূপান্তরের গাইড | convert mobi to epub3 kindle 2025 | "convert mobi to epub3 kindle 2025" |  |
-| 77 | Phase 6 | MEDIUM | Tables that break on mobile | মোবাইল স্ক্রিনে টেবিল ভেঙে যাওয়া বন্ধ করুন: রেসপন্সিভ টেবিল কৌশল | responsive table epub mobile fix | "responsive table epub mobile fix" | 0–10/মাস (US) — GKP |
+| 77 | Phase 6 | MEDIUM | Back matter | — (শিটে নেই; আগের স্লট: Tables that break on mobile, বাদ) | book back matter order self published | "book back matter order self published" | যাচাই হয়নি — শিটের বাইরে, GKP রিডিং নেই |
 | 78 | Phase 6 | HIGH | Embedding a font | কাস্টম ফন্ট এমবেড করার আইনি ও টেকনিক্যাল দুই দিক | embed custom font epub legally | "embed custom font epub legally" |  |
 | 79 | Phase 6 | MEDIUM | Poetry line breaks | কবিতা ও পদ্যের লাইন-ব্রেক সংরক্ষণ: ইপাবে কেন এলোমেলো হয়ে যায় | poetry formatting epub line breaks | "poetry formatting epub line breaks" | 0–10/মাস (US) — GKP |
 | 80 | Phase 6 | LOW | Code blocks | কোড ব্লক ও মনোস্পেস ফরম্যাটিং: টেকনিক্যাল বইয়ের জন্য বিশেষ যত্ন | code block formatting epub kindle | "code block formatting epub kindle" |  |
@@ -103,7 +103,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 | 86 | Phase 6 | MEDIUM | Updating a book | পাবলিশ হওয়া বই আপডেট করবেন কীভাবে? পুরনো কাস্টমারদের কী হবে? | update published kindle book file | "update published kindle book file" | 0–10/মাস (US) — GKP |
 | 87 | Phase 6 | HIGH | A heavy EPUB file | বড় ম্যানুস্ক্রিপ্ট ধীরে লোড হচ্ছে? ফাইল সাইজ অপ্টিমাইজেশনের কৌশল | epub file size optimization large book | "epub file size optimization large book" |  |
 | 88 | Phase 6 | MEDIUM | ONIX metadata | ONIX মেটাডেটা: বড় ডিস্ট্রিবিউটরদের কাছে বই পাঠানোর ভাষা | onix metadata ebook explained | "onix metadata ebook explained" | 0–10/মাস (US) — GKP |
-| 89 | Phase 6 | MEDIUM | One ISBN per format | ১টা আইএসবিএন = ১টা ফরম্যাট: নিয়মটা যেভাবে ভুল বোঝা হয় | isbn per format ebook print rules | "isbn per format ebook print rules" | 0–10/মাস (US) — GKP |
+| 89 | Phase 6 | MEDIUM | Large print | — (শিটে নেই; আগের স্লট: One ISBN per format, বাদ) | kdp large print book font size | "kdp large print book font size" | যাচাই হয়নি — শিটের বাইরে, GKP রিডিং নেই |
 | 90 | Phase 6 | HIGH | Choosing a trim size | প্রিন্ট বইয়ের ট্রিম সাইজ বাছাই: কোনটা আপনার নিশের জন্য সেরা? | kdp trim size formatting guide | "kdp trim size formatting guide" |  |
 | 91 | Phase 6 | MEDIUM | Pages and locations | প্রিন্ট পেজ নম্বর বনাম ই-বুক লোকেশন: রিডার কেন বিভ্রান্ত হয় | print page numbers vs ebook location | "print page numbers vs ebook location" | 0–10/মাস (US) — GKP |
 | 92 | Phase 6 | HIGH | Front matter | জনরা অনুযায়ী ফ্রন্ট/ব্যাক-ম্যাটার টেমপ্লেট: ফিকশন বনাম নন-ফিকশন | front matter template ebook genre | "front matter template ebook genre" |  |
@@ -135,7 +135,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **15. The print test read** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **16. Inside an EPUB file** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **17. The NCX file** — Kboards, Goodreads author blogs, Smashwords community — বছরের পর বছর ধরে (2015-2026) recurring, এমনকি বই de-list হওয়ার ঘটনাও।
-- **18. HTML TOC vs logical TOC** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **18. Justified or ragged** — ওয়েব সোর্স (২০২৬-০৯): KDP-র নিজের Enhanced Typesetting পেজ বলে বড় টাইপে বা ছোট লাইনে Kindle নিজে থেকে left-aligned-এ ফিরে যায়; KDP-র reflowable text guidelines বলে body ডিফল্টে justified; Kboards ("Ragged Right or Fully Justified?") ও Goodreads Ebook Publishing ("Ragged right?") থ্রেডে লেখকদের আসল প্রশ্ন; MobileRead ("kindle justification/hyphens") ও friendsofepub eBookTricks-এ reader-ভেদে hyphenation সাপোর্ট অসমান। কোনো সংখ্যা ব্যবহার হয়নি।
 - **19. Media queries for readers** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **20. SVG diagrams, not pictures** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **21. EPUBCheck** — একাধিক প্রতিদ্বন্দ্বী পেইড টুল/সার্ভিস (EPUB Fixer, KDP Readiness Score) শুধু এই সমস্যা সমাধানে গড়ে উঠেছে — জোরালো market validation।
@@ -148,7 +148,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **28. The BookKraft stylesheet** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **29. Declaring the cover image** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **30. Kindle Previewer** — Adobe community-তে Kindle Previewer crash/error নিয়ে recurring থ্রেড (2020-2025)।
-- **31. Splitting chapters into files** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **31. Writing alt text** — ওয়েব সোর্স (২০২৬-০৯): KDP help "Accessibility for eBooks"; KDP Bookshelf-এর Accessibility Features-এ "Are your images accessible?" প্রশ্ন (Michelle Buck Books, MMW Books-এর EAA part 2 লেখা); Princeton University Press alt text guidelines (decorative → খালি alt)। KDP-র ~১৪০ অক্ষরের সুপারিশ একাধিক সেকেন্ডারি সোর্সে আছে, কিন্তু পেজে সংখ্যা না দিয়ে "about a line of text" লেখা হয়েছে। EAA আইনের অংশ ইতিমধ্যে **The Accessibility Act** পেজে — এখানে শুধু কী লিখতে হবে।
 - **32. Special characters** — 2008 থেকে 2022 পর্যন্ত (১৪ বছর!) সক্রিয় আলোচনা — the-ebook-reader.com-এ ডেডিকেটেড ফিক্স-গাইড আছে।
 - **33. What the reader can change** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **34. A perfect B5 page** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
@@ -194,7 +194,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **74. Device testing** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **75. Error codes** — ব্লক ২১-এর সাথে একই cluster।
 - **76. MOBI is dead** — MOBI সম্পূর্ণ বন্ধ ১৮ মার্চ ২০২৫-এ (ধাপে ধাপে ২০২১ থেকে); ২০২৬-এর জুন মাসেও (ScribeCount, WritePublishSell) নতুন গাইড লেখা হচ্ছে — সম্পূর্ণ বর্তমান, backlist authors-দের জন্য এখনও active দরকার।
-- **77. Tables that break on mobile** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **77. Back matter** — ওয়েব সোর্স (২০২৬-০৯): Kboards থ্রেড "Asking for reviews or link to the next book? Which is more important?" — ক্রম নিয়ে লেখকদের বাস্তব দ্বিধা; ALLi (selfpublishingadvice.org), ebookpbook (২০২৬-০৩), publishing.co.uk, Just Kindle Books-এর back matter গাইড। স্যাম্পল/front matter-এর যুক্তি **Front matter** পেজে — এখানে সেটা এক লাইনের বেশি না।
 - **78. Embedding a custom font** — ব্লক ২৬-এর সাথে একই cluster।
 - **79. Poetry line breaks** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **80. Code blocks** — সরাসরি প্রমাণ পাওয়া যায়নি Kindle/KDP-নির্দিষ্ট প্রসঙ্গে — যা পাওয়া গেছে তা সাধারণ ওয়েব/মার্কডাউন প্রসঙ্গে, ইবুক-নির্দিষ্ট demand অস্পষ্ট।
@@ -206,7 +206,7 @@ Bengali title is kept beside each one so nothing is lost in the move.
 - **86. Updating a published book** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **87. Shrinking a heavy EPUB** — একই cluster — file size optimization ফরম্যাটিং গাইডগুলোর কোর অংশ, বিশেষত ইমেজ-ভারী বইয়ে।
 - **88. ONIX metadata** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
-- **89. One ISBN per format** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
+- **89. Large print** — ওয়েব সোর্স (২০২৬-০৯): ALLi "How to Self-publish Large-Print Books", Book Bolt help ("What Size Font is a Large Print Book?"), Cambric "Large Print Book Specs for KDP", Wikipedia "Large-print"। সোর্সগুলো মেলে: ১৬ পয়েন্ট সাধারণ ন্যূনতম, ১৮ পছন্দের; আলাদা ISBN সহ আলাদা পেপারব্যাক; KDP কোনো স্ট্যান্ডার্ড enforce করে না, metadata-য় নিজে ঘোষণা করতে হয়। পেজে "usual floor" হিসেবে লেখা, KDP-র নিয়ম হিসেবে না।
 - **90. Choosing a trim size** — একাধিক পাবলিশড গাইড ও লেখক ব্লগ (2013-2026 জুড়ে) — trim size এমন একটা টপিক যা একজন লেখক "almost entire day" গবেষণা করে ফেলেন, recurring confusion।
 - **91. Page numbers vs locations** — নিজে ফোরাম/ট্রেন্ডস চেক করুন, অথবা পরের ব্যাচে অনুরোধ করুন
 - **92. Front matter by genre** — একাধিক 2026-এর গাইড + Scrivener-এর নিজস্ব front-matter ফিচার সিরিজ — বহুল-প্রতিষ্ঠিত, evergreen টপিক।
@@ -246,3 +246,9 @@ Bengali title is kept beside each one so nothing is lost in the move.
   পড়ে, তাই দুই-তিন কলামে কেটে ফেলো বা টেবিল ভাগ করো। রেসিপির টেবিল নিয়ে আলাদা কোণটাও
   ইতিমধ্যে **Ingredient tables**-এ লেখা হয়ে গেছে। তৃতীয় পেজের জায়গা নেই — জায়গাটা
   RESEARCH.md-এর পরবর্তী priority ব্লক পাবে।
+- **১৮, ৩১, ৭৭, ৮৯-এর খালি স্লট ভরা হলো** — চারটা নতুন ব্লক, শিটের বাইরে থেকে:
+  **Justified or ragged** (১৮), **Writing alt text** (৩১), **Back matter** (৭৭),
+  **Large print** (৮৯)। Audio নম্বর (B18/B31/B77/B89) স্লটের সাথেই থাকলো, তাই কোনো
+  লিংক নতুন করে নম্বর পায়নি। প্রস্তাবিত পঞ্চম বিষয় **Footnotes and endnotes** লেখা
+  হয়নি: **Footnotes or endnotes** পেজ ইতিমধ্যে ঠিক সেই কোণ পড়ায় (পৃষ্ঠার নিচ নেই,
+  দুই-দিকের লিংক, Kindle পপ-আপ)। তার বদলে **Justified or ragged**, যা কোনো পেজে নেই।
