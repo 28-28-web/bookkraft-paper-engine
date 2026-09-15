@@ -244,9 +244,13 @@ export function readPage(chunk, title) {
     pill: stripTags(grab(/<span class="pill">([\s\S]*?)<\/span>/)),
     /* the screen-reader summary the engine puts at the top of every page */
     srSummary: stripTags(grab(/<h2 class="sr">([\s\S]*?)<\/h2>/)),
+    /* the classes after "sheet bb": [] for the default, ['roomy','steps'], ['plate'] */
+    shape: ((chunk.match(/<section class="sheet bb([^"]*)">/) || [])[1] || '').trim().split(/\s+/).filter(Boolean),
     band: svgM ? 'diagram' : imgM ? 'photo' : 'none',
     svg: svgM ? svgM.svg : null,
     svgAlt: svgM ? svgM.alt : null,
+    /* a steps page draws in three strips; an image export wants all of them */
+    svgAll: body.filter((b) => b.kind === 'diagram').map((b) => b.svg),
     /* the whole page, drawings and prose, in printed order */
     body,
     photoSrc: attr(imgAttrs, 'src'),

@@ -84,6 +84,32 @@ const fileFor = (slug, size) => layout === 'nested'
   ? path.join(outDir, size, `${slug}.png`)
   : path.join(outDir, `${slug}-${size}.png`);
 
+/* A steps page prints its drawing as three separate strips, one over each
+   caption. Exporting only the first sent a third of the diagram to social, so
+   the strips are stacked back into one SVG, in printed order, with a gap. Each
+   strip keeps its own viewBox as a nested <svg>, so nothing inside it moves. */
+const STEP_GAP = 32;
+function stackSvgs(svgs) {
+  if (svgs.length === 1) return svgs[0];
+  let y = 0, width = 0;
+  const strips = svgs.map((svg) => {
+    const vb = (svg.match(/viewBox="([^"]+)"/) || [])[1];
+    if (!vb) die('a steps drawing has no viewBox, so it cannot be stacked');
+    const [, , w, h] = vb.trim().split(/[\s,]+/).map(Number);
+    const inner = svg.replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+    const strip = `<svg x="0" y="${y}" width="${w}" height="${h}" viewBox="${vb}">${inner}</svg>`;
+    width = Math.max(width, w);
+    y += h + STEP_GAP;
+    return strip;
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${y - STEP_GAP}">${strips.join('')}</svg>`;
+}
+
+/* A plate is drawn tall (592 by 700). In a 1200 by 630 link preview it shrinks
+   to a strip down the middle with type too small to read, so plates get the
+   square and the book size only. */
+const sizesFor = (page) => page.shape.includes('plate') ? sizes.filter((s) => s !== 'landscape') : sizes;
+
 /* ------------------------------------------------------------- what to draw */
 const jobs = [];
 const skipped = [];
@@ -108,14 +134,22 @@ if (!jobs.length) die('Nothing to export: no block in this edition has a diagram
 /* ------------------------------------------------------------------ render */
 fs.mkdirSync(outDir, { recursive: true });
 const written = [];
+const removed = [];
 
 await withRenderer(async (shot) => {
   for (const page of jobs) {
-    for (const size of sizes) {
+    const drawing = page.band === 'diagram' ? stackSvgs(page.svgAll) : null;
+    /* a size this page no longer gets: clear the old file, so a folder never
+       mixes this run's drawings with a stale one */
+    for (const size of sizes.filter((s) => !sizesFor(page).includes(s))) {
+      const stale = fileFor(page.slug, size);
+      if (fs.existsSync(stale)) { fs.unlinkSync(stale); removed.push(stale); }
+    }
+    for (const size of sizesFor(page)) {
       const preset = PRESETS[size];
       const out = fileFor(page.slug, size);
       await shot({
-        svg: page.band === 'diagram' ? page.svg : null,
+        svg: drawing,
         imagePath: page.band === 'photo' ? path.resolve(dir, page.photoSrc) : null,
         width: preset.width,
         height: preset.height,
@@ -131,7 +165,7 @@ await withRenderer(async (shot) => {
     }
     if (wantSvg && page.band === 'diagram') {
       const out = path.join(outDir, `${page.slug}.svg`);
-      fs.writeFileSync(out, `<?xml version="1.0" encoding="utf-8"?>\n${page.svg}\n`);
+      fs.writeFileSync(out, `<?xml version="1.0" encoding="utf-8"?>\n${drawing}\n`);
       written.push(out);
     }
   }
@@ -147,5 +181,10 @@ console.log(`wrote ${written.length} files to ${rel(outDir)}/  (${(bytes / 10485
 console.log(`  ${jobs.length} block${jobs.length === 1 ? '' : 's'} (${diagrams} diagram, ${photos} photo)` +
             ` x ${sizes.length} size${sizes.length === 1 ? '' : 's'}: ${sizes.map((s) => `${s} ${PRESETS[s].width}x${PRESETS[s].height}`).join(', ')}` +
             (editionName ? `  [${editionName} edition]` : ''));
+const plates = jobs.filter((j) => j.shape.includes('plate')).length;
+const stacked = jobs.filter((j) => j.band === 'diagram' && j.svgAll.length > 1).length;
+if (stacked) console.log(`  ${stacked} steps page(s): all drawings stacked into one image`);
+if (plates && sizes.includes('landscape')) console.log(`  ${plates} plate page(s): no landscape (too tall for 1200x630)` +
+  (removed.length ? `, ${removed.length} old landscape file(s) removed` : ''));
 for (const s of skipped) console.log(`  skipped: ${s}`);
 console.log(`\nThe captions that go with these: node engine/tools/export-social.mjs ${bookDir.replace(/\\/g, '/')}`);

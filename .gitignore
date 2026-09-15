@@ -30,3 +30,7 @@ books/**/exports/**
 # The review folder: whatever PNGs are up for review right now, copied out of
 # shot.mjs's output so there is one path to remember. Regenerable, never source.
 review/
+
+# Generated narration MP3s (generate-audio.mjs). Uploaded to R2 by upload-audio.mjs;
+# about 31 MB and regenerable, so never source.
+audio/

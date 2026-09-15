@@ -133,7 +133,8 @@ for (const p of parts) {
       closing_line: closing ? closing.text : '',
       action: entry?.action || (page.askHtml || '').replace(/<[^>]*>/g, '').trim(),
       image_square: imagePath(base, 'square'),
-      image_landscape: imagePath(base, 'landscape'),
+      /* export-diagrams.mjs makes no landscape for a plate: too tall for 1200x630 */
+      image_landscape: page.shape.includes('plate') ? '' : imagePath(base, 'landscape'),
       image_book: imagePath(base, 'book'),
       book_title: book.title || slug,
       brand: book.brand || '',

@@ -293,5 +293,5 @@
     ]
   },
   "audioQrPx": 32,
-  "audioLive": false
+  "audioLive": true
 }
