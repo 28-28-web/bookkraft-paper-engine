@@ -115,7 +115,23 @@ const scripts = [
   { id: 99, title: "Google Docs", text: "Let's say the book was written in Docs, and the converted EPUB reads like a web page. They look the same in Docs. Only one of them is a chapter. The web version carries housekeeping you'd then have to strip out by hand. If a chapter is missing there, it was never a heading in Docs. Docs writes for a browser. The book has to leave as a book. One Page, One Fix, fix number ninety-nine." },
   { id: 100, title: "Before you upload", text: "None of this is new. It is the book you already made, checked once more, in the order that finds things. Work the list in order on the finished file. If anything fails, fix it and start the list again from the top. One Page, One Fix, fix number one hundred." },
 ];
-async function generateAudio(id, text) {
+
+/* No outro: every clip ends on the fix itself. The old "One Page, One Fix, fix number N."
+   numbered fixes by B-number, not by their place in the book, and the clips already
+   recorded were cut to match (splice-outro.mjs). The id is only the clip's address,
+   BOOKKRAFTAI.COM/B<id>, printed in a QR code. */
+const OUTRO = / One Page, One Fix, fix number [a-z -]+\.$/;
+for (const s of scripts) {
+  if (!OUTRO.test(s.text)) { console.error(`Error: B${s.id} has no "fix number" outro`); process.exit(1); }
+  s.text = s.text.replace(OUTRO, '');
+}
+/* --dry-run: print every outro and stop, before anything is sent to ElevenLabs */
+if (process.argv.includes('--dry-run')) {
+  for (const s of scripts) console.log(`B${s.id}  ${s.title}: ...${s.text.slice(-40)}`);
+  process.exit(0);
+}
+
+async function generateAudio(file, text) {
   return new Promise((resolve, reject) => {
     const body = JSON.stringify({
       text,
@@ -138,13 +154,12 @@ async function generateAudio(id, text) {
       if (res.statusCode !== 200) {
         let err = '';
         res.on('data', d => err += d);
-        res.on('end', () => reject(new Error(`B${id}: HTTP ${res.statusCode} — ${err}`)));
+        res.on('end', () => reject(new Error(`${file}: HTTP ${res.statusCode} — ${err}`)));
         return;
       }
-      const filePath = path.join(OUTPUT_DIR, `B${id}.mp3`);
-      const fileStream = fs.createWriteStream(filePath);
+      const fileStream = fs.createWriteStream(file);
       res.pipe(fileStream);
-      fileStream.on('finish', () => { console.log(`✓ B${id}.mp3`); resolve(); });
+      fileStream.on('finish', () => { console.log(`✓ ${file}`); resolve(); });
     });
 
     req.on('error', reject);
@@ -164,7 +179,7 @@ async function main() {
 
   for (const { id, text } of batch) {
     try {
-      await generateAudio(id, text);
+      await generateAudio(path.join(OUTPUT_DIR, `B${id}.mp3`), text);
       await new Promise(r => setTimeout(r, 500));
     } catch (err) {
       console.error(`✗ B${id}: ${err.message}`);

@@ -10,6 +10,9 @@ const ENDPOINT  = process.env.R2_ENDPOINT;
 const BUCKET    = process.env.R2_BUCKET || 'bookkraftai-assets';
 const AUDIO_DIR = './audio';
 const PREFIX    = 'audio/opf/'; // R2 path prefix
+/* Browsers re-check a clip within the hour. Without this they guess a lifetime from
+   Last-Modified, which kept an old clip for days after it was replaced. */
+const CACHE_CONTROL = 'public, max-age=3600';
 
 if (!ACCESS_KEY || !SECRET_KEY || !ENDPOINT) {
   console.error('Error: R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_ENDPOINT not set in .env');
@@ -50,11 +53,12 @@ async function uploadFile(localPath, r2Key) {
     const canonicalUri     = `/${BUCKET}/${r2Key}`;
     const canonicalQuery   = '';
     const canonicalHeaders =
+      `cache-control:${CACHE_CONTROL}\n` +
       `content-type:audio/mpeg\n` +
       `host:${host}\n` +
       `x-amz-content-sha256:${payloadHash}\n` +
       `x-amz-date:${amzDate}\n`;
-    const signedHeaders = 'content-type;host;x-amz-content-sha256;x-amz-date';
+    const signedHeaders = 'cache-control;content-type;host;x-amz-content-sha256;x-amz-date';
 
     const canonicalRequest = [
       'PUT', canonicalUri, canonicalQuery,
@@ -79,6 +83,7 @@ async function uploadFile(localPath, r2Key) {
       path: canonicalUri,
       method: 'PUT',
       headers: {
+        'Cache-Control': CACHE_CONTROL,
         'Content-Type': 'audio/mpeg',
         'Content-Length': fileSize,
         'x-amz-date': amzDate,

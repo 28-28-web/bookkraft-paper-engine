@@ -34,3 +34,5 @@ review/
 # Generated narration MP3s (generate-audio.mjs). Uploaded to R2 by upload-audio.mjs;
 # about 31 MB and regenerable, so never source.
 audio/
+audio-old/
+audio-test/
