@@ -1,11 +1,15 @@
 {
-  "title": "One Page, One Fix: The Kindle Formatting Handbook",
-  "subtitle": "100 Visual Fixes for EPUB, KDP & Beyond",
+  "title": "Why Does My Kindle Book Look Wrong?",
+  "subtitle": "100 Quick Fixes for EPUB & KDP",
   "author": "Fateh",
   "language": "en",
   "series": "One Page, One Fix",
   "brand": "bookkraftai.com",
   "editionLabel": "Edition 1.0",
+  "store": {
+    "asin": "B0HJY1TR6D",
+    "amazon": "https://www.amazon.com/dp/B0HJY1TR6D"
+  },
   "unit": "blocks",
   "numbered": true,
   "contents": true,

@@ -54,6 +54,9 @@ if (!bookDir) {
 const svgMode = (flagOf(argv, 'svg') || 'inline').toLowerCase();
 if (!['inline', 'png'].includes(svgMode)) die(`--svg takes "inline" or "png", not "${svgMode}".`);
 const scale = Number(flagOf(argv, 'scale') || 2);
+/* Fewer colours, smaller file. KDP re-encodes the images during conversion and
+   charges delivery on what comes out, so this is worth tuning per book. */
+const colours = Number(flagOf(argv, 'colours') || 128);
 const outFlag = flagOf(argv, 'out');
 const buildAll = hasFlag(argv, 'all');
 const editionFlag = flagOf(argv, 'edition');
@@ -240,7 +243,9 @@ p.listen a { color: #4F46E5; text-decoration: underline; }
   text-transform: uppercase; color: #4F46E5; margin: 0; }
 .part h1 { font-family: sans-serif; font-size: 2em; line-height: 1.1; margin: 0.2em 0 0.4em; }
 .part .why { color: #5B6472; margin: 0 0 1.2em; }
-.part ol { padding-left: 1.2em; }
+/* The numbers are in the text ("01. Manuscript hygiene"), so the list must not
+   add its own. An <ol> made Kindle Previewer show "1. 01. Manuscript hygiene". */
+.part ul { list-style: none; padding-left: 0; margin: 0; }
 .part li { margin: 0.25em 0; }
 
 /* ---- nav ---- */
@@ -380,9 +385,9 @@ function buildEdition(editionName) {
     ${p.eyebrow ? `<p class="eyebrow">${esc(p.eyebrow)}</p>` : ''}
     <h1>${esc(p.name)}</h1>
     ${p.why ? `<p class="why">${esc(p.why)}</p>` : ''}
-    <ol>
+    <ul>
       ${items}
-    </ol>
+    </ul>
   </div>
 </section>`;
     files.set(`OEBPS/${partHref}`, xhtml(p.name, partBody, { lang }));
@@ -620,14 +625,25 @@ for (const editionName of editions) {
     const { withRenderer } = await import('./lib/render-svg.mjs');
     const tmp = fs.mkdtempSync(path.join(dir, '.epub-raster-'));
     try {
+      const sharp = (await import('sharp')).default;
       await withRenderer(async (shot) => {
         for (const job of rasterJobs) {
           const file = path.join(tmp, path.basename(job.out));
+          /* Each drawing keeps its own shape: a plate is 592x700, a steps strip
+             592x100. A fixed canvas letterboxed the tall ones and spent the
+             pixels on white. */
+          const [, , vbW, vbH] = (job.svg.match(/viewBox="([^"]+)"/)?.[1] || '0 0 592 700')
+            .trim().split(/[\s,]+/).map(Number);
           await shot({
             svg: job.svg, out: file, background: '#FFFFFF', padding: 8,
-            width: Math.round(1000 * scale), height: Math.round(560 * scale),
+            width: Math.round(vbW * scale), height: Math.round(vbH * scale),
           });
-          images.set(job.out, fs.readFileSync(file));
+          /* Flat vector art in 24-bit PNG is what made the delivered file huge.
+             A 128-colour palette is visually identical here and ~10x smaller.
+             KDP charges delivery by the megabyte, so this is the whole point. */
+          images.set(job.out, await sharp(file)
+            .png({ palette: true, colours, dither: 0, compressionLevel: 9, effort: 10 })
+            .toBuffer());
         }
       }, { quiet: true });
     } finally {
@@ -646,7 +662,12 @@ for (const editionName of editions) {
 </container>
 `);
   out.add('OEBPS/content.opf', opf);
-  out.add('OEBPS/css/book.css', CSS);
+  /* A rasterised diagram cannot be zoomed into the way an SVG can, so its
+     labels have to be readable at the width they land. Kindle ignores the
+     max-width media query above, which left the band at 80% on a phone. */
+  out.add('OEBPS/css/book.css', svgMode === 'png'
+    ? `${CSS}\nfigure.band { width: 100%; max-width: 100%; }\n`
+    : CSS);
   for (const [name, buf] of images) out.add(name, buf);
   for (const [name, body] of files) out.add(name, body);
 

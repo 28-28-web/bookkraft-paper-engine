@@ -1,4 +1,4 @@
-# Blocks — One Page, One Fix
+# Blocks — Why Does My Kindle Book Look Wrong?
 
 The backlog: 100 pages in six phases, all of them now written. A page is written FROM an
 entry, and only then does its title go into `book.json` under its part. Four entries were
