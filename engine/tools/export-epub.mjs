@@ -15,6 +15,7 @@
        node engine/tools/export-epub.mjs books/<slug> --all
        node engine/tools/export-epub.mjs books/<slug> --svg png --scale 2
        node engine/tools/export-epub.mjs books/<slug> --out somewhere.epub
+       node engine/tools/export-epub.mjs books/<slug> --clean --no-listen --out kdp.epub
 
    Flags:
        --edition <name>   an edition listed in book.json ("full" = everything)
@@ -23,6 +24,10 @@
                           or rasterised PNG (safest on old Kindle firmware)
        --scale <n>        raster scale for --svg png (default 2)
        --out <file>       write one edition somewhere else
+       --clean            store-safe front matter: no brand line, no copyright
+                          "lines" (the built-with URL), publisher = book.json
+                          "imprint". For the KDP eBook.
+       --no-listen        leave out the per-page "Listen to this page" links
 
    Reads:  books/<slug>/book.json, the interior, and books/<slug>/images/*
    Writes: books/<slug>/exports/epub/<slug>[-<edition>].epub
@@ -60,6 +65,7 @@ const colours = Number(flagOf(argv, 'colours') || 128);
 const outFlag = flagOf(argv, 'out');
 const buildAll = hasFlag(argv, 'all');
 const editionFlag = flagOf(argv, 'edition');
+const clean = hasFlag(argv, 'clean');
 if (buildAll && outFlag) die('--all writes one file per edition, so it cannot take --out.');
 
 const { dir, slug, book, interiorPath, html } = loadBook(bookDir);
@@ -70,7 +76,9 @@ const { pool } = splitInterior(html, interiorPath);
 const backlog = readBlocksMd(dir);
 /* Same switch as the print build: URLs can be written long before the pages
    they point at exist. */
-const audioLive = book.audioLive !== false;
+/* --no-listen drops them from this EPUB only; print keeps its QR codes. */
+const audioLive = book.audioLive !== false && !hasFlag(argv, 'no-listen');
+const brand = clean ? null : book.brand;
 
 /* No --edition means the whole book, which is NOT the same as asking for an
    edition named "full": a book may define one, listing pages it has not
@@ -345,7 +353,7 @@ function buildEdition(editionName) {
     <h1>${esc(book.title || slug)}</h1>
     ${book.subtitle ? `<p class="sub">${esc(book.subtitle)}</p>` : ''}
     <p class="author">${esc(book.author || '')}</p>
-    <p class="meta">${esc([book.editionLabel, isFull ? null : `${label} edition`, book.brand]
+    <p class="meta">${esc([book.editionLabel, isFull ? null : `${label} edition`, brand]
       .filter(Boolean).join(' · '))}</p>
   </div>
 </section>`;
@@ -357,9 +365,9 @@ function buildEdition(editionName) {
   const copyBody = `<section epub:type="copyright-page" role="doc-colophon">
   <div class="colophon">
     <h1 class="title">${esc(book.title || slug)}</h1>
-    ${(cp.lines || []).map((l) => `<p>${esc(l)}</p>`).join('\n    ')}
+    ${(clean ? [] : cp.lines || []).map((l) => `<p>${esc(l)}</p>`).join('\n    ')}
     <p>${esc(cp.rights || `© ${cp.year || new Date().getFullYear()} ${book.author || ''}. All rights reserved.`)}</p>
-    <p>${esc([book.editionLabel || 'Edition 1.0', book.brand].filter(Boolean).join(' · '))}</p>
+    <p>${esc([book.editionLabel || 'Edition 1.0', brand].filter(Boolean).join(' · '))}</p>
   </div>
 </section>`;
   files.set('OEBPS/text/copyright.xhtml', xhtml('Copyright', copyBody, { lang }));
@@ -576,7 +584,7 @@ ${ncxPoints}
     <dc:creator id="author">${esc(book.author || '')}</dc:creator>
     <meta refines="#author" property="role" scheme="marc:relators">aut</meta>
     <meta refines="#author" property="file-as">${esc(book.author || '')}</meta>
-    ${book.brand ? `<dc:publisher>${esc(book.brand)}</dc:publisher>` : ''}
+    ${(clean ? book.imprint : book.brand) ? `<dc:publisher>${esc(clean ? book.imprint : book.brand)}</dc:publisher>` : ''}
     <dc:date>${esc(String((book.copyright || {}).year || new Date().getFullYear()))}-01-01</dc:date>
     <dc:rights>${esc((book.copyright || {}).rights || '')}</dc:rights>
     <meta property="dcterms:modified">${modified}</meta>
