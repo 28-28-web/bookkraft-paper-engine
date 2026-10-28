@@ -155,6 +155,9 @@ section.block:first-of-type { page-break-before: avoid; break-before: avoid; }
   text-transform: uppercase;
   color: #5B6472;
   margin: 0 0 0.4em;
+  /* the label belongs to the title: never leave it alone at a page end */
+  page-break-after: avoid;
+  break-after: avoid;
 }
 h1.title {
   font-family: sans-serif;
@@ -216,8 +219,6 @@ aside.ask {
   padding: 0.8em 1em;
   border-left: 3px solid #6366F1;
   background: #F5F5FA;
-  page-break-inside: avoid;
-  break-inside: avoid;
 }
 aside.ask .lbl {
   font-family: sans-serif;
@@ -227,6 +228,9 @@ aside.ask .lbl {
   color: #4F46E5;
   margin: 0 0 0.35em;
   font-weight: bold;
+  /* the box may now split across pages, but its label stays with its text */
+  page-break-after: avoid;
+  break-after: avoid;
 }
 aside.ask p { margin: 0; }
 
